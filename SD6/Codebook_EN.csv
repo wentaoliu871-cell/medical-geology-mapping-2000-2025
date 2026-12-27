@@ -1,0 +1,68 @@
+﻿Dimension,Code,Category,Parent class,Multiple labels allowed
+Primary method,S,Surveys and other methods,,0
+Primary method,C,Classical quantitative methods,,0
+Primary method,A,AI,,0
+Primary method,U,Unknown,,0
+Methods used,SV,Sampling survey or monitoring,Surveys and other methods,1
+Methods used,LB,Laboratory measurement,Surveys and other methods,1
+Methods used,IS,Isotope tracing,Surveys and other methods,1
+Methods used,EX,Speciation or sequential extraction,Surveys and other methods,1
+Methods used,RS,Remote sensing or spectroscopy,Surveys and other methods,1
+Methods used,GS,GIS mapping or overlay,Surveys and other methods,1
+Methods used,ST,Descriptive statistics or simple correlation,Surveys and other methods,1
+Methods used,IX,Index-based assessment,Surveys and other methods,1
+Methods used,HR,Human dose or health risk assessment,Surveys and other methods,1
+Methods used,BI,Human biomonitoring,Surveys and other methods,1
+Methods used,EP,Epidemiological survey or registry linkage,Surveys and other methods,1
+Methods used,IN,Intervention or action assessment,Surveys and other methods,1
+Methods used,PR,Process experiment or mechanistic analysis,Surveys and other methods,1
+Methods used,SO,Other applied methods,Surveys and other methods,1
+Methods used,KR,Kriging,Classical quantitative methods,1
+Methods used,ID,Inverse distance weighting,Classical quantitative methods,1
+Methods used,GE,Other geostatistics or spatial interpolation,Classical quantitative methods,1
+Methods used,PC,Principal component analysis,Classical quantitative methods,1
+Methods used,FA,Factor analysis,Classical quantitative methods,1
+Methods used,CL,Cluster analysis,Classical quantitative methods,1
+Methods used,PM,Positive matrix factorization (PMF),Classical quantitative methods,1
+Methods used,AP,APCS and associated regression,Classical quantitative methods,1
+Methods used,RC,Other receptor models,Classical quantitative methods,1
+Methods used,MV,Other multivariate statistics,Classical quantitative methods,1
+Methods used,CO,Compositional data analysis,Classical quantitative methods,1
+Methods used,FR,Fractals or multifractals,Classical quantitative methods,1
+Methods used,GD,Geodetector,Classical quantitative methods,1
+Methods used,SA,Spatial statistics or spatial association models,Classical quantitative methods,1
+Methods used,RG,Regression,Classical quantitative methods,1
+Methods used,BY,Bayesian methods,Classical quantitative methods,1
+Methods used,MC,Monte Carlo simulation,Classical quantitative methods,1
+Methods used,SM,Other quantitative simulation or process modeling,Classical quantitative methods,1
+Methods used,CT,Other classical quantitative methods,Classical quantitative methods,1
+Methods used,RF,Random forests and variants,AI,1
+Methods used,GB,Gradient boosting and other boosting,AI,1
+Methods used,VM,Support vector machines,AI,1
+Methods used,NN,Shallow or unspecified neural networks,AI,1
+Methods used,DL,Deep learning,AI,1
+Methods used,TR,Decision trees,AI,1
+Methods used,EN,Other ensembles,AI,1
+Methods used,ML,Other or unspecified machine learning,AI,1
+Methods used,U,Unidentified,,0
+Application domain,A,Regional geochemical surveys and baseline mapping,,1
+Application domain,B,"Element sources, transport and bioavailability",,1
+Application domain,C,Environmental pollution and ecological risk assessment,,1
+Application domain,D,Hydrogeochemistry and drinking-water safety,,1
+Application domain,E,Agricultural geochemistry and food chain safety,,1
+Application domain,F,Human exposure and environmental health effects,,1
+Application domain,G,Elemental nutrition and endemic disease control,,1
+Application domain,H,Geology for wellness and health resource assessment,,1
+Application domain,I,Geochemical mapping method development and transfer across fields,,1
+Application domain,O,Other empirical objectives,,0
+Application domain,U,Insufficient information,,0
+Study scale,I,Microscale,,0
+Study scale,M,Mesoscale,,0
+Study scale,G,Macroscale,,0
+Study scale,T,Multiscale,,0
+Study scale,U,Unknown,,0
+Health evidence,R,Concentration-based risk estimates,,1
+Health evidence,H,Measured human exposure,,1
+Health evidence,D,Health outcomes,,1
+Health evidence,A,Implemented risk mitigation,,1
+Health evidence,U,Unidentified,,0

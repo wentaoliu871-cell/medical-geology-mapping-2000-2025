@@ -1,0 +1,34 @@
+﻿groups,words,name_full,n,centrality,density,rcentrality,rdensity,name,color,freq
+1,"heavy metals 10.7
+health risk assessment 4.4
+spatial distribution 4.2
+risk assessment 4.1
+health risk 3.9
+heavy metal 3.3
+source apportionment 2.7
+ecological risk 2.2
+potentially toxic elements 1.8
+soil pollution 1.6","heavy metals
+health risk assessment",18,0.0202990104710222,0.665130298911556,3,2,heavy metals,#E41A1C80,5400
+2,"groundwater 8.5
+arsenic 5.5
+fluoride 3.5
+water quality 3
+gis 2.8
+groundwater quality 2.7
+drinking water 2.2
+hydrogeochemistry 1.8
+water quality index 1.8
+principal component analysis 1.8","groundwater
+arsenic",12,0.0150818963443317,0.557039791190708,2,1,groundwater,#377EB880,3453
+3,"soil 5
+trace elements 3
+geochemistry 2.8
+pollution 2.8
+contamination 2.5
+sediment 2.2
+metals 2.1
+trace metals 1.9
+geochemical mapping 1.8
+mercury 1.7","soil
+trace elements",14,0.0104725033148272,0.772183978562863,1,3,soil,#4DAF4A80,2461

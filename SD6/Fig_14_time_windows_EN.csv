@@ -1,0 +1,6 @@
+﻿Group,First year,Last year,Within window hits,Within window denominator,Outside hits,Outside denominator,Local p,Window selection p,BY q,Tests,Candidate windows,Significant,Displayed q
+AI methods,2021,2025,201,4710,38,4113,3.03355755567606e-24,1e-04,0.000380555555555556,5,94,TRUE,0.00038
+Uncertainty,2022,2025,144,3825,70,4998,7.79208008340333e-13,1e-04,0.000380555555555556,5,94,TRUE,0.00038
+Exposure assessment,2021,2025,1061,4710,556,4113,2.46409534178099e-28,1e-04,0.000380555555555556,5,94,TRUE,0.00038
+Spatial health associations,2022,2025,61,3825,36,4998,7.71995385287301e-05,0.002,0.00570833333333333,5,94,TRUE,0.0057
+Classical quantitative methods,2013,2015,77,660,765,8163,0.0338931248844216,0.6481,1,5,94,FALSE,1.0000

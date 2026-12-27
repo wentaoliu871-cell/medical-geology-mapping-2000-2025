@@ -1,0 +1,913 @@
+﻿Period,Language,Dimension,Counting definition,Category,Number of works,Overall denominator,Valid denominator,Share of all works,Share among valid works,Source record
+All,All,Primary method,Single label,Surveys and other methods,6385,12965,12198,0.4924797531816429,0.5234464666338744,R111-1
+All,All,Primary method,Single label,Classical quantitative methods,5319,12965,12198,0.4102583879676051,0.43605509099852435,R111-2
+All,All,Primary method,Single label,AI,494,12965,12198,0.03810258387967605,0.040498442367601244,R111-3
+All,All,Primary method,Single label,Unknown,767,12965,12198,0.059159274971075974,,R111-4
+All,All,Study scale,Single label,Microscale,1697,12965,11882,0.13089086000771308,0.14282107389328397,R111-5
+All,All,Study scale,Single label,Mesoscale,8247,12965,11882,0.6360971847281142,0.6940750715367783,R111-6
+All,All,Study scale,Single label,Macroscale,1604,12965,11882,0.12371770150404936,0.13499410873590303,R111-7
+All,All,Study scale,Single label,Multiscale,334,12965,11882,0.02576166602391053,0.028109745834034673,R111-8
+All,All,Study scale,Single label,Unknown,1083,12965,11882,0.08353258773621289,,R111-9
+All,All,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,2865,12965,3658,0.2209795603548014,0.7832148715144888,R111-10
+All,All,Furthest health stage,Mutually exclusive,Measured human exposure,118,12965,3658,0.009101426918627073,0.03225806451612903,R111-11
+All,All,Furthest health stage,Mutually exclusive,Health outcomes,457,12965,3658,0.03524874662553027,0.1249316566429743,R111-12
+All,All,Furthest health stage,Mutually exclusive,Implemented risk mitigation,218,12965,3658,0.016814500578480523,0.059595407326407876,R111-13
+All,All,Furthest health stage,Mutually exclusive,Unidentified,9307,12965,3658,0.7178557655225607,,R111-14
+All,All,Method groups used,Multiple labels,Surveys and other methods,11921,12965,12494,0.91947551099113,0.9541379862333921,R111-15
+All,All,Method groups used,Multiple labels,Classical quantitative methods,6443,12965,12494,0.49695333590435786,0.5156875300144069,R111-16
+All,All,Method groups used,Multiple labels,AI,685,12965,12494,0.052834554569996146,0.054826316631983354,R111-17
+All,All,Method groups used,Multiple labels,Unknown,471,12965,12494,0.03632857693790976,,R111-18
+All,All,Methods used,Multiple labels,Sampling survey or monitoring,7842,12965,12494,0.6048592364057077,0.6276612774131584,R111-19
+All,All,Methods used,Multiple labels,Laboratory measurement,6514,12965,12494,0.5024296182028538,0.5213702577237074,R111-20
+All,All,Methods used,Multiple labels,Isotope tracing,764,12965,12494,0.05892788276128037,0.06114935168881063,R111-21
+All,All,Methods used,Multiple labels,Speciation or sequential extraction,1085,12965,12494,0.08368684920940996,0.086841684008324,R111-22
+All,All,Methods used,Multiple labels,Remote sensing or spectroscopy,491,12965,12494,0.03787119166988045,0.03929886345445814,R111-23
+All,All,Methods used,Multiple labels,GIS mapping or overlay,1936,12965,12494,0.14932510605476282,0.1549543781014887,R111-24
+All,All,Methods used,Multiple labels,Descriptive statistics or simple correlation,4534,12965,12494,0.3497107597377555,0.36289418921082117,R111-25
+All,All,Methods used,Multiple labels,Index-based assessment,4696,12965,12494,0.3622059390667181,0.37586041299823914,R111-26
+All,All,Methods used,Multiple labels,Human dose or health risk assessment,2992,12965,12494,0.23077516390281527,0.23947494797502802,R111-27
+All,All,Methods used,Multiple labels,Human biomonitoring,359,12965,12494,0.02768993443887389,0.028733792220265727,R111-28
+All,All,Methods used,Multiple labels,Epidemiological survey or registry linkage,599,12965,12494,0.046201311222522176,0.047943012646070114,R111-29
+All,All,Methods used,Multiple labels,Intervention or action assessment,323,12965,12494,0.02491322792132665,0.02585240915639507,R111-30
+All,All,Methods used,Multiple labels,Process experiment or mechanistic analysis,551,12965,12494,0.04249903586579252,0.04410116856090924,R111-31
+All,All,Methods used,Multiple labels,Other applied methods,1893,12965,12494,0.14600848438102584,0.1515127261085321,R111-32
+All,All,Methods used,Multiple labels,Kriging,550,12965,12494,0.042421905129193985,0.04402113014246838,R111-33
+All,All,Methods used,Multiple labels,Inverse distance weighting,239,12965,12494,0.01843424604704975,0.019129182007363535,R111-34
+All,All,Methods used,Multiple labels,Other geostatistics or spatial interpolation,678,12965,12494,0.0522946394138064,0.05426604770289739,R111-35
+All,All,Methods used,Multiple labels,Principal component analysis,1647,12965,12494,0.12703432317778635,0.1318232751720826,R111-36
+All,All,Methods used,Multiple labels,Factor analysis,423,12965,12494,0.0326263015811801,0.03385625100048023,R111-37
+All,All,Methods used,Multiple labels,Cluster analysis,882,12965,12494,0.06802930967990745,0.07059388506483112,R111-38
+All,All,Methods used,Multiple labels,Positive matrix factorization (PMF),587,12965,12494,0.045275742383339763,0.04698255162477989,R111-39
+All,All,Methods used,Multiple labels,APCS and associated regression,147,12965,12494,0.011338218279984574,0.011765647510805187,R111-40
+All,All,Methods used,Multiple labels,Other receptor models,86,12965,12494,0.0066332433474739685,0.0068833039859132385,R111-41
+All,All,Methods used,Multiple labels,Other multivariate statistics,792,12965,12494,0.061087543386039334,0.06339042740515448,R111-42
+All,All,Methods used,Multiple labels,Compositional data analysis,148,12965,12494,0.011415349016583108,0.011845685929246038,R111-43
+All,All,Methods used,Multiple labels,Fractals or multifractals,163,12965,12494,0.012572310065561126,0.013046262205858812,R111-44
+All,All,Methods used,Multiple labels,Geodetector,112,12965,12494,0.008638642499035867,0.00896430286537538,R111-45
+All,All,Methods used,Multiple labels,Spatial statistics or spatial association models,418,12965,12494,0.032240647898187424,0.03345605890827597,R111-46
+All,All,Methods used,Multiple labels,Regression,729,12965,12494,0.05622830698033166,0.05834800704338082,R111-47
+All,All,Methods used,Multiple labels,Bayesian methods,83,12965,12494,0.0064018511376783644,0.006643188730590684,R111-48
+All,All,Methods used,Multiple labels,Monte Carlo simulation,310,12965,12494,0.0239105283455457,0.024811909716664,R111-49
+All,All,Methods used,Multiple labels,Other quantitative simulation or process modeling,925,12965,12494,0.07134593135364442,0.07403553705778773,R111-50
+All,All,Methods used,Multiple labels,Other classical quantitative methods,1025,12965,12494,0.07905900501349789,0.0820393789018729,R111-51
+All,All,Methods used,Multiple labels,Random forests and variants,283,12965,12494,0.021827998457385266,0.022650872418761004,R111-52
+All,All,Methods used,Multiple labels,Gradient boosting and other boosting,96,12965,12494,0.0074045507134593135,0.007683688170321754,R111-53
+All,All,Methods used,Multiple labels,Support vector machines,76,12965,12494,0.005861935981488623,0.006082919801504722,R111-54
+All,All,Methods used,Multiple labels,Shallow or unspecified neural networks,236,12965,12494,0.018202853837254146,0.01888906675204098,R111-55
+All,All,Methods used,Multiple labels,Deep learning,71,12965,12494,0.005476282298495951,0.005682727709300464,R111-56
+All,All,Methods used,Multiple labels,Decision trees,75,12965,12494,0.005784805244890089,0.00600288138306387,R111-57
+All,All,Methods used,Multiple labels,Other ensembles,24,12965,12494,0.0018511376783648284,0.0019209220425804386,R111-58
+All,All,Methods used,Multiple labels,Other or unspecified machine learning,131,12965,12494,0.010104126494408021,0.01048503281575156,R111-59
+All,All,Methods used,Multiple labels,Unidentified,471,12965,12494,0.03632857693790976,,R111-60
+All,All,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,6514,12965,12503,0.5024296182028538,0.5209949612093098,R111-61
+All,All,Application domain,Multiple labels,"Element sources, transport and bioavailability",8772,12965,12503,0.6765908214423447,0.7015916180116772,R111-62
+All,All,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,7323,12965,12503,0.5648283841110683,0.5856994321362873,R111-63
+All,All,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,4210,12965,12503,0.3247204010798303,0.3367191873950252,R111-64
+All,All,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,2254,12965,12503,0.1738526802930968,0.18027673358393986,R111-65
+All,All,Application domain,Multiple labels,Human exposure and environmental health effects,3824,12965,12503,0.294947936752796,0.30584659681676396,R111-66
+All,All,Application domain,Multiple labels,Elemental nutrition and endemic disease control,584,12965,12503,0.045044350173544155,0.046708789890426296,R111-67
+All,All,Application domain,Multiple labels,Geology for wellness and health resource assessment,20,12965,12503,0.0015426147319706903,0.0015996160921378868,R111-68
+All,All,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,1943,12965,12503,0.14986502121095258,0.15540270335119571,R111-69
+All,All,Application domain,Multiple labels,Other empirical objectives,60,12965,12503,0.004627844195912071,0.004798848276413661,R111-70
+All,All,Application domain,Multiple labels,Insufficient information,462,12965,12503,0.03563440030852295,,R111-71
+All,All,Health evidence,Multiple labels,Concentration-based risk estimates,2945,12965,3658,0.22715001928268416,0.8050847457627118,R111-72
+All,All,Health evidence,Multiple labels,Measured human exposure,363,12965,3658,0.02799845738526803,0.0992345544013122,R111-73
+All,All,Health evidence,Multiple labels,Health outcomes,585,12965,3658,0.04512148091014269,0.15992345544013123,R111-74
+All,All,Health evidence,Multiple labels,Implemented risk mitigation,218,12965,3658,0.016814500578480523,0.059595407326407876,R111-75
+All,All,Health evidence,Multiple labels,Unidentified,9307,12965,3658,0.7178557655225607,,R111-76
+All,eng,Primary method,Single label,Surveys and other methods,5821,12033,11329,0.4837530125488241,0.5138141053932386,R111-77
+All,eng,Primary method,Single label,Classical quantitative methods,5021,12033,11329,0.4172691764314801,0.4431988701562362,R111-78
+All,eng,Primary method,Single label,AI,487,12033,11329,0.04047203523643314,0.0429870244505252,R111-79
+All,eng,Primary method,Single label,Unknown,704,12033,11329,0.058505775783262694,,R111-80
+All,eng,Study scale,Single label,Microscale,1601,12033,11035,0.13305077702983462,0.1450838241957408,R111-81
+All,eng,Study scale,Single label,Mesoscale,7631,12033,11035,0.6341726917643148,0.6915269596737653,R111-82
+All,eng,Study scale,Single label,Macroscale,1485,12033,11035,0.12341062079281974,0.13457181694608064,R111-83
+All,eng,Study scale,Single label,Multiscale,318,12033,11035,0.02642732485664423,0.02881739918441323,R111-84
+All,eng,Study scale,Single label,Unknown,998,12033,11035,0.0829385855563866,,R111-85
+All,eng,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,2681,12033,3251,0.222803955788249,0.824669332513073,R111-86
+All,eng,Furthest health stage,Mutually exclusive,Measured human exposure,105,12033,3251,0.008726003490401396,0.032297754537065515,R111-87
+All,eng,Furthest health stage,Mutually exclusive,Health outcomes,363,12033,3251,0.030167040638244828,0.11165795139956937,R111-88
+All,eng,Furthest health stage,Mutually exclusive,Implemented risk mitigation,102,12033,3251,0.008476689104961356,0.031374961550292214,R111-89
+All,eng,Furthest health stage,Mutually exclusive,Unidentified,8782,12033,3251,0.7298263109781434,,R111-90
+All,eng,Method groups used,Multiple labels,Surveys and other methods,11060,12033,11619,0.9191390343222804,0.9518891470866684,R111-91
+All,eng,Method groups used,Multiple labels,Classical quantitative methods,6083,12033,11619,0.5055264688772542,0.5235390308976676,R111-92
+All,eng,Method groups used,Multiple labels,AI,676,12033,11619,0.056178841519155656,0.05818056631379637,R111-93
+All,eng,Method groups used,Multiple labels,Unknown,414,12033,11619,0.0344053851907255,,R111-94
+All,eng,Methods used,Multiple labels,Sampling survey or monitoring,7281,12033,11619,0.6050860134629769,0.6266460108443067,R111-95
+All,eng,Methods used,Multiple labels,Laboratory measurement,6038,12033,11619,0.5017867530956536,0.5196660642051811,R111-96
+All,eng,Methods used,Multiple labels,Isotope tracing,760,12033,11619,0.06315964431147678,0.06541010413977107,R111-97
+All,eng,Methods used,Multiple labels,Speciation or sequential extraction,1039,12033,11619,0.08634588215740048,0.08942249763318702,R111-98
+All,eng,Methods used,Multiple labels,Remote sensing or spectroscopy,479,12033,11619,0.0398071968752597,0.04122557879335571,R111-99
+All,eng,Methods used,Multiple labels,GIS mapping or overlay,1828,12033,11619,0.15191556552813099,0.15732851364144934,R111-100
+All,eng,Methods used,Multiple labels,Descriptive statistics or simple correlation,4101,12033,11619,0.3408127648965345,0.35295636457526464,R111-101
+All,eng,Methods used,Multiple labels,Index-based assessment,4375,12033,11619,0.36358347876672487,0.3765384284361821,R111-102
+All,eng,Methods used,Multiple labels,Human dose or health risk assessment,2801,12033,11619,0.23277653120585057,0.24107066012565626,R111-103
+All,eng,Methods used,Multiple labels,Human biomonitoring,233,12033,11619,0.019363417269176432,0.020053360874429813,R111-104
+All,eng,Methods used,Multiple labels,Epidemiological survey or registry linkage,399,12033,11619,0.03315881326352531,0.03434030467337981,R111-105
+All,eng,Methods used,Multiple labels,Intervention or action assessment,205,12033,11619,0.01703648300506939,0.017643514932438247,R111-106
+All,eng,Methods used,Multiple labels,Process experiment or mechanistic analysis,538,12033,11619,0.04471037978891382,0.046303468456837936,R111-107
+All,eng,Methods used,Multiple labels,Other applied methods,1793,12033,11619,0.1490068976979972,0.1543162062139599,R111-108
+All,eng,Methods used,Multiple labels,Kriging,505,12033,11619,0.04196792154907338,0.043463292882347876,R111-109
+All,eng,Methods used,Multiple labels,Inverse distance weighting,218,12033,11619,0.01811684534197623,0.018762371976934332,R111-110
+All,eng,Methods used,Multiple labels,Other geostatistics or spatial interpolation,619,12033,11619,0.051441868195794896,0.05327480850331354,R111-111
+All,eng,Methods used,Multiple labels,Principal component analysis,1595,12033,11619,0.13255214825895453,0.13727515276701954,R111-112
+All,eng,Methods used,Multiple labels,Factor analysis,402,12033,11619,0.03340812764896534,0.034598502452878904,R111-113
+All,eng,Methods used,Multiple labels,Cluster analysis,867,12033,11619,0.07205185739217153,0.07461915827523884,R111-114
+All,eng,Methods used,Multiple labels,Positive matrix factorization (PMF),548,12033,11619,0.04554142774038062,0.047164127721834925,R111-115
+All,eng,Methods used,Multiple labels,APCS and associated regression,138,12033,11619,0.011468461730241835,0.011877097856958431,R111-116
+All,eng,Methods used,Multiple labels,Other receptor models,85,12033,11619,0.007063907587467797,0.007315603752474396,R111-117
+All,eng,Methods used,Multiple labels,Other multivariate statistics,764,12033,11619,0.06349206349206349,0.06575436784576986,R111-118
+All,eng,Methods used,Multiple labels,Compositional data analysis,147,12033,11619,0.012216404886561954,0.012651691195455719,R111-119
+All,eng,Methods used,Multiple labels,Fractals or multifractals,155,12033,11619,0.012881243247735394,0.013340218607453309,R111-120
+All,eng,Methods used,Multiple labels,Geodetector,99,12033,11619,0.008227374719521317,0.008520526723470178,R111-121
+All,eng,Methods used,Multiple labels,Spatial statistics or spatial association models,386,12033,11619,0.032078450926618464,0.033221447628883724,R111-122
+All,eng,Methods used,Multiple labels,Regression,700,12033,11619,0.058173356602675974,0.06024614854978914,R111-123
+All,eng,Methods used,Multiple labels,Bayesian methods,81,12033,11619,0.006731488406881077,0.006971340046475601,R111-124
+All,eng,Methods used,Multiple labels,Monte Carlo simulation,290,12033,11619,0.02410039059253719,0.024959118684912643,R111-125
+All,eng,Methods used,Multiple labels,Other quantitative simulation or process modeling,902,12033,11619,0.07496052522230533,0.07763146570272829,R111-126
+All,eng,Methods used,Multiple labels,Other classical quantitative methods,946,12033,11619,0.07861713620875925,0.08141836646871503,R111-127
+All,eng,Methods used,Multiple labels,Random forests and variants,279,12033,11619,0.02318623784592371,0.024012393493415957,R111-128
+All,eng,Methods used,Multiple labels,Gradient boosting and other boosting,95,12033,11619,0.007894955538934597,0.008176263017471383,R111-129
+All,eng,Methods used,Multiple labels,Support vector machines,74,12033,11619,0.006149754840854317,0.006368878560977709,R111-130
+All,eng,Methods used,Multiple labels,Shallow or unspecified neural networks,232,12033,11619,0.01928031247402975,0.019967294947930113,R111-131
+All,eng,Methods used,Multiple labels,Deep learning,71,12033,11619,0.005900440455414277,0.006110680781478613,R111-132
+All,eng,Methods used,Multiple labels,Decision trees,74,12033,11619,0.006149754840854317,0.006368878560977709,R111-133
+All,eng,Methods used,Multiple labels,Other ensembles,24,12033,11619,0.0019945150835203192,0.0020655822359927703,R111-134
+All,eng,Methods used,Multiple labels,Other or unspecified machine learning,131,12033,11619,0.010886728164215076,0.011274636371460539,R111-135
+All,eng,Methods used,Multiple labels,Unidentified,414,12033,11619,0.0344053851907255,,R111-136
+All,eng,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,5992,12033,11626,0.49796393251890636,0.5153965250301049,R111-137
+All,eng,Application domain,Multiple labels,"Element sources, transport and bioavailability",8400,12033,11626,0.6980802792321117,0.7225184930328574,R111-138
+All,eng,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,6914,12033,11626,0.5745865536441452,0.5947015310510924,R111-139
+All,eng,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,3970,12033,11626,0.32992603673231946,0.34147600206433854,R111-140
+All,eng,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,2033,12033,11626,0.16895204853320037,0.17486667813521417,R111-141
+All,eng,Application domain,Multiple labels,Human exposure and environmental health effects,3424,12033,11626,0.2845508185822322,0.2945123000172028,R111-142
+All,eng,Application domain,Multiple labels,Elemental nutrition and endemic disease control,330,12033,11626,0.02742458239840439,0.028384655083433682,R111-143
+All,eng,Application domain,Multiple labels,Geology for wellness and health resource assessment,20,12033,11626,0.0016620959029335994,0.001720282126268708,R111-144
+All,eng,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,1844,12033,11626,0.15324524225047786,0.1586100120419749,R111-145
+All,eng,Application domain,Multiple labels,Other empirical objectives,57,12033,11626,0.004736973323360758,0.004902804059865818,R111-146
+All,eng,Application domain,Multiple labels,Insufficient information,407,12033,11626,0.03382365162469875,,R111-147
+All,eng,Health evidence,Multiple labels,Concentration-based risk estimates,2755,12033,3251,0.2289537106291033,0.8474315595201476,R111-148
+All,eng,Health evidence,Multiple labels,Measured human exposure,236,12033,3251,0.01961273165461647,0.07259304829283297,R111-149
+All,eng,Health evidence,Multiple labels,Health outcomes,388,12033,3251,0.03224466051691183,0.11934789295601353,R111-150
+All,eng,Health evidence,Multiple labels,Implemented risk mitigation,102,12033,3251,0.008476689104961356,0.031374961550292214,R111-151
+All,eng,Health evidence,Multiple labels,Unidentified,8782,12033,3251,0.7298263109781434,,R111-152
+All,chi,Primary method,Single label,Surveys and other methods,564,932,869,0.6051502145922747,0.6490218642117376,R111-153
+All,chi,Primary method,Single label,Classical quantitative methods,298,932,869,0.3197424892703863,0.3429228998849252,R111-154
+All,chi,Primary method,Single label,AI,7,932,869,0.0075107296137339056,0.00805523590333717,R111-155
+All,chi,Primary method,Single label,Unknown,63,932,869,0.06759656652360516,,R111-156
+All,chi,Study scale,Single label,Microscale,96,932,847,0.10300429184549356,0.11334120425029516,R111-157
+All,chi,Study scale,Single label,Mesoscale,616,932,847,0.6609442060085837,0.7272727272727273,R111-158
+All,chi,Study scale,Single label,Macroscale,119,932,847,0.1276824034334764,0.14049586776859505,R111-159
+All,chi,Study scale,Single label,Multiscale,16,932,847,0.017167381974248927,0.018890200708382526,R111-160
+All,chi,Study scale,Single label,Unknown,85,932,847,0.09120171673819742,,R111-161
+All,chi,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,184,932,407,0.19742489270386265,0.4520884520884521,R111-162
+All,chi,Furthest health stage,Mutually exclusive,Measured human exposure,13,932,407,0.013948497854077254,0.03194103194103194,R111-163
+All,chi,Furthest health stage,Mutually exclusive,Health outcomes,94,932,407,0.10085836909871244,0.23095823095823095,R111-164
+All,chi,Furthest health stage,Mutually exclusive,Implemented risk mitigation,116,932,407,0.12446351931330472,0.28501228501228504,R111-165
+All,chi,Furthest health stage,Mutually exclusive,Unidentified,525,932,407,0.5633047210300429,,R111-166
+All,chi,Method groups used,Multiple labels,Surveys and other methods,861,932,875,0.9238197424892703,0.984,R111-167
+All,chi,Method groups used,Multiple labels,Classical quantitative methods,360,932,875,0.38626609442060084,0.4114285714285714,R111-168
+All,chi,Method groups used,Multiple labels,AI,9,932,875,0.009656652360515022,0.010285714285714285,R111-169
+All,chi,Method groups used,Multiple labels,Unknown,57,932,875,0.0611587982832618,,R111-170
+All,chi,Methods used,Multiple labels,Sampling survey or monitoring,561,932,875,0.601931330472103,0.6411428571428571,R111-171
+All,chi,Methods used,Multiple labels,Laboratory measurement,476,932,875,0.5107296137339056,0.544,R111-172
+All,chi,Methods used,Multiple labels,Isotope tracing,4,932,875,0.004291845493562232,0.004571428571428572,R111-173
+All,chi,Methods used,Multiple labels,Speciation or sequential extraction,46,932,875,0.04935622317596566,0.052571428571428575,R111-174
+All,chi,Methods used,Multiple labels,Remote sensing or spectroscopy,12,932,875,0.012875536480686695,0.013714285714285714,R111-175
+All,chi,Methods used,Multiple labels,GIS mapping or overlay,108,932,875,0.11587982832618025,0.12342857142857143,R111-176
+All,chi,Methods used,Multiple labels,Descriptive statistics or simple correlation,433,932,875,0.4645922746781116,0.4948571428571429,R111-177
+All,chi,Methods used,Multiple labels,Index-based assessment,321,932,875,0.3444206008583691,0.3668571428571429,R111-178
+All,chi,Methods used,Multiple labels,Human dose or health risk assessment,191,932,875,0.20493562231759657,0.21828571428571428,R111-179
+All,chi,Methods used,Multiple labels,Human biomonitoring,126,932,875,0.1351931330472103,0.144,R111-180
+All,chi,Methods used,Multiple labels,Epidemiological survey or registry linkage,200,932,875,0.2145922746781116,0.22857142857142856,R111-181
+All,chi,Methods used,Multiple labels,Intervention or action assessment,118,932,875,0.12660944206008584,0.13485714285714287,R111-182
+All,chi,Methods used,Multiple labels,Process experiment or mechanistic analysis,13,932,875,0.013948497854077254,0.014857142857142857,R111-183
+All,chi,Methods used,Multiple labels,Other applied methods,100,932,875,0.1072961373390558,0.11428571428571428,R111-184
+All,chi,Methods used,Multiple labels,Kriging,45,932,875,0.048283261802575105,0.05142857142857143,R111-185
+All,chi,Methods used,Multiple labels,Inverse distance weighting,21,932,875,0.022532188841201718,0.024,R111-186
+All,chi,Methods used,Multiple labels,Other geostatistics or spatial interpolation,59,932,875,0.06330472103004292,0.06742857142857143,R111-187
+All,chi,Methods used,Multiple labels,Principal component analysis,52,932,875,0.055793991416309016,0.05942857142857143,R111-188
+All,chi,Methods used,Multiple labels,Factor analysis,21,932,875,0.022532188841201718,0.024,R111-189
+All,chi,Methods used,Multiple labels,Cluster analysis,15,932,875,0.016094420600858368,0.017142857142857144,R111-190
+All,chi,Methods used,Multiple labels,Positive matrix factorization (PMF),39,932,875,0.04184549356223176,0.044571428571428574,R111-191
+All,chi,Methods used,Multiple labels,APCS and associated regression,9,932,875,0.009656652360515022,0.010285714285714285,R111-192
+All,chi,Methods used,Multiple labels,Other receptor models,1,932,875,0.001072961373390558,0.001142857142857143,R111-193
+All,chi,Methods used,Multiple labels,Other multivariate statistics,28,932,875,0.030042918454935622,0.032,R111-194
+All,chi,Methods used,Multiple labels,Compositional data analysis,1,932,875,0.001072961373390558,0.001142857142857143,R111-195
+All,chi,Methods used,Multiple labels,Fractals or multifractals,8,932,875,0.008583690987124463,0.009142857142857144,R111-196
+All,chi,Methods used,Multiple labels,Geodetector,13,932,875,0.013948497854077254,0.014857142857142857,R111-197
+All,chi,Methods used,Multiple labels,Spatial statistics or spatial association models,32,932,875,0.034334763948497854,0.036571428571428574,R111-198
+All,chi,Methods used,Multiple labels,Regression,29,932,875,0.03111587982832618,0.03314285714285714,R111-199
+All,chi,Methods used,Multiple labels,Bayesian methods,2,932,875,0.002145922746781116,0.002285714285714286,R111-200
+All,chi,Methods used,Multiple labels,Monte Carlo simulation,20,932,875,0.02145922746781116,0.022857142857142857,R111-201
+All,chi,Methods used,Multiple labels,Other quantitative simulation or process modeling,23,932,875,0.02467811158798283,0.026285714285714287,R111-202
+All,chi,Methods used,Multiple labels,Other classical quantitative methods,79,932,875,0.08476394849785408,0.09028571428571429,R111-203
+All,chi,Methods used,Multiple labels,Random forests and variants,4,932,875,0.004291845493562232,0.004571428571428572,R111-204
+All,chi,Methods used,Multiple labels,Gradient boosting and other boosting,1,932,875,0.001072961373390558,0.001142857142857143,R111-205
+All,chi,Methods used,Multiple labels,Support vector machines,2,932,875,0.002145922746781116,0.002285714285714286,R111-206
+All,chi,Methods used,Multiple labels,Shallow or unspecified neural networks,4,932,875,0.004291845493562232,0.004571428571428572,R111-207
+All,chi,Methods used,Multiple labels,Deep learning,0,932,875,0.0,0.0,R111-208
+All,chi,Methods used,Multiple labels,Decision trees,1,932,875,0.001072961373390558,0.001142857142857143,R111-209
+All,chi,Methods used,Multiple labels,Other ensembles,0,932,875,0.0,0.0,R111-210
+All,chi,Methods used,Multiple labels,Other or unspecified machine learning,0,932,875,0.0,0.0,R111-211
+All,chi,Methods used,Multiple labels,Unidentified,57,932,875,0.0611587982832618,,R111-212
+All,chi,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,522,932,877,0.5600858369098712,0.5952109464082098,R111-213
+All,chi,Application domain,Multiple labels,"Element sources, transport and bioavailability",372,932,877,0.39914163090128757,0.4241733181299886,R111-214
+All,chi,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,409,932,877,0.4388412017167382,0.4663625997719498,R111-215
+All,chi,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,240,932,877,0.2575107296137339,0.27366020524515394,R111-216
+All,chi,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,221,932,877,0.2371244635193133,0.2519954389965792,R111-217
+All,chi,Application domain,Multiple labels,Human exposure and environmental health effects,400,932,877,0.4291845493562232,0.45610034207525657,R111-218
+All,chi,Application domain,Multiple labels,Elemental nutrition and endemic disease control,254,932,877,0.27253218884120173,0.2896237172177879,R111-219
+All,chi,Application domain,Multiple labels,Geology for wellness and health resource assessment,0,932,877,0.0,0.0,R111-220
+All,chi,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,99,932,877,0.10622317596566523,0.11288483466362599,R111-221
+All,chi,Application domain,Multiple labels,Other empirical objectives,3,932,877,0.003218884120171674,0.0034207525655644243,R111-222
+All,chi,Application domain,Multiple labels,Insufficient information,55,932,877,0.059012875536480686,,R111-223
+All,chi,Health evidence,Multiple labels,Concentration-based risk estimates,190,932,407,0.20386266094420602,0.4668304668304668,R111-224
+All,chi,Health evidence,Multiple labels,Measured human exposure,127,932,407,0.13626609442060086,0.31203931203931207,R111-225
+All,chi,Health evidence,Multiple labels,Health outcomes,197,932,407,0.2113733905579399,0.48402948402948404,R111-226
+All,chi,Health evidence,Multiple labels,Implemented risk mitigation,116,932,407,0.12446351931330472,0.28501228501228504,R111-227
+All,chi,Health evidence,Multiple labels,Unidentified,525,932,407,0.5633047210300429,,R111-228
+2000—2009,All,Primary method,Single label,Surveys and other methods,757,1230,1153,0.6154471544715447,0.6565481352992194,R111-229
+2000—2009,All,Primary method,Single label,Classical quantitative methods,390,1230,1153,0.3170731707317073,0.3382480485689506,R111-230
+2000—2009,All,Primary method,Single label,AI,6,1230,1153,0.004878048780487805,0.005203816131830009,R111-231
+2000—2009,All,Primary method,Single label,Unknown,77,1230,1153,0.06260162601626017,,R111-232
+2000—2009,All,Study scale,Single label,Microscale,194,1230,1099,0.15772357723577235,0.17652411282984531,R111-233
+2000—2009,All,Study scale,Single label,Mesoscale,671,1230,1099,0.5455284552845528,0.6105550500454959,R111-234
+2000—2009,All,Study scale,Single label,Macroscale,184,1230,1099,0.14959349593495935,0.16742493175614195,R111-235
+2000—2009,All,Study scale,Single label,Multiscale,50,1230,1099,0.04065040650406504,0.04549590536851683,R111-236
+2000—2009,All,Study scale,Single label,Unknown,131,1230,1099,0.10650406504065041,,R111-237
+2000—2009,All,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,38,1230,224,0.030894308943089432,0.16964285714285715,R111-238
+2000—2009,All,Furthest health stage,Mutually exclusive,Measured human exposure,16,1230,224,0.013008130081300813,0.07142857142857142,R111-239
+2000—2009,All,Furthest health stage,Mutually exclusive,Health outcomes,112,1230,224,0.0910569105691057,0.5,R111-240
+2000—2009,All,Furthest health stage,Mutually exclusive,Implemented risk mitigation,58,1230,224,0.04715447154471545,0.25892857142857145,R111-241
+2000—2009,All,Furthest health stage,Mutually exclusive,Unidentified,1006,1230,224,0.8178861788617886,,R111-242
+2000—2009,All,Method groups used,Multiple labels,Surveys and other methods,1107,1230,1165,0.9,0.9502145922746781,R111-243
+2000—2009,All,Method groups used,Multiple labels,Classical quantitative methods,443,1230,1165,0.36016260162601627,0.3802575107296137,R111-244
+2000—2009,All,Method groups used,Multiple labels,AI,11,1230,1165,0.00894308943089431,0.00944206008583691,R111-245
+2000—2009,All,Method groups used,Multiple labels,Unknown,65,1230,1165,0.052845528455284556,,R111-246
+2000—2009,All,Methods used,Multiple labels,Sampling survey or monitoring,776,1230,1165,0.6308943089430894,0.6660944206008583,R111-247
+2000—2009,All,Methods used,Multiple labels,Laboratory measurement,660,1230,1165,0.5365853658536586,0.5665236051502146,R111-248
+2000—2009,All,Methods used,Multiple labels,Isotope tracing,60,1230,1165,0.04878048780487805,0.05150214592274678,R111-249
+2000—2009,All,Methods used,Multiple labels,Speciation or sequential extraction,118,1230,1165,0.0959349593495935,0.10128755364806867,R111-250
+2000—2009,All,Methods used,Multiple labels,Remote sensing or spectroscopy,46,1230,1165,0.03739837398373984,0.039484978540772535,R111-251
+2000—2009,All,Methods used,Multiple labels,GIS mapping or overlay,173,1230,1165,0.14065040650406505,0.14849785407725322,R111-252
+2000—2009,All,Methods used,Multiple labels,Descriptive statistics or simple correlation,457,1230,1165,0.37154471544715445,0.392274678111588,R111-253
+2000—2009,All,Methods used,Multiple labels,Index-based assessment,111,1230,1165,0.09024390243902439,0.09527896995708154,R111-254
+2000—2009,All,Methods used,Multiple labels,Human dose or health risk assessment,50,1230,1165,0.04065040650406504,0.04291845493562232,R111-255
+2000—2009,All,Methods used,Multiple labels,Human biomonitoring,100,1230,1165,0.08130081300813008,0.08583690987124463,R111-256
+2000—2009,All,Methods used,Multiple labels,Epidemiological survey or registry linkage,164,1230,1165,0.13333333333333333,0.1407725321888412,R111-257
+2000—2009,All,Methods used,Multiple labels,Intervention or action assessment,77,1230,1165,0.06260162601626017,0.06609442060085836,R111-258
+2000—2009,All,Methods used,Multiple labels,Process experiment or mechanistic analysis,57,1230,1165,0.046341463414634146,0.048927038626609444,R111-259
+2000—2009,All,Methods used,Multiple labels,Other applied methods,208,1230,1165,0.16910569105691056,0.17854077253218884,R111-260
+2000—2009,All,Methods used,Multiple labels,Kriging,76,1230,1165,0.061788617886178863,0.06523605150214593,R111-261
+2000—2009,All,Methods used,Multiple labels,Inverse distance weighting,13,1230,1165,0.01056910569105691,0.011158798283261802,R111-262
+2000—2009,All,Methods used,Multiple labels,Other geostatistics or spatial interpolation,53,1230,1165,0.043089430894308944,0.045493562231759654,R111-263
+2000—2009,All,Methods used,Multiple labels,Principal component analysis,56,1230,1165,0.04552845528455285,0.048068669527897,R111-264
+2000—2009,All,Methods used,Multiple labels,Factor analysis,35,1230,1165,0.028455284552845527,0.030042918454935622,R111-265
+2000—2009,All,Methods used,Multiple labels,Cluster analysis,43,1230,1165,0.034959349593495934,0.03690987124463519,R111-266
+2000—2009,All,Methods used,Multiple labels,Positive matrix factorization (PMF),3,1230,1165,0.0024390243902439024,0.002575107296137339,R111-267
+2000—2009,All,Methods used,Multiple labels,APCS and associated regression,0,1230,1165,0.0,0.0,R111-268
+2000—2009,All,Methods used,Multiple labels,Other receptor models,0,1230,1165,0.0,0.0,R111-269
+2000—2009,All,Methods used,Multiple labels,Other multivariate statistics,50,1230,1165,0.04065040650406504,0.04291845493562232,R111-270
+2000—2009,All,Methods used,Multiple labels,Compositional data analysis,0,1230,1165,0.0,0.0,R111-271
+2000—2009,All,Methods used,Multiple labels,Fractals or multifractals,14,1230,1165,0.011382113821138212,0.01201716738197425,R111-272
+2000—2009,All,Methods used,Multiple labels,Geodetector,0,1230,1165,0.0,0.0,R111-273
+2000—2009,All,Methods used,Multiple labels,Spatial statistics or spatial association models,25,1230,1165,0.02032520325203252,0.02145922746781116,R111-274
+2000—2009,All,Methods used,Multiple labels,Regression,55,1230,1165,0.044715447154471545,0.04721030042918455,R111-275
+2000—2009,All,Methods used,Multiple labels,Bayesian methods,8,1230,1165,0.0065040650406504065,0.0068669527896995704,R111-276
+2000—2009,All,Methods used,Multiple labels,Monte Carlo simulation,10,1230,1165,0.008130081300813009,0.008583690987124463,R111-277
+2000—2009,All,Methods used,Multiple labels,Other quantitative simulation or process modeling,90,1230,1165,0.07317073170731707,0.07725321888412018,R111-278
+2000—2009,All,Methods used,Multiple labels,Other classical quantitative methods,107,1230,1165,0.08699186991869919,0.09184549356223176,R111-279
+2000—2009,All,Methods used,Multiple labels,Random forests and variants,0,1230,1165,0.0,0.0,R111-280
+2000—2009,All,Methods used,Multiple labels,Gradient boosting and other boosting,0,1230,1165,0.0,0.0,R111-281
+2000—2009,All,Methods used,Multiple labels,Support vector machines,0,1230,1165,0.0,0.0,R111-282
+2000—2009,All,Methods used,Multiple labels,Shallow or unspecified neural networks,6,1230,1165,0.004878048780487805,0.005150214592274678,R111-283
+2000—2009,All,Methods used,Multiple labels,Deep learning,0,1230,1165,0.0,0.0,R111-284
+2000—2009,All,Methods used,Multiple labels,Decision trees,5,1230,1165,0.0040650406504065045,0.004291845493562232,R111-285
+2000—2009,All,Methods used,Multiple labels,Other ensembles,0,1230,1165,0.0,0.0,R111-286
+2000—2009,All,Methods used,Multiple labels,Other or unspecified machine learning,0,1230,1165,0.0,0.0,R111-287
+2000—2009,All,Methods used,Multiple labels,Unidentified,65,1230,1165,0.052845528455284556,,R111-288
+2000—2009,All,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,585,1230,1168,0.47560975609756095,0.5008561643835616,R111-289
+2000—2009,All,Application domain,Multiple labels,"Element sources, transport and bioavailability",715,1230,1168,0.5813008130081301,0.6121575342465754,R111-290
+2000—2009,All,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,500,1230,1168,0.4065040650406504,0.4280821917808219,R111-291
+2000—2009,All,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,362,1230,1168,0.2943089430894309,0.3099315068493151,R111-292
+2000—2009,All,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,133,1230,1168,0.108130081300813,0.11386986301369863,R111-293
+2000—2009,All,Application domain,Multiple labels,Human exposure and environmental health effects,244,1230,1168,0.1983739837398374,0.2089041095890411,R111-294
+2000—2009,All,Application domain,Multiple labels,Elemental nutrition and endemic disease control,178,1230,1168,0.14471544715447154,0.1523972602739726,R111-295
+2000—2009,All,Application domain,Multiple labels,Geology for wellness and health resource assessment,1,1230,1168,0.0008130081300813008,0.0008561643835616438,R111-296
+2000—2009,All,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,253,1230,1168,0.2056910569105691,0.2166095890410959,R111-297
+2000—2009,All,Application domain,Multiple labels,Other empirical objectives,5,1230,1168,0.0040650406504065045,0.004280821917808219,R111-298
+2000—2009,All,Application domain,Multiple labels,Insufficient information,62,1230,1168,0.05040650406504065,,R111-299
+2000—2009,All,Health evidence,Multiple labels,Concentration-based risk estimates,48,1230,224,0.03902439024390244,0.21428571428571427,R111-300
+2000—2009,All,Health evidence,Multiple labels,Measured human exposure,100,1230,224,0.08130081300813008,0.44642857142857145,R111-301
+2000—2009,All,Health evidence,Multiple labels,Health outcomes,154,1230,224,0.12520325203252033,0.6875,R111-302
+2000—2009,All,Health evidence,Multiple labels,Implemented risk mitigation,58,1230,224,0.04715447154471545,0.25892857142857145,R111-303
+2000—2009,All,Health evidence,Multiple labels,Unidentified,1006,1230,224,0.8178861788617886,,R111-304
+2000—2009,eng,Primary method,Single label,Surveys and other methods,586,1008,953,0.5813492063492064,0.614900314795383,R111-305
+2000—2009,eng,Primary method,Single label,Classical quantitative methods,361,1008,953,0.35813492063492064,0.378803777544596,R111-306
+2000—2009,eng,Primary method,Single label,AI,6,1008,953,0.005952380952380952,0.0062959076600209865,R111-307
+2000—2009,eng,Primary method,Single label,Unknown,55,1008,953,0.054563492063492064,,R111-308
+2000—2009,eng,Study scale,Single label,Microscale,182,1008,915,0.18055555555555555,0.1989071038251366,R111-309
+2000—2009,eng,Study scale,Single label,Mesoscale,530,1008,915,0.5257936507936508,0.5792349726775956,R111-310
+2000—2009,eng,Study scale,Single label,Macroscale,154,1008,915,0.1527777777777778,0.16830601092896175,R111-311
+2000—2009,eng,Study scale,Single label,Multiscale,49,1008,915,0.04861111111111111,0.053551912568306013,R111-312
+2000—2009,eng,Study scale,Single label,Unknown,93,1008,915,0.09226190476190477,,R111-313
+2000—2009,eng,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,36,1008,117,0.03571428571428571,0.3076923076923077,R111-314
+2000—2009,eng,Furthest health stage,Mutually exclusive,Measured human exposure,11,1008,117,0.010912698412698412,0.09401709401709402,R111-315
+2000—2009,eng,Furthest health stage,Mutually exclusive,Health outcomes,55,1008,117,0.054563492063492064,0.4700854700854701,R111-316
+2000—2009,eng,Furthest health stage,Mutually exclusive,Implemented risk mitigation,15,1008,117,0.01488095238095238,0.1282051282051282,R111-317
+2000—2009,eng,Furthest health stage,Mutually exclusive,Unidentified,891,1008,117,0.8839285714285714,,R111-318
+2000—2009,eng,Method groups used,Multiple labels,Surveys and other methods,912,1008,965,0.9047619047619048,0.9450777202072539,R111-319
+2000—2009,eng,Method groups used,Multiple labels,Classical quantitative methods,406,1008,965,0.4027777777777778,0.42072538860103625,R111-320
+2000—2009,eng,Method groups used,Multiple labels,AI,11,1008,965,0.010912698412698412,0.011398963730569948,R111-321
+2000—2009,eng,Method groups used,Multiple labels,Unknown,43,1008,965,0.04265873015873016,,R111-322
+2000—2009,eng,Methods used,Multiple labels,Sampling survey or monitoring,659,1008,965,0.6537698412698413,0.6829015544041451,R111-323
+2000—2009,eng,Methods used,Multiple labels,Laboratory measurement,549,1008,965,0.5446428571428571,0.5689119170984456,R111-324
+2000—2009,eng,Methods used,Multiple labels,Isotope tracing,59,1008,965,0.05853174603174603,0.061139896373056994,R111-325
+2000—2009,eng,Methods used,Multiple labels,Speciation or sequential extraction,112,1008,965,0.1111111111111111,0.11606217616580311,R111-326
+2000—2009,eng,Methods used,Multiple labels,Remote sensing or spectroscopy,43,1008,965,0.04265873015873016,0.04455958549222798,R111-327
+2000—2009,eng,Methods used,Multiple labels,GIS mapping or overlay,154,1008,965,0.1527777777777778,0.15958549222797927,R111-328
+2000—2009,eng,Methods used,Multiple labels,Descriptive statistics or simple correlation,362,1008,965,0.35912698412698413,0.37512953367875645,R111-329
+2000—2009,eng,Methods used,Multiple labels,Index-based assessment,95,1008,965,0.09424603174603174,0.09844559585492228,R111-330
+2000—2009,eng,Methods used,Multiple labels,Human dose or health risk assessment,46,1008,965,0.04563492063492063,0.04766839378238342,R111-331
+2000—2009,eng,Methods used,Multiple labels,Human biomonitoring,36,1008,965,0.03571428571428571,0.03730569948186528,R111-332
+2000—2009,eng,Methods used,Multiple labels,Epidemiological survey or registry linkage,66,1008,965,0.06547619047619048,0.06839378238341969,R111-333
+2000—2009,eng,Methods used,Multiple labels,Intervention or action assessment,33,1008,965,0.03273809523809524,0.03419689119170984,R111-334
+2000—2009,eng,Methods used,Multiple labels,Process experiment or mechanistic analysis,54,1008,965,0.05357142857142857,0.05595854922279793,R111-335
+2000—2009,eng,Methods used,Multiple labels,Other applied methods,182,1008,965,0.18055555555555555,0.18860103626943006,R111-336
+2000—2009,eng,Methods used,Multiple labels,Kriging,70,1008,965,0.06944444444444445,0.07253886010362694,R111-337
+2000—2009,eng,Methods used,Multiple labels,Inverse distance weighting,8,1008,965,0.007936507936507936,0.008290155440414507,R111-338
+2000—2009,eng,Methods used,Multiple labels,Other geostatistics or spatial interpolation,47,1008,965,0.04662698412698413,0.04870466321243523,R111-339
+2000—2009,eng,Methods used,Multiple labels,Principal component analysis,53,1008,965,0.05257936507936508,0.054922279792746116,R111-340
+2000—2009,eng,Methods used,Multiple labels,Factor analysis,34,1008,965,0.03373015873015873,0.035233160621761656,R111-341
+2000—2009,eng,Methods used,Multiple labels,Cluster analysis,40,1008,965,0.03968253968253968,0.04145077720207254,R111-342
+2000—2009,eng,Methods used,Multiple labels,Positive matrix factorization (PMF),3,1008,965,0.002976190476190476,0.0031088082901554403,R111-343
+2000—2009,eng,Methods used,Multiple labels,APCS and associated regression,0,1008,965,0.0,0.0,R111-344
+2000—2009,eng,Methods used,Multiple labels,Other receptor models,0,1008,965,0.0,0.0,R111-345
+2000—2009,eng,Methods used,Multiple labels,Other multivariate statistics,48,1008,965,0.047619047619047616,0.049740932642487044,R111-346
+2000—2009,eng,Methods used,Multiple labels,Compositional data analysis,0,1008,965,0.0,0.0,R111-347
+2000—2009,eng,Methods used,Multiple labels,Fractals or multifractals,14,1008,965,0.013888888888888888,0.014507772020725389,R111-348
+2000—2009,eng,Methods used,Multiple labels,Geodetector,0,1008,965,0.0,0.0,R111-349
+2000—2009,eng,Methods used,Multiple labels,Spatial statistics or spatial association models,20,1008,965,0.01984126984126984,0.02072538860103627,R111-350
+2000—2009,eng,Methods used,Multiple labels,Regression,51,1008,965,0.050595238095238096,0.05284974093264249,R111-351
+2000—2009,eng,Methods used,Multiple labels,Bayesian methods,8,1008,965,0.007936507936507936,0.008290155440414507,R111-352
+2000—2009,eng,Methods used,Multiple labels,Monte Carlo simulation,10,1008,965,0.00992063492063492,0.010362694300518135,R111-353
+2000—2009,eng,Methods used,Multiple labels,Other quantitative simulation or process modeling,90,1008,965,0.08928571428571429,0.09326424870466321,R111-354
+2000—2009,eng,Methods used,Multiple labels,Other classical quantitative methods,93,1008,965,0.09226190476190477,0.09637305699481866,R111-355
+2000—2009,eng,Methods used,Multiple labels,Random forests and variants,0,1008,965,0.0,0.0,R111-356
+2000—2009,eng,Methods used,Multiple labels,Gradient boosting and other boosting,0,1008,965,0.0,0.0,R111-357
+2000—2009,eng,Methods used,Multiple labels,Support vector machines,0,1008,965,0.0,0.0,R111-358
+2000—2009,eng,Methods used,Multiple labels,Shallow or unspecified neural networks,6,1008,965,0.005952380952380952,0.0062176165803108805,R111-359
+2000—2009,eng,Methods used,Multiple labels,Deep learning,0,1008,965,0.0,0.0,R111-360
+2000—2009,eng,Methods used,Multiple labels,Decision trees,5,1008,965,0.00496031746031746,0.0051813471502590676,R111-361
+2000—2009,eng,Methods used,Multiple labels,Other ensembles,0,1008,965,0.0,0.0,R111-362
+2000—2009,eng,Methods used,Multiple labels,Other or unspecified machine learning,0,1008,965,0.0,0.0,R111-363
+2000—2009,eng,Methods used,Multiple labels,Unidentified,43,1008,965,0.04265873015873016,,R111-364
+2000—2009,eng,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,512,1008,967,0.5079365079365079,0.5294725956566702,R111-365
+2000—2009,eng,Application domain,Multiple labels,"Element sources, transport and bioavailability",670,1008,967,0.6646825396825397,0.6928645294725957,R111-366
+2000—2009,eng,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,469,1008,967,0.4652777777777778,0.48500517063081694,R111-367
+2000—2009,eng,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,281,1008,967,0.2787698412698413,0.2905894519131334,R111-368
+2000—2009,eng,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,93,1008,967,0.09226190476190477,0.09617373319544985,R111-369
+2000—2009,eng,Application domain,Multiple labels,Human exposure and environmental health effects,140,1008,967,0.1388888888888889,0.14477766287487073,R111-370
+2000—2009,eng,Application domain,Multiple labels,Elemental nutrition and endemic disease control,57,1008,967,0.05654761904761905,0.05894519131334023,R111-371
+2000—2009,eng,Application domain,Multiple labels,Geology for wellness and health resource assessment,1,1008,967,0.000992063492063492,0.001034126163391934,R111-372
+2000—2009,eng,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,222,1008,967,0.22023809523809523,0.2295760082730093,R111-373
+2000—2009,eng,Application domain,Multiple labels,Other empirical objectives,4,1008,967,0.003968253968253968,0.004136504653567736,R111-374
+2000—2009,eng,Application domain,Multiple labels,Insufficient information,41,1008,967,0.040674603174603176,,R111-375
+2000—2009,eng,Health evidence,Multiple labels,Concentration-based risk estimates,44,1008,117,0.04365079365079365,0.37606837606837606,R111-376
+2000—2009,eng,Health evidence,Multiple labels,Measured human exposure,36,1008,117,0.03571428571428571,0.3076923076923077,R111-377
+2000—2009,eng,Health evidence,Multiple labels,Health outcomes,58,1008,117,0.057539682539682536,0.49572649572649574,R111-378
+2000—2009,eng,Health evidence,Multiple labels,Implemented risk mitigation,15,1008,117,0.01488095238095238,0.1282051282051282,R111-379
+2000—2009,eng,Health evidence,Multiple labels,Unidentified,891,1008,117,0.8839285714285714,,R111-380
+2000—2009,chi,Primary method,Single label,Surveys and other methods,171,222,200,0.7702702702702703,0.855,R111-381
+2000—2009,chi,Primary method,Single label,Classical quantitative methods,29,222,200,0.13063063063063063,0.145,R111-382
+2000—2009,chi,Primary method,Single label,AI,0,222,200,0.0,0.0,R111-383
+2000—2009,chi,Primary method,Single label,Unknown,22,222,200,0.0990990990990991,,R111-384
+2000—2009,chi,Study scale,Single label,Microscale,12,222,184,0.05405405405405406,0.06521739130434782,R111-385
+2000—2009,chi,Study scale,Single label,Mesoscale,141,222,184,0.6351351351351351,0.7663043478260869,R111-386
+2000—2009,chi,Study scale,Single label,Macroscale,30,222,184,0.13513513513513514,0.16304347826086957,R111-387
+2000—2009,chi,Study scale,Single label,Multiscale,1,222,184,0.0045045045045045045,0.005434782608695652,R111-388
+2000—2009,chi,Study scale,Single label,Unknown,38,222,184,0.17117117117117117,,R111-389
+2000—2009,chi,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,2,222,107,0.009009009009009009,0.018691588785046728,R111-390
+2000—2009,chi,Furthest health stage,Mutually exclusive,Measured human exposure,5,222,107,0.02252252252252252,0.04672897196261682,R111-391
+2000—2009,chi,Furthest health stage,Mutually exclusive,Health outcomes,57,222,107,0.25675675675675674,0.5327102803738317,R111-392
+2000—2009,chi,Furthest health stage,Mutually exclusive,Implemented risk mitigation,43,222,107,0.19369369369369369,0.40186915887850466,R111-393
+2000—2009,chi,Furthest health stage,Mutually exclusive,Unidentified,115,222,107,0.5180180180180181,,R111-394
+2000—2009,chi,Method groups used,Multiple labels,Surveys and other methods,195,222,200,0.8783783783783784,0.975,R111-395
+2000—2009,chi,Method groups used,Multiple labels,Classical quantitative methods,37,222,200,0.16666666666666666,0.185,R111-396
+2000—2009,chi,Method groups used,Multiple labels,AI,0,222,200,0.0,0.0,R111-397
+2000—2009,chi,Method groups used,Multiple labels,Unknown,22,222,200,0.0990990990990991,,R111-398
+2000—2009,chi,Methods used,Multiple labels,Sampling survey or monitoring,117,222,200,0.527027027027027,0.585,R111-399
+2000—2009,chi,Methods used,Multiple labels,Laboratory measurement,111,222,200,0.5,0.555,R111-400
+2000—2009,chi,Methods used,Multiple labels,Isotope tracing,1,222,200,0.0045045045045045045,0.005,R111-401
+2000—2009,chi,Methods used,Multiple labels,Speciation or sequential extraction,6,222,200,0.02702702702702703,0.03,R111-402
+2000—2009,chi,Methods used,Multiple labels,Remote sensing or spectroscopy,3,222,200,0.013513513513513514,0.015,R111-403
+2000—2009,chi,Methods used,Multiple labels,GIS mapping or overlay,19,222,200,0.08558558558558559,0.095,R111-404
+2000—2009,chi,Methods used,Multiple labels,Descriptive statistics or simple correlation,95,222,200,0.42792792792792794,0.475,R111-405
+2000—2009,chi,Methods used,Multiple labels,Index-based assessment,16,222,200,0.07207207207207207,0.08,R111-406
+2000—2009,chi,Methods used,Multiple labels,Human dose or health risk assessment,4,222,200,0.018018018018018018,0.02,R111-407
+2000—2009,chi,Methods used,Multiple labels,Human biomonitoring,64,222,200,0.2882882882882883,0.32,R111-408
+2000—2009,chi,Methods used,Multiple labels,Epidemiological survey or registry linkage,98,222,200,0.44144144144144143,0.49,R111-409
+2000—2009,chi,Methods used,Multiple labels,Intervention or action assessment,44,222,200,0.1981981981981982,0.22,R111-410
+2000—2009,chi,Methods used,Multiple labels,Process experiment or mechanistic analysis,3,222,200,0.013513513513513514,0.015,R111-411
+2000—2009,chi,Methods used,Multiple labels,Other applied methods,26,222,200,0.11711711711711711,0.13,R111-412
+2000—2009,chi,Methods used,Multiple labels,Kriging,6,222,200,0.02702702702702703,0.03,R111-413
+2000—2009,chi,Methods used,Multiple labels,Inverse distance weighting,5,222,200,0.02252252252252252,0.025,R111-414
+2000—2009,chi,Methods used,Multiple labels,Other geostatistics or spatial interpolation,6,222,200,0.02702702702702703,0.03,R111-415
+2000—2009,chi,Methods used,Multiple labels,Principal component analysis,3,222,200,0.013513513513513514,0.015,R111-416
+2000—2009,chi,Methods used,Multiple labels,Factor analysis,1,222,200,0.0045045045045045045,0.005,R111-417
+2000—2009,chi,Methods used,Multiple labels,Cluster analysis,3,222,200,0.013513513513513514,0.015,R111-418
+2000—2009,chi,Methods used,Multiple labels,Positive matrix factorization (PMF),0,222,200,0.0,0.0,R111-419
+2000—2009,chi,Methods used,Multiple labels,APCS and associated regression,0,222,200,0.0,0.0,R111-420
+2000—2009,chi,Methods used,Multiple labels,Other receptor models,0,222,200,0.0,0.0,R111-421
+2000—2009,chi,Methods used,Multiple labels,Other multivariate statistics,2,222,200,0.009009009009009009,0.01,R111-422
+2000—2009,chi,Methods used,Multiple labels,Compositional data analysis,0,222,200,0.0,0.0,R111-423
+2000—2009,chi,Methods used,Multiple labels,Fractals or multifractals,0,222,200,0.0,0.0,R111-424
+2000—2009,chi,Methods used,Multiple labels,Geodetector,0,222,200,0.0,0.0,R111-425
+2000—2009,chi,Methods used,Multiple labels,Spatial statistics or spatial association models,5,222,200,0.02252252252252252,0.025,R111-426
+2000—2009,chi,Methods used,Multiple labels,Regression,4,222,200,0.018018018018018018,0.02,R111-427
+2000—2009,chi,Methods used,Multiple labels,Bayesian methods,0,222,200,0.0,0.0,R111-428
+2000—2009,chi,Methods used,Multiple labels,Monte Carlo simulation,0,222,200,0.0,0.0,R111-429
+2000—2009,chi,Methods used,Multiple labels,Other quantitative simulation or process modeling,0,222,200,0.0,0.0,R111-430
+2000—2009,chi,Methods used,Multiple labels,Other classical quantitative methods,14,222,200,0.06306306306306306,0.07,R111-431
+2000—2009,chi,Methods used,Multiple labels,Random forests and variants,0,222,200,0.0,0.0,R111-432
+2000—2009,chi,Methods used,Multiple labels,Gradient boosting and other boosting,0,222,200,0.0,0.0,R111-433
+2000—2009,chi,Methods used,Multiple labels,Support vector machines,0,222,200,0.0,0.0,R111-434
+2000—2009,chi,Methods used,Multiple labels,Shallow or unspecified neural networks,0,222,200,0.0,0.0,R111-435
+2000—2009,chi,Methods used,Multiple labels,Deep learning,0,222,200,0.0,0.0,R111-436
+2000—2009,chi,Methods used,Multiple labels,Decision trees,0,222,200,0.0,0.0,R111-437
+2000—2009,chi,Methods used,Multiple labels,Other ensembles,0,222,200,0.0,0.0,R111-438
+2000—2009,chi,Methods used,Multiple labels,Other or unspecified machine learning,0,222,200,0.0,0.0,R111-439
+2000—2009,chi,Methods used,Multiple labels,Unidentified,22,222,200,0.0990990990990991,,R111-440
+2000—2009,chi,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,73,222,201,0.32882882882882886,0.36318407960199006,R111-441
+2000—2009,chi,Application domain,Multiple labels,"Element sources, transport and bioavailability",45,222,201,0.20270270270270271,0.22388059701492538,R111-442
+2000—2009,chi,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,31,222,201,0.13963963963963963,0.15422885572139303,R111-443
+2000—2009,chi,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,81,222,201,0.36486486486486486,0.40298507462686567,R111-444
+2000—2009,chi,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,40,222,201,0.18018018018018017,0.19900497512437812,R111-445
+2000—2009,chi,Application domain,Multiple labels,Human exposure and environmental health effects,104,222,201,0.46846846846846846,0.5174129353233831,R111-446
+2000—2009,chi,Application domain,Multiple labels,Elemental nutrition and endemic disease control,121,222,201,0.545045045045045,0.6019900497512438,R111-447
+2000—2009,chi,Application domain,Multiple labels,Geology for wellness and health resource assessment,0,222,201,0.0,0.0,R111-448
+2000—2009,chi,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,31,222,201,0.13963963963963963,0.15422885572139303,R111-449
+2000—2009,chi,Application domain,Multiple labels,Other empirical objectives,1,222,201,0.0045045045045045045,0.004975124378109453,R111-450
+2000—2009,chi,Application domain,Multiple labels,Insufficient information,21,222,201,0.0945945945945946,,R111-451
+2000—2009,chi,Health evidence,Multiple labels,Concentration-based risk estimates,4,222,107,0.018018018018018018,0.037383177570093455,R111-452
+2000—2009,chi,Health evidence,Multiple labels,Measured human exposure,64,222,107,0.2882882882882883,0.5981308411214953,R111-453
+2000—2009,chi,Health evidence,Multiple labels,Health outcomes,96,222,107,0.43243243243243246,0.897196261682243,R111-454
+2000—2009,chi,Health evidence,Multiple labels,Implemented risk mitigation,43,222,107,0.19369369369369369,0.40186915887850466,R111-455
+2000—2009,chi,Health evidence,Multiple labels,Unidentified,115,222,107,0.5180180180180181,,R111-456
+2010—2018,All,Primary method,Single label,Surveys and other methods,2116,3847,3668,0.5500389914218872,0.5768811341330425,R111-457
+2010—2018,All,Primary method,Single label,Classical quantitative methods,1504,3847,3668,0.39095399012217313,0.4100327153762268,R111-458
+2010—2018,All,Primary method,Single label,AI,48,3847,3668,0.012477255003899143,0.013086150490730643,R111-459
+2010—2018,All,Primary method,Single label,Unknown,179,3847,3668,0.04652976345204055,,R111-460
+2010—2018,All,Study scale,Single label,Microscale,508,3847,3521,0.13205094879126592,0.14427719397898325,R111-461
+2010—2018,All,Study scale,Single label,Mesoscale,2380,3847,3521,0.6186638939433324,0.6759443339960238,R111-462
+2010—2018,All,Study scale,Single label,Macroscale,500,3847,3521,0.12997140629061607,0.14200511218403863,R111-463
+2010—2018,All,Study scale,Single label,Multiscale,133,3847,3521,0.034572394073303876,0.03777335984095427,R111-464
+2010—2018,All,Study scale,Single label,Unknown,326,3847,3521,0.08474135690148167,,R111-465
+2010—2018,All,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,408,3847,724,0.1060566675331427,0.56353591160221,R111-466
+2010—2018,All,Furthest health stage,Mutually exclusive,Measured human exposure,44,3847,724,0.011437483753574213,0.06077348066298342,R111-467
+2010—2018,All,Furthest health stage,Mutually exclusive,Health outcomes,174,3847,724,0.04523004938913439,0.24033149171270718,R111-468
+2010—2018,All,Furthest health stage,Mutually exclusive,Implemented risk mitigation,98,3847,724,0.02547439563296075,0.13535911602209943,R111-469
+2010—2018,All,Furthest health stage,Mutually exclusive,Unidentified,3123,3847,724,0.8118014036911879,,R111-470
+2010—2018,All,Method groups used,Multiple labels,Surveys and other methods,3529,3847,3701,0.9173381855991681,0.9535260740340449,R111-471
+2010—2018,All,Method groups used,Multiple labels,Classical quantitative methods,1708,3847,3701,0.4439823238887445,0.46149689273169414,R111-472
+2010—2018,All,Method groups used,Multiple labels,AI,59,3847,3701,0.015336625942292695,0.015941637395298566,R111-473
+2010—2018,All,Method groups used,Multiple labels,Unknown,146,3847,3701,0.03795165063685989,,R111-474
+2010—2018,All,Methods used,Multiple labels,Sampling survey or monitoring,2382,3847,3701,0.6191837795684949,0.6436098351796812,R111-475
+2010—2018,All,Methods used,Multiple labels,Laboratory measurement,2068,3847,3701,0.537561736417988,0.5587679005674142,R111-476
+2010—2018,All,Methods used,Multiple labels,Isotope tracing,272,3847,3701,0.07070444502209514,0.07349365036476628,R111-477
+2010—2018,All,Methods used,Multiple labels,Speciation or sequential extraction,419,3847,3701,0.10891603847153626,0.11321264523101865,R111-478
+2010—2018,All,Methods used,Multiple labels,Remote sensing or spectroscopy,148,3847,3701,0.038471536262022356,0.039989192110240476,R111-479
+2010—2018,All,Methods used,Multiple labels,GIS mapping or overlay,602,3847,3701,0.15648557317390174,0.162658740880843,R111-480
+2010—2018,All,Methods used,Multiple labels,Descriptive statistics or simple correlation,1395,3847,3701,0.3626202235508188,0.3769251553634153,R111-481
+2010—2018,All,Methods used,Multiple labels,Index-based assessment,1088,3847,3701,0.28281778008838054,0.2939746014590651,R111-482
+2010—2018,All,Methods used,Multiple labels,Human dose or health risk assessment,438,3847,3701,0.11385495191057968,0.11834639286679276,R111-483
+2010—2018,All,Methods used,Multiple labels,Human biomonitoring,145,3847,3701,0.03769170782427866,0.03917860037827614,R111-484
+2010—2018,All,Methods used,Multiple labels,Epidemiological survey or registry linkage,232,3847,3701,0.06030673251884586,0.06268576060524182,R111-485
+2010—2018,All,Methods used,Multiple labels,Intervention or action assessment,123,3847,3701,0.03197296594749155,0.03323426101053769,R111-486
+2010—2018,All,Methods used,Multiple labels,Process experiment or mechanistic analysis,193,3847,3701,0.0501689628281778,0.052148068089705485,R111-487
+2010—2018,All,Methods used,Multiple labels,Other applied methods,576,3847,3701,0.1497270600467897,0.15563361253715213,R111-488
+2010—2018,All,Methods used,Multiple labels,Kriging,183,3847,3701,0.04756953470236548,0.04944609564982437,R111-489
+2010—2018,All,Methods used,Multiple labels,Inverse distance weighting,45,3847,3701,0.011697426566155446,0.012158875979465009,R111-490
+2010—2018,All,Methods used,Multiple labels,Other geostatistics or spatial interpolation,217,3847,3701,0.05640759033012737,0.05863280194542016,R111-491
+2010—2018,All,Methods used,Multiple labels,Principal component analysis,401,3847,3701,0.10423706784507408,0.10834909483923263,R111-492
+2010—2018,All,Methods used,Multiple labels,Factor analysis,160,3847,3701,0.041590850012997144,0.04323155903809781,R111-493
+2010—2018,All,Methods used,Multiple labels,Cluster analysis,226,3847,3701,0.05874707564335846,0.06106457714131316,R111-494
+2010—2018,All,Methods used,Multiple labels,Positive matrix factorization (PMF),31,3847,3701,0.008058227190018197,0.008376114563631451,R111-495
+2010—2018,All,Methods used,Multiple labels,APCS and associated regression,8,3847,3701,0.002079542500649857,0.0021615779519048904,R111-496
+2010—2018,All,Methods used,Multiple labels,Other receptor models,15,3847,3701,0.003899142188718482,0.00405295865982167,R111-497
+2010—2018,All,Methods used,Multiple labels,Other multivariate statistics,202,3847,3701,0.05250844814140889,0.054579843285598485,R111-498
+2010—2018,All,Methods used,Multiple labels,Compositional data analysis,44,3847,3701,0.011437483753574213,0.011888678735476898,R111-499
+2010—2018,All,Methods used,Multiple labels,Fractals or multifractals,62,3847,3701,0.016116454380036394,0.016752229127262902,R111-500
+2010—2018,All,Methods used,Multiple labels,Geodetector,5,3847,3701,0.0012997140629061607,0.0013509862199405566,R111-501
+2010—2018,All,Methods used,Multiple labels,Spatial statistics or spatial association models,123,3847,3701,0.03197296594749155,0.03323426101053769,R111-502
+2010—2018,All,Methods used,Multiple labels,Regression,219,3847,3701,0.05692747595528984,0.05917319643339638,R111-503
+2010—2018,All,Methods used,Multiple labels,Bayesian methods,30,3847,3701,0.007798284377436964,0.00810591731964334,R111-504
+2010—2018,All,Methods used,Multiple labels,Monte Carlo simulation,22,3847,3701,0.005718741876787107,0.005944339367738449,R111-505
+2010—2018,All,Methods used,Multiple labels,Other quantitative simulation or process modeling,261,3847,3701,0.06784507408370159,0.07052148068089706,R111-506
+2010—2018,All,Methods used,Multiple labels,Other classical quantitative methods,274,3847,3701,0.0712243306472576,0.07403404485274251,R111-507
+2010—2018,All,Methods used,Multiple labels,Random forests and variants,18,3847,3701,0.004678970626462178,0.004863550391786004,R111-508
+2010—2018,All,Methods used,Multiple labels,Gradient boosting and other boosting,3,3847,3701,0.0007798284377436964,0.0008105917319643339,R111-509
+2010—2018,All,Methods used,Multiple labels,Support vector machines,3,3847,3701,0.0007798284377436964,0.0008105917319643339,R111-510
+2010—2018,All,Methods used,Multiple labels,Shallow or unspecified neural networks,23,3847,3701,0.005978684689368339,0.006214536611726561,R111-511
+2010—2018,All,Methods used,Multiple labels,Deep learning,0,3847,3701,0.0,0.0,R111-512
+2010—2018,All,Methods used,Multiple labels,Decision trees,16,3847,3701,0.004159085001299714,0.004323155903809781,R111-513
+2010—2018,All,Methods used,Multiple labels,Other ensembles,0,3847,3701,0.0,0.0,R111-514
+2010—2018,All,Methods used,Multiple labels,Other or unspecified machine learning,6,3847,3701,0.0015596568754873928,0.0016211834639286678,R111-515
+2010—2018,All,Methods used,Multiple labels,Unidentified,146,3847,3701,0.03795165063685989,,R111-516
+2010—2018,All,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,1971,3847,3704,0.5123472835976085,0.5321274298056156,R111-517
+2010—2018,All,Application domain,Multiple labels,"Element sources, transport and bioavailability",2569,3847,3704,0.6677930855211853,0.6935745140388769,R111-518
+2010—2018,All,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,2046,3847,3704,0.531842994541201,0.5523758099352052,R111-519
+2010—2018,All,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,1148,3847,3704,0.29841434884325446,0.3099352051835853,R111-520
+2010—2018,All,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,573,3847,3704,0.14894723160904602,0.1546976241900648,R111-521
+2010—2018,All,Application domain,Multiple labels,Human exposure and environmental health effects,767,3847,3704,0.19937613724980505,0.20707343412527,R111-522
+2010—2018,All,Application domain,Multiple labels,Elemental nutrition and endemic disease control,206,3847,3704,0.05354821939173382,0.055615550755939526,R111-523
+2010—2018,All,Application domain,Multiple labels,Geology for wellness and health resource assessment,8,3847,3704,0.002079542500649857,0.0021598272138228943,R111-524
+2010—2018,All,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,597,3847,3704,0.15518585911099558,0.16117710583153347,R111-525
+2010—2018,All,Application domain,Multiple labels,Other empirical objectives,20,3847,3704,0.005198856251624643,0.005399568034557235,R111-526
+2010—2018,All,Application domain,Multiple labels,Insufficient information,143,3847,3704,0.037171822199116196,,R111-527
+2010—2018,All,Health evidence,Multiple labels,Concentration-based risk estimates,430,3847,724,0.11177540940992982,0.5939226519337016,R111-528
+2010—2018,All,Health evidence,Multiple labels,Measured human exposure,146,3847,724,0.03795165063685989,0.20165745856353592,R111-529
+2010—2018,All,Health evidence,Multiple labels,Health outcomes,230,3847,724,0.05978684689368339,0.31767955801104975,R111-530
+2010—2018,All,Health evidence,Multiple labels,Implemented risk mitigation,98,3847,724,0.02547439563296075,0.13535911602209943,R111-531
+2010—2018,All,Health evidence,Multiple labels,Unidentified,3123,3847,724,0.8118014036911879,,R111-532
+2010—2018,eng,Primary method,Single label,Surveys and other methods,1879,3487,3328,0.5388586177229711,0.5646033653846154,R111-533
+2010—2018,eng,Primary method,Single label,Classical quantitative methods,1402,3487,3328,0.4020648121594494,0.42127403846153844,R111-534
+2010—2018,eng,Primary method,Single label,AI,47,3487,3328,0.01347863492973903,0.014122596153846154,R111-535
+2010—2018,eng,Primary method,Single label,Unknown,159,3487,3328,0.04559793518784055,,R111-536
+2010—2018,eng,Study scale,Single label,Microscale,473,3487,3190,0.13564668769716087,0.1482758620689655,R111-537
+2010—2018,eng,Study scale,Single label,Mesoscale,2130,3487,3190,0.6108402638371092,0.6677115987460815,R111-538
+2010—2018,eng,Study scale,Single label,Macroscale,461,3487,3190,0.13220533409807858,0.1445141065830721,R111-539
+2010—2018,eng,Study scale,Single label,Multiscale,126,3487,3190,0.03613421279036421,0.03949843260188088,R111-540
+2010—2018,eng,Study scale,Single label,Unknown,297,3487,3190,0.08517350157728706,,R111-541
+2010—2018,eng,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,372,3487,607,0.10668196157155148,0.6128500823723229,R111-542
+2010—2018,eng,Furthest health stage,Mutually exclusive,Measured human exposure,42,3487,607,0.01204473759678807,0.06919275123558484,R111-543
+2010—2018,eng,Furthest health stage,Mutually exclusive,Health outcomes,144,3487,607,0.04129624318898767,0.2372322899505766,R111-544
+2010—2018,eng,Furthest health stage,Mutually exclusive,Implemented risk mitigation,49,3487,607,0.014052193862919416,0.08072487644151564,R111-545
+2010—2018,eng,Furthest health stage,Mutually exclusive,Unidentified,2880,3487,607,0.8259248637797534,,R111-546
+2010—2018,eng,Method groups used,Multiple labels,Surveys and other methods,3195,3487,3361,0.9162603957556639,0.9506099375185957,R111-547
+2010—2018,eng,Method groups used,Multiple labels,Classical quantitative methods,1589,3487,3361,0.4556925724118153,0.47277595953585244,R111-548
+2010—2018,eng,Method groups used,Multiple labels,AI,58,3487,3361,0.016633209062231143,0.017256768818803926,R111-549
+2010—2018,eng,Method groups used,Multiple labels,Unknown,126,3487,3361,0.03613421279036421,,R111-550
+2010—2018,eng,Methods used,Multiple labels,Sampling survey or monitoring,2157,3487,3361,0.6185833094350445,0.6417732817613805,R111-551
+2010—2018,eng,Methods used,Multiple labels,Laboratory measurement,1880,3487,3361,0.5391453971895612,0.559357334126748,R111-552
+2010—2018,eng,Methods used,Multiple labels,Isotope tracing,269,3487,3361,0.07714367651276169,0.08003570365962512,R111-553
+2010—2018,eng,Methods used,Multiple labels,Speciation or sequential extraction,391,3487,3361,0.11213077143676513,0.11633442427848854,R111-554
+2010—2018,eng,Methods used,Multiple labels,Remote sensing or spectroscopy,141,3487,3361,0.04043590478921709,0.0419518000595061,R111-555
+2010—2018,eng,Methods used,Multiple labels,GIS mapping or overlay,553,3487,3361,0.15858904502437626,0.16453436477238917,R111-556
+2010—2018,eng,Methods used,Multiple labels,Descriptive statistics or simple correlation,1220,3487,3361,0.3498709492400344,0.36298720618863434,R111-557
+2010—2018,eng,Methods used,Multiple labels,Index-based assessment,956,3487,3361,0.27416117006022367,0.28443915501338884,R111-558
+2010—2018,eng,Methods used,Multiple labels,Human dose or health risk assessment,398,3487,3361,0.11413822770289647,0.11841713775662005,R111-559
+2010—2018,eng,Methods used,Multiple labels,Human biomonitoring,98,3487,3361,0.02810438772583883,0.02915798869384112,R111-560
+2010—2018,eng,Methods used,Multiple labels,Epidemiological survey or registry linkage,160,3487,3361,0.045884714654430746,0.047604879500148765,R111-561
+2010—2018,eng,Methods used,Multiple labels,Intervention or action assessment,74,3487,3361,0.02122168052767422,0.022017256768818803,R111-562
+2010—2018,eng,Methods used,Multiple labels,Process experiment or mechanistic analysis,189,3487,3361,0.05420131918554631,0.05623326390955073,R111-563
+2010—2018,eng,Methods used,Multiple labels,Other applied methods,535,3487,3361,0.15342701462575278,0.15917881582862242,R111-564
+2010—2018,eng,Methods used,Multiple labels,Kriging,164,3487,3361,0.04703183252079151,0.048795001487652485,R111-565
+2010—2018,eng,Methods used,Multiple labels,Inverse distance weighting,40,3487,3361,0.011471178663607686,0.011901219875037191,R111-566
+2010—2018,eng,Methods used,Multiple labels,Other geostatistics or spatial interpolation,192,3487,3361,0.05506165758531689,0.05712585540017852,R111-567
+2010—2018,eng,Methods used,Multiple labels,Principal component analysis,386,3487,3361,0.11069687410381417,0.11484677179410889,R111-568
+2010—2018,eng,Methods used,Multiple labels,Factor analysis,147,3487,3361,0.04215658158875824,0.04373698304076168,R111-569
+2010—2018,eng,Methods used,Multiple labels,Cluster analysis,222,3487,3361,0.06366504158302265,0.06605177030645641,R111-570
+2010—2018,eng,Methods used,Multiple labels,Positive matrix factorization (PMF),31,3487,3361,0.008890163464295957,0.009223445403153823,R111-571
+2010—2018,eng,Methods used,Multiple labels,APCS and associated regression,8,3487,3361,0.002294235732721537,0.0023802439750074383,R111-572
+2010—2018,eng,Methods used,Multiple labels,Other receptor models,14,3487,3361,0.00401491253226269,0.0041654269562630165,R111-573
+2010—2018,eng,Methods used,Multiple labels,Other multivariate statistics,197,3487,3361,0.056495554918267854,0.058613507884558165,R111-574
+2010—2018,eng,Methods used,Multiple labels,Compositional data analysis,44,3487,3361,0.012618296529968454,0.01309134186254091,R111-575
+2010—2018,eng,Methods used,Multiple labels,Fractals or multifractals,56,3487,3361,0.01605965012905076,0.016661707825052066,R111-576
+2010—2018,eng,Methods used,Multiple labels,Geodetector,5,3487,3361,0.0014338973329509608,0.001487652484379649,R111-577
+2010—2018,eng,Methods used,Multiple labels,Spatial statistics or spatial association models,110,3487,3361,0.031545741324921134,0.03272835465635228,R111-578
+2010—2018,eng,Methods used,Multiple labels,Regression,211,3487,3361,0.06051046745053054,0.06277893484082119,R111-579
+2010—2018,eng,Methods used,Multiple labels,Bayesian methods,29,3487,3361,0.008316604531115572,0.008628384409401963,R111-580
+2010—2018,eng,Methods used,Multiple labels,Monte Carlo simulation,20,3487,3361,0.005735589331803843,0.005950609937518596,R111-581
+2010—2018,eng,Methods used,Multiple labels,Other quantitative simulation or process modeling,248,3487,3361,0.07112130771436766,0.07378756322523058,R111-582
+2010—2018,eng,Methods used,Multiple labels,Other classical quantitative methods,248,3487,3361,0.07112130771436766,0.07378756322523058,R111-583
+2010—2018,eng,Methods used,Multiple labels,Random forests and variants,18,3487,3361,0.005162030398623459,0.005355548943766736,R111-584
+2010—2018,eng,Methods used,Multiple labels,Gradient boosting and other boosting,3,3487,3361,0.0008603383997705764,0.0008925914906277894,R111-585
+2010—2018,eng,Methods used,Multiple labels,Support vector machines,3,3487,3361,0.0008603383997705764,0.0008925914906277894,R111-586
+2010—2018,eng,Methods used,Multiple labels,Shallow or unspecified neural networks,23,3487,3361,0.00659592773157442,0.006843201428146385,R111-587
+2010—2018,eng,Methods used,Multiple labels,Deep learning,0,3487,3361,0.0,0.0,R111-588
+2010—2018,eng,Methods used,Multiple labels,Decision trees,15,3487,3361,0.004301691998852882,0.0044629574531389465,R111-589
+2010—2018,eng,Methods used,Multiple labels,Other ensembles,0,3487,3361,0.0,0.0,R111-590
+2010—2018,eng,Methods used,Multiple labels,Other or unspecified machine learning,6,3487,3361,0.0017206767995411529,0.0017851829812555787,R111-591
+2010—2018,eng,Methods used,Multiple labels,Unidentified,126,3487,3361,0.03613421279036421,,R111-592
+2010—2018,eng,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,1766,3487,3363,0.5064525379982793,0.5251263752601844,R111-593
+2010—2018,eng,Application domain,Multiple labels,"Element sources, transport and bioavailability",2423,3487,3363,0.6948666475480355,0.7204876598275349,R111-594
+2010—2018,eng,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,1883,3487,3363,0.5400057355893318,0.5599167410050551,R111-595
+2010—2018,eng,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,1055,3487,3363,0.30255233725265274,0.3137079988105858,R111-596
+2010—2018,eng,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,492,3487,3363,0.14109549756237452,0.1462979482604817,R111-597
+2010—2018,eng,Application domain,Multiple labels,Human exposure and environmental health effects,654,3487,3363,0.18755377114998567,0.19446922390722568,R111-598
+2010—2018,eng,Application domain,Multiple labels,Elemental nutrition and endemic disease control,117,3487,3363,0.03355319759105248,0.03479036574487065,R111-599
+2010—2018,eng,Application domain,Multiple labels,Geology for wellness and health resource assessment,8,3487,3363,0.002294235732721537,0.0023788284269997025,R111-600
+2010—2018,eng,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,561,3487,3363,0.1608832807570978,0.16681534344335414,R111-601
+2010—2018,eng,Application domain,Multiple labels,Other empirical objectives,19,3487,3363,0.0054488098652136505,0.005649717514124294,R111-602
+2010—2018,eng,Application domain,Multiple labels,Insufficient information,124,3487,3363,0.03556065385718383,,R111-603
+2010—2018,eng,Health evidence,Multiple labels,Concentration-based risk estimates,391,3487,607,0.11213077143676513,0.6441515650741351,R111-604
+2010—2018,eng,Health evidence,Multiple labels,Measured human exposure,99,3487,607,0.028391167192429023,0.1630971993410214,R111-605
+2010—2018,eng,Health evidence,Multiple labels,Health outcomes,159,3487,607,0.04559793518784055,0.26194398682042835,R111-606
+2010—2018,eng,Health evidence,Multiple labels,Implemented risk mitigation,49,3487,607,0.014052193862919416,0.08072487644151564,R111-607
+2010—2018,eng,Health evidence,Multiple labels,Unidentified,2880,3487,607,0.8259248637797534,,R111-608
+2010—2018,chi,Primary method,Single label,Surveys and other methods,237,360,340,0.6583333333333333,0.6970588235294117,R111-609
+2010—2018,chi,Primary method,Single label,Classical quantitative methods,102,360,340,0.2833333333333333,0.3,R111-610
+2010—2018,chi,Primary method,Single label,AI,1,360,340,0.002777777777777778,0.0029411764705882353,R111-611
+2010—2018,chi,Primary method,Single label,Unknown,20,360,340,0.05555555555555555,,R111-612
+2010—2018,chi,Study scale,Single label,Microscale,35,360,331,0.09722222222222222,0.10574018126888217,R111-613
+2010—2018,chi,Study scale,Single label,Mesoscale,250,360,331,0.6944444444444444,0.7552870090634441,R111-614
+2010—2018,chi,Study scale,Single label,Macroscale,39,360,331,0.10833333333333334,0.11782477341389729,R111-615
+2010—2018,chi,Study scale,Single label,Multiscale,7,360,331,0.019444444444444445,0.021148036253776436,R111-616
+2010—2018,chi,Study scale,Single label,Unknown,29,360,331,0.08055555555555556,,R111-617
+2010—2018,chi,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,36,360,117,0.1,0.3076923076923077,R111-618
+2010—2018,chi,Furthest health stage,Mutually exclusive,Measured human exposure,2,360,117,0.005555555555555556,0.017094017094017096,R111-619
+2010—2018,chi,Furthest health stage,Mutually exclusive,Health outcomes,30,360,117,0.08333333333333333,0.2564102564102564,R111-620
+2010—2018,chi,Furthest health stage,Mutually exclusive,Implemented risk mitigation,49,360,117,0.1361111111111111,0.4188034188034188,R111-621
+2010—2018,chi,Furthest health stage,Mutually exclusive,Unidentified,243,360,117,0.675,,R111-622
+2010—2018,chi,Method groups used,Multiple labels,Surveys and other methods,334,360,340,0.9277777777777778,0.9823529411764705,R111-623
+2010—2018,chi,Method groups used,Multiple labels,Classical quantitative methods,119,360,340,0.33055555555555555,0.35,R111-624
+2010—2018,chi,Method groups used,Multiple labels,AI,1,360,340,0.002777777777777778,0.0029411764705882353,R111-625
+2010—2018,chi,Method groups used,Multiple labels,Unknown,20,360,340,0.05555555555555555,,R111-626
+2010—2018,chi,Methods used,Multiple labels,Sampling survey or monitoring,225,360,340,0.625,0.6617647058823529,R111-627
+2010—2018,chi,Methods used,Multiple labels,Laboratory measurement,188,360,340,0.5222222222222223,0.5529411764705883,R111-628
+2010—2018,chi,Methods used,Multiple labels,Isotope tracing,3,360,340,0.008333333333333333,0.008823529411764706,R111-629
+2010—2018,chi,Methods used,Multiple labels,Speciation or sequential extraction,28,360,340,0.07777777777777778,0.08235294117647059,R111-630
+2010—2018,chi,Methods used,Multiple labels,Remote sensing or spectroscopy,7,360,340,0.019444444444444445,0.020588235294117647,R111-631
+2010—2018,chi,Methods used,Multiple labels,GIS mapping or overlay,49,360,340,0.1361111111111111,0.14411764705882352,R111-632
+2010—2018,chi,Methods used,Multiple labels,Descriptive statistics or simple correlation,175,360,340,0.4861111111111111,0.5147058823529411,R111-633
+2010—2018,chi,Methods used,Multiple labels,Index-based assessment,132,360,340,0.36666666666666664,0.38823529411764707,R111-634
+2010—2018,chi,Methods used,Multiple labels,Human dose or health risk assessment,40,360,340,0.1111111111111111,0.11764705882352941,R111-635
+2010—2018,chi,Methods used,Multiple labels,Human biomonitoring,47,360,340,0.13055555555555556,0.13823529411764707,R111-636
+2010—2018,chi,Methods used,Multiple labels,Epidemiological survey or registry linkage,72,360,340,0.2,0.21176470588235294,R111-637
+2010—2018,chi,Methods used,Multiple labels,Intervention or action assessment,49,360,340,0.1361111111111111,0.14411764705882352,R111-638
+2010—2018,chi,Methods used,Multiple labels,Process experiment or mechanistic analysis,4,360,340,0.011111111111111112,0.011764705882352941,R111-639
+2010—2018,chi,Methods used,Multiple labels,Other applied methods,41,360,340,0.11388888888888889,0.12058823529411765,R111-640
+2010—2018,chi,Methods used,Multiple labels,Kriging,19,360,340,0.05277777777777778,0.05588235294117647,R111-641
+2010—2018,chi,Methods used,Multiple labels,Inverse distance weighting,5,360,340,0.013888888888888888,0.014705882352941176,R111-642
+2010—2018,chi,Methods used,Multiple labels,Other geostatistics or spatial interpolation,25,360,340,0.06944444444444445,0.07352941176470588,R111-643
+2010—2018,chi,Methods used,Multiple labels,Principal component analysis,15,360,340,0.041666666666666664,0.04411764705882353,R111-644
+2010—2018,chi,Methods used,Multiple labels,Factor analysis,13,360,340,0.03611111111111111,0.03823529411764706,R111-645
+2010—2018,chi,Methods used,Multiple labels,Cluster analysis,4,360,340,0.011111111111111112,0.011764705882352941,R111-646
+2010—2018,chi,Methods used,Multiple labels,Positive matrix factorization (PMF),0,360,340,0.0,0.0,R111-647
+2010—2018,chi,Methods used,Multiple labels,APCS and associated regression,0,360,340,0.0,0.0,R111-648
+2010—2018,chi,Methods used,Multiple labels,Other receptor models,1,360,340,0.002777777777777778,0.0029411764705882353,R111-649
+2010—2018,chi,Methods used,Multiple labels,Other multivariate statistics,5,360,340,0.013888888888888888,0.014705882352941176,R111-650
+2010—2018,chi,Methods used,Multiple labels,Compositional data analysis,0,360,340,0.0,0.0,R111-651
+2010—2018,chi,Methods used,Multiple labels,Fractals or multifractals,6,360,340,0.016666666666666666,0.01764705882352941,R111-652
+2010—2018,chi,Methods used,Multiple labels,Geodetector,0,360,340,0.0,0.0,R111-653
+2010—2018,chi,Methods used,Multiple labels,Spatial statistics or spatial association models,13,360,340,0.03611111111111111,0.03823529411764706,R111-654
+2010—2018,chi,Methods used,Multiple labels,Regression,8,360,340,0.022222222222222223,0.023529411764705882,R111-655
+2010—2018,chi,Methods used,Multiple labels,Bayesian methods,1,360,340,0.002777777777777778,0.0029411764705882353,R111-656
+2010—2018,chi,Methods used,Multiple labels,Monte Carlo simulation,2,360,340,0.005555555555555556,0.0058823529411764705,R111-657
+2010—2018,chi,Methods used,Multiple labels,Other quantitative simulation or process modeling,13,360,340,0.03611111111111111,0.03823529411764706,R111-658
+2010—2018,chi,Methods used,Multiple labels,Other classical quantitative methods,26,360,340,0.07222222222222222,0.07647058823529412,R111-659
+2010—2018,chi,Methods used,Multiple labels,Random forests and variants,0,360,340,0.0,0.0,R111-660
+2010—2018,chi,Methods used,Multiple labels,Gradient boosting and other boosting,0,360,340,0.0,0.0,R111-661
+2010—2018,chi,Methods used,Multiple labels,Support vector machines,0,360,340,0.0,0.0,R111-662
+2010—2018,chi,Methods used,Multiple labels,Shallow or unspecified neural networks,0,360,340,0.0,0.0,R111-663
+2010—2018,chi,Methods used,Multiple labels,Deep learning,0,360,340,0.0,0.0,R111-664
+2010—2018,chi,Methods used,Multiple labels,Decision trees,1,360,340,0.002777777777777778,0.0029411764705882353,R111-665
+2010—2018,chi,Methods used,Multiple labels,Other ensembles,0,360,340,0.0,0.0,R111-666
+2010—2018,chi,Methods used,Multiple labels,Other or unspecified machine learning,0,360,340,0.0,0.0,R111-667
+2010—2018,chi,Methods used,Multiple labels,Unidentified,20,360,340,0.05555555555555555,,R111-668
+2010—2018,chi,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,205,360,341,0.5694444444444444,0.6011730205278593,R111-669
+2010—2018,chi,Application domain,Multiple labels,"Element sources, transport and bioavailability",146,360,341,0.40555555555555556,0.4281524926686217,R111-670
+2010—2018,chi,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,163,360,341,0.4527777777777778,0.4780058651026393,R111-671
+2010—2018,chi,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,93,360,341,0.25833333333333336,0.2727272727272727,R111-672
+2010—2018,chi,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,81,360,341,0.225,0.2375366568914956,R111-673
+2010—2018,chi,Application domain,Multiple labels,Human exposure and environmental health effects,113,360,341,0.3138888888888889,0.3313782991202346,R111-674
+2010—2018,chi,Application domain,Multiple labels,Elemental nutrition and endemic disease control,89,360,341,0.24722222222222223,0.26099706744868034,R111-675
+2010—2018,chi,Application domain,Multiple labels,Geology for wellness and health resource assessment,0,360,341,0.0,0.0,R111-676
+2010—2018,chi,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,36,360,341,0.1,0.10557184750733138,R111-677
+2010—2018,chi,Application domain,Multiple labels,Other empirical objectives,1,360,341,0.002777777777777778,0.002932551319648094,R111-678
+2010—2018,chi,Application domain,Multiple labels,Insufficient information,19,360,341,0.05277777777777778,,R111-679
+2010—2018,chi,Health evidence,Multiple labels,Concentration-based risk estimates,39,360,117,0.10833333333333334,0.3333333333333333,R111-680
+2010—2018,chi,Health evidence,Multiple labels,Measured human exposure,47,360,117,0.13055555555555556,0.4017094017094017,R111-681
+2010—2018,chi,Health evidence,Multiple labels,Health outcomes,71,360,117,0.19722222222222222,0.6068376068376068,R111-682
+2010—2018,chi,Health evidence,Multiple labels,Implemented risk mitigation,49,360,117,0.1361111111111111,0.4188034188034188,R111-683
+2010—2018,chi,Health evidence,Multiple labels,Unidentified,243,360,117,0.675,,R111-684
+2019—2025,All,Primary method,Single label,Surveys and other methods,3512,7888,7377,0.44523326572008115,0.47607428493967735,R111-685
+2019—2025,All,Primary method,Single label,Classical quantitative methods,3425,7888,7377,0.43420385395537525,0.46428087298359766,R111-686
+2019—2025,All,Primary method,Single label,AI,440,7888,7377,0.055780933062880324,0.059644842076724956,R111-687
+2019—2025,All,Primary method,Single label,Unknown,511,7888,7377,0.06478194726166328,,R111-688
+2019—2025,All,Study scale,Single label,Microscale,995,7888,7262,0.12614097363083165,0.13701459652988157,R111-689
+2019—2025,All,Study scale,Single label,Mesoscale,5196,7888,7262,0.6587221095334685,0.7155053704213715,R111-690
+2019—2025,All,Study scale,Single label,Macroscale,920,7888,7262,0.11663286004056796,0.1266868631231066,R111-691
+2019—2025,All,Study scale,Single label,Multiscale,151,7888,7262,0.019143002028397565,0.020793169925640318,R111-692
+2019—2025,All,Study scale,Single label,Unknown,626,7888,7262,0.07936105476673427,,R111-693
+2019—2025,All,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,2419,7888,2710,0.3066683569979716,0.892619926199262,R111-694
+2019—2025,All,Furthest health stage,Mutually exclusive,Measured human exposure,58,7888,2710,0.007352941176470588,0.021402214022140223,R111-695
+2019—2025,All,Furthest health stage,Mutually exclusive,Health outcomes,171,7888,2710,0.021678498985801216,0.06309963099630997,R111-696
+2019—2025,All,Furthest health stage,Mutually exclusive,Implemented risk mitigation,62,7888,2710,0.007860040567951318,0.022878228782287822,R111-697
+2019—2025,All,Furthest health stage,Mutually exclusive,Unidentified,5178,7888,2710,0.6564401622718052,,R111-698
+2019—2025,All,Method groups used,Multiple labels,Surveys and other methods,7285,7888,7628,0.9235547667342799,0.9550340849501835,R111-699
+2019—2025,All,Method groups used,Multiple labels,Classical quantitative methods,4292,7888,7628,0.5441176470588235,0.5626638699528055,R111-700
+2019—2025,All,Method groups used,Multiple labels,AI,615,7888,7628,0.07796653144016227,0.08062401678028316,R111-701
+2019—2025,All,Method groups used,Multiple labels,Unknown,260,7888,7628,0.03296146044624747,,R111-702
+2019—2025,All,Methods used,Multiple labels,Sampling survey or monitoring,4684,7888,7628,0.5938133874239351,0.6140534871525957,R111-703
+2019—2025,All,Methods used,Multiple labels,Laboratory measurement,3786,7888,7628,0.47996957403651114,0.49632931305715783,R111-704
+2019—2025,All,Methods used,Multiple labels,Isotope tracing,432,7888,7628,0.05476673427991886,0.05663345568956476,R111-705
+2019—2025,All,Methods used,Multiple labels,Speciation or sequential extraction,548,7888,7628,0.06947261663286004,0.07184058730991086,R111-706
+2019—2025,All,Methods used,Multiple labels,Remote sensing or spectroscopy,297,7888,7628,0.037652129817444216,0.038935500786575775,R111-707
+2019—2025,All,Methods used,Multiple labels,GIS mapping or overlay,1161,7888,7628,0.14718559837728196,0.1522024121657053,R111-708
+2019—2025,All,Methods used,Multiple labels,Descriptive statistics or simple correlation,2682,7888,7628,0.34001014198782964,0.35159937073938125,R111-709
+2019—2025,All,Methods used,Multiple labels,Index-based assessment,3497,7888,7628,0.4433316430020284,0.458442579968537,R111-710
+2019—2025,All,Methods used,Multiple labels,Human dose or health risk assessment,2504,7888,7628,0.3174442190669371,0.3282642894598846,R111-711
+2019—2025,All,Methods used,Multiple labels,Human biomonitoring,114,7888,7628,0.014452332657200811,0.014944939695857367,R111-712
+2019—2025,All,Methods used,Multiple labels,Epidemiological survey or registry linkage,203,7888,7628,0.025735294117647058,0.026612480335605662,R111-713
+2019—2025,All,Methods used,Multiple labels,Intervention or action assessment,123,7888,7628,0.015593306288032455,0.016124803356056632,R111-714
+2019—2025,All,Methods used,Multiple labels,Process experiment or mechanistic analysis,301,7888,7628,0.03815922920892495,0.03945988463555322,R111-715
+2019—2025,All,Methods used,Multiple labels,Other applied methods,1109,7888,7628,0.14059330628803246,0.14538542212899844,R111-716
+2019—2025,All,Methods used,Multiple labels,Kriging,291,7888,7628,0.03689148073022312,0.0381489250131096,R111-717
+2019—2025,All,Methods used,Multiple labels,Inverse distance weighting,181,7888,7628,0.022946247464503043,0.02372836916622968,R111-718
+2019—2025,All,Methods used,Multiple labels,Other geostatistics or spatial interpolation,408,7888,7628,0.05172413793103448,0.053487152595700055,R111-719
+2019—2025,All,Methods used,Multiple labels,Principal component analysis,1190,7888,7628,0.15086206896551724,0.15600419507079183,R111-720
+2019—2025,All,Methods used,Multiple labels,Factor analysis,228,7888,7628,0.028904665314401622,0.029889879391714735,R111-721
+2019—2025,All,Methods used,Multiple labels,Cluster analysis,613,7888,7628,0.07771298174442191,0.08036182485579445,R111-722
+2019—2025,All,Methods used,Multiple labels,Positive matrix factorization (PMF),553,7888,7628,0.07010649087221095,0.07249606712113267,R111-723
+2019—2025,All,Methods used,Multiple labels,APCS and associated regression,139,7888,7628,0.017621703853955374,0.018222338751966438,R111-724
+2019—2025,All,Methods used,Multiple labels,Other receptor models,71,7888,7628,0.009001014198782962,0.009307813319349763,R111-725
+2019—2025,All,Methods used,Multiple labels,Other multivariate statistics,540,7888,7628,0.06845841784989858,0.07079181961195595,R111-726
+2019—2025,All,Methods used,Multiple labels,Compositional data analysis,104,7888,7628,0.013184584178498986,0.013633980073413739,R111-727
+2019—2025,All,Methods used,Multiple labels,Fractals or multifractals,87,7888,7628,0.011029411764705883,0.01140534871525957,R111-728
+2019—2025,All,Methods used,Multiple labels,Geodetector,107,7888,7628,0.013564908722109534,0.014027267960146828,R111-729
+2019—2025,All,Methods used,Multiple labels,Spatial statistics or spatial association models,270,7888,7628,0.03422920892494929,0.035395909805977975,R111-730
+2019—2025,All,Methods used,Multiple labels,Regression,455,7888,7628,0.057682555780933065,0.059648662821185104,R111-731
+2019—2025,All,Methods used,Multiple labels,Bayesian methods,45,7888,7628,0.005704868154158215,0.005899318300996329,R111-732
+2019—2025,All,Methods used,Multiple labels,Monte Carlo simulation,278,7888,7628,0.03524340770791075,0.036444677503932876,R111-733
+2019—2025,All,Methods used,Multiple labels,Other quantitative simulation or process modeling,574,7888,7628,0.07276876267748479,0.07524908232826429,R111-734
+2019—2025,All,Methods used,Multiple labels,Other classical quantitative methods,644,7888,7628,0.08164300202839757,0.08442579968536969,R111-735
+2019—2025,All,Methods used,Multiple labels,Random forests and variants,265,7888,7628,0.033595334685598374,0.03474042999475616,R111-736
+2019—2025,All,Methods used,Multiple labels,Gradient boosting and other boosting,93,7888,7628,0.011790060851926978,0.012191924488725747,R111-737
+2019—2025,All,Methods used,Multiple labels,Support vector machines,73,7888,7628,0.009254563894523327,0.00957000524383849,R111-738
+2019—2025,All,Methods used,Multiple labels,Shallow or unspecified neural networks,207,7888,7628,0.026242393509127788,0.027136864184583116,R111-739
+2019—2025,All,Methods used,Multiple labels,Deep learning,71,7888,7628,0.009001014198782962,0.009307813319349763,R111-740
+2019—2025,All,Methods used,Multiple labels,Decision trees,54,7888,7628,0.006845841784989858,0.007079181961195595,R111-741
+2019—2025,All,Methods used,Multiple labels,Other ensembles,24,7888,7628,0.0030425963488843813,0.003146303093864709,R111-742
+2019—2025,All,Methods used,Multiple labels,Other or unspecified machine learning,125,7888,7628,0.01584685598377282,0.01638699528054536,R111-743
+2019—2025,All,Methods used,Multiple labels,Unidentified,260,7888,7628,0.03296146044624747,,R111-744
+2019—2025,All,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,3958,7888,7631,0.5017748478701826,0.5186738304285152,R111-745
+2019—2025,All,Application domain,Multiple labels,"Element sources, transport and bioavailability",5488,7888,7631,0.6957403651115619,0.7191717992399423,R111-746
+2019—2025,All,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,4777,7888,7631,0.6056034482758621,0.6259992137334557,R111-747
+2019—2025,All,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,2700,7888,7631,0.3422920892494929,0.3538199449613419,R111-748
+2019—2025,All,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,1548,7888,7631,0.1962474645030426,0.20285676844450268,R111-749
+2019—2025,All,Application domain,Multiple labels,Human exposure and environmental health effects,2813,7888,7631,0.35661764705882354,0.36862796488009436,R111-750
+2019—2025,All,Application domain,Multiple labels,Elemental nutrition and endemic disease control,200,7888,7631,0.02535496957403651,0.02620888481195125,R111-751
+2019—2025,All,Application domain,Multiple labels,Geology for wellness and health resource assessment,11,7888,7631,0.001394523326572008,0.0014414886646573189,R111-752
+2019—2025,All,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,1093,7888,7631,0.13856490872210953,0.1432315554973136,R111-753
+2019—2025,All,Application domain,Multiple labels,Other empirical objectives,35,7888,7631,0.004437119675456389,0.004586554842091469,R111-754
+2019—2025,All,Application domain,Multiple labels,Insufficient information,257,7888,7631,0.032581135902636914,,R111-755
+2019—2025,All,Health evidence,Multiple labels,Concentration-based risk estimates,2467,7888,2710,0.3127535496957404,0.9103321033210332,R111-756
+2019—2025,All,Health evidence,Multiple labels,Measured human exposure,117,7888,2710,0.01483265720081136,0.04317343173431734,R111-757
+2019—2025,All,Health evidence,Multiple labels,Health outcomes,201,7888,2710,0.025481744421906694,0.07416974169741697,R111-758
+2019—2025,All,Health evidence,Multiple labels,Implemented risk mitigation,62,7888,2710,0.007860040567951318,0.022878228782287822,R111-759
+2019—2025,All,Health evidence,Multiple labels,Unidentified,5178,7888,2710,0.6564401622718052,,R111-760
+2019—2025,eng,Primary method,Single label,Surveys and other methods,3356,7538,7048,0.445210931281507,0.47616345062429055,R111-761
+2019—2025,eng,Primary method,Single label,Classical quantitative methods,3258,7538,7048,0.432210135314407,0.46225879682179344,R111-762
+2019—2025,eng,Primary method,Single label,AI,434,7538,7048,0.05757495356858583,0.061577752553916,R111-763
+2019—2025,eng,Primary method,Single label,Unknown,490,7538,7048,0.06500397983550013,,R111-764
+2019—2025,eng,Study scale,Single label,Microscale,946,7538,6930,0.12549747943751657,0.1365079365079365,R111-765
+2019—2025,eng,Study scale,Single label,Mesoscale,4971,7538,6930,0.659458742371982,0.7173160173160174,R111-766
+2019—2025,eng,Study scale,Single label,Macroscale,870,7538,6930,0.11541522950384718,0.12554112554112554,R111-767
+2019—2025,eng,Study scale,Single label,Multiscale,143,7538,6930,0.01897054921729902,0.020634920634920634,R111-768
+2019—2025,eng,Study scale,Single label,Unknown,608,7538,6930,0.08065799946935527,,R111-769
+2019—2025,eng,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,2273,7538,2527,0.30153886972671795,0.8994855559952513,R111-770
+2019—2025,eng,Furthest health stage,Mutually exclusive,Measured human exposure,52,7538,2527,0.00689838153356328,0.020577760189948554,R111-771
+2019—2025,eng,Furthest health stage,Mutually exclusive,Health outcomes,164,7538,2527,0.021756434067391882,0.06489908982983775,R111-772
+2019—2025,eng,Furthest health stage,Mutually exclusive,Implemented risk mitigation,38,7538,2527,0.0050411249668347044,0.015037593984962405,R111-773
+2019—2025,eng,Furthest health stage,Mutually exclusive,Unidentified,5011,7538,2527,0.6647651897054921,,R111-774
+2019—2025,eng,Method groups used,Multiple labels,Surveys and other methods,6953,7538,7293,0.9223932077474131,0.9533799533799534,R111-775
+2019—2025,eng,Method groups used,Multiple labels,Classical quantitative methods,4088,7538,7293,0.5423189174847439,0.5605375017139723,R111-776
+2019—2025,eng,Method groups used,Multiple labels,AI,607,7538,7293,0.08052533828601752,0.08323049499520088,R111-777
+2019—2025,eng,Method groups used,Multiple labels,Unknown,245,7538,7293,0.032501989917750065,,R111-778
+2019—2025,eng,Methods used,Multiple labels,Sampling survey or monitoring,4465,7538,7293,0.5923321836030777,0.6122309063485534,R111-779
+2019—2025,eng,Methods used,Multiple labels,Laboratory measurement,3609,7538,7293,0.47877421066595915,0.4948580830933772,R111-780
+2019—2025,eng,Methods used,Multiple labels,Isotope tracing,432,7538,7293,0.05730963120191032,0.059234882764294526,R111-781
+2019—2025,eng,Methods used,Multiple labels,Speciation or sequential extraction,536,7538,7293,0.07110639426903688,0.07349513231866173,R111-782
+2019—2025,eng,Methods used,Multiple labels,Remote sensing or spectroscopy,295,7538,7293,0.03913504908463784,0.04044974633209927,R111-783
+2019—2025,eng,Methods used,Multiple labels,GIS mapping or overlay,1121,7538,7293,0.14871318652162377,0.15370903606197725,R111-784
+2019—2025,eng,Methods used,Multiple labels,Descriptive statistics or simple correlation,2519,7538,7293,0.33417352082780577,0.3453996983408748,R111-785
+2019—2025,eng,Methods used,Multiple labels,Index-based assessment,3324,7538,7293,0.44096577341469884,0.455779514603044,R111-786
+2019—2025,eng,Methods used,Multiple labels,Human dose or health risk assessment,2357,7538,7293,0.3126824091270894,0.32318661730426435,R111-787
+2019—2025,eng,Methods used,Multiple labels,Human biomonitoring,99,7538,7293,0.013133457150437781,0.013574660633484163,R111-788
+2019—2025,eng,Methods used,Multiple labels,Epidemiological survey or registry linkage,173,7538,7293,0.02295038471743168,0.023721376662553133,R111-789
+2019—2025,eng,Methods used,Multiple labels,Intervention or action assessment,98,7538,7293,0.013000795967100026,0.013437542849307555,R111-790
+2019—2025,eng,Methods used,Multiple labels,Process experiment or mechanistic analysis,295,7538,7293,0.03913504908463784,0.04044974633209927,R111-791
+2019—2025,eng,Methods used,Multiple labels,Other applied methods,1076,7538,7293,0.14274343327142477,0.1475387357740299,R111-792
+2019—2025,eng,Methods used,Multiple labels,Kriging,271,7538,7293,0.03595118068453171,0.03715891951186069,R111-793
+2019—2025,eng,Methods used,Multiple labels,Inverse distance weighting,170,7538,7293,0.022552401167418412,0.023310023310023312,R111-794
+2019—2025,eng,Methods used,Multiple labels,Other geostatistics or spatial interpolation,380,7538,7293,0.05041124966834704,0.05210475798711093,R111-795
+2019—2025,eng,Methods used,Multiple labels,Principal component analysis,1156,7538,7293,0.1533563279384452,0.1585081585081585,R111-796
+2019—2025,eng,Methods used,Multiple labels,Factor analysis,221,7538,7293,0.029318121517643937,0.030303030303030304,R111-797
+2019—2025,eng,Methods used,Multiple labels,Cluster analysis,605,7538,7293,0.080260015919342,0.08295625942684766,R111-798
+2019—2025,eng,Methods used,Multiple labels,Positive matrix factorization (PMF),514,7538,7293,0.06818784823560627,0.07047854106677635,R111-799
+2019—2025,eng,Methods used,Multiple labels,APCS and associated regression,130,7538,7293,0.017245953833908197,0.017825311942959002,R111-800
+2019—2025,eng,Methods used,Multiple labels,Other receptor models,71,7538,7293,0.00941894401698063,0.009735362676539147,R111-801
+2019—2025,eng,Methods used,Multiple labels,Other multivariate statistics,519,7538,7293,0.06885115415229504,0.0711641299876594,R111-802
+2019—2025,eng,Methods used,Multiple labels,Compositional data analysis,103,7538,7293,0.013664101883788804,0.014123131770190594,R111-803
+2019—2025,eng,Methods used,Multiple labels,Fractals or multifractals,85,7538,7293,0.011276200583709206,0.011655011655011656,R111-804
+2019—2025,eng,Methods used,Multiple labels,Geodetector,94,7538,7293,0.012470151233749005,0.012889071712601124,R111-805
+2019—2025,eng,Methods used,Multiple labels,Spatial statistics or spatial association models,256,7538,7293,0.03396126293446537,0.03510215274921157,R111-806
+2019—2025,eng,Methods used,Multiple labels,Regression,438,7538,7293,0.05810559830193685,0.060057589469354175,R111-807
+2019—2025,eng,Methods used,Multiple labels,Bayesian methods,44,7538,7293,0.0058370920668612365,0.006033182503770739,R111-808
+2019—2025,eng,Methods used,Multiple labels,Monte Carlo simulation,260,7538,7293,0.034491907667816395,0.035650623885918005,R111-809
+2019—2025,eng,Methods used,Multiple labels,Other quantitative simulation or process modeling,564,7538,7293,0.07482090740249403,0.07733443027560674,R111-810
+2019—2025,eng,Methods used,Multiple labels,Other classical quantitative methods,605,7538,7293,0.080260015919342,0.08295625942684766,R111-811
+2019—2025,eng,Methods used,Multiple labels,Random forests and variants,261,7538,7293,0.034624568851154156,0.03578774167009461,R111-812
+2019—2025,eng,Methods used,Multiple labels,Gradient boosting and other boosting,92,7538,7293,0.012204828867073494,0.01261483614424791,R111-813
+2019—2025,eng,Methods used,Multiple labels,Support vector machines,71,7538,7293,0.00941894401698063,0.009735362676539147,R111-814
+2019—2025,eng,Methods used,Multiple labels,Shallow or unspecified neural networks,203,7538,7293,0.02693022021756434,0.027834910187851364,R111-815
+2019—2025,eng,Methods used,Multiple labels,Deep learning,71,7538,7293,0.00941894401698063,0.009735362676539147,R111-816
+2019—2025,eng,Methods used,Multiple labels,Decision trees,54,7538,7293,0.00716370390023879,0.007404360345536816,R111-817
+2019—2025,eng,Methods used,Multiple labels,Other ensembles,24,7538,7293,0.003183868400106129,0.003290826820238585,R111-818
+2019—2025,eng,Methods used,Multiple labels,Other or unspecified machine learning,125,7538,7293,0.01658264791721942,0.01713972302207596,R111-819
+2019—2025,eng,Methods used,Multiple labels,Unidentified,245,7538,7293,0.032501989917750065,,R111-820
+2019—2025,eng,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,3714,7538,7296,0.49270363491642344,0.509046052631579,R111-821
+2019—2025,eng,Application domain,Multiple labels,"Element sources, transport and bioavailability",5307,7538,7296,0.7040328999734677,0.7273848684210527,R111-822
+2019—2025,eng,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,4562,7538,7296,0.60520031838684,0.6252741228070176,R111-823
+2019—2025,eng,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,2634,7538,7296,0.3494295569116477,0.36101973684210525,R111-824
+2019—2025,eng,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,1448,7538,7296,0.19209339347306978,0.19846491228070176,R111-825
+2019—2025,eng,Application domain,Multiple labels,Human exposure and environmental health effects,2630,7538,7296,0.3488989121782966,0.36047149122807015,R111-826
+2019—2025,eng,Application domain,Multiple labels,Elemental nutrition and endemic disease control,156,7538,7296,0.020695144600689837,0.02138157894736842,R111-827
+2019—2025,eng,Application domain,Multiple labels,Geology for wellness and health resource assessment,11,7538,7296,0.0014592730167153091,0.0015076754385964911,R111-828
+2019—2025,eng,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,1061,7538,7296,0.14075351552135845,0.14542214912280702,R111-829
+2019—2025,eng,Application domain,Multiple labels,Other empirical objectives,34,7538,7296,0.004510480233483683,0.004660087719298245,R111-830
+2019—2025,eng,Application domain,Multiple labels,Insufficient information,242,7538,7296,0.0321040063677368,,R111-831
+2019—2025,eng,Health evidence,Multiple labels,Concentration-based risk estimates,2320,7538,2527,0.3077739453435925,0.9180846853977048,R111-832
+2019—2025,eng,Health evidence,Multiple labels,Measured human exposure,101,7538,2527,0.013398779517113293,0.039968341907400076,R111-833
+2019—2025,eng,Health evidence,Multiple labels,Health outcomes,171,7538,2527,0.02268506235075617,0.06766917293233082,R111-834
+2019—2025,eng,Health evidence,Multiple labels,Implemented risk mitigation,38,7538,2527,0.0050411249668347044,0.015037593984962405,R111-835
+2019—2025,eng,Health evidence,Multiple labels,Unidentified,5011,7538,2527,0.6647651897054921,,R111-836
+2019—2025,chi,Primary method,Single label,Surveys and other methods,156,350,329,0.44571428571428573,0.47416413373860183,R111-837
+2019—2025,chi,Primary method,Single label,Classical quantitative methods,167,350,329,0.47714285714285715,0.5075987841945289,R111-838
+2019—2025,chi,Primary method,Single label,AI,6,350,329,0.017142857142857144,0.0182370820668693,R111-839
+2019—2025,chi,Primary method,Single label,Unknown,21,350,329,0.06,,R111-840
+2019—2025,chi,Study scale,Single label,Microscale,49,350,332,0.14,0.14759036144578314,R111-841
+2019—2025,chi,Study scale,Single label,Mesoscale,225,350,332,0.6428571428571429,0.677710843373494,R111-842
+2019—2025,chi,Study scale,Single label,Macroscale,50,350,332,0.14285714285714285,0.15060240963855423,R111-843
+2019—2025,chi,Study scale,Single label,Multiscale,8,350,332,0.022857142857142857,0.024096385542168676,R111-844
+2019—2025,chi,Study scale,Single label,Unknown,18,350,332,0.05142857142857143,,R111-845
+2019—2025,chi,Furthest health stage,Mutually exclusive,Concentration-based risk estimates,146,350,183,0.41714285714285715,0.7978142076502732,R111-846
+2019—2025,chi,Furthest health stage,Mutually exclusive,Measured human exposure,6,350,183,0.017142857142857144,0.03278688524590164,R111-847
+2019—2025,chi,Furthest health stage,Mutually exclusive,Health outcomes,7,350,183,0.02,0.03825136612021858,R111-848
+2019—2025,chi,Furthest health stage,Mutually exclusive,Implemented risk mitigation,24,350,183,0.06857142857142857,0.13114754098360656,R111-849
+2019—2025,chi,Furthest health stage,Mutually exclusive,Unidentified,167,350,183,0.47714285714285715,,R111-850
+2019—2025,chi,Method groups used,Multiple labels,Surveys and other methods,332,350,335,0.9485714285714286,0.991044776119403,R111-851
+2019—2025,chi,Method groups used,Multiple labels,Classical quantitative methods,204,350,335,0.5828571428571429,0.608955223880597,R111-852
+2019—2025,chi,Method groups used,Multiple labels,AI,8,350,335,0.022857142857142857,0.023880597014925373,R111-853
+2019—2025,chi,Method groups used,Multiple labels,Unknown,15,350,335,0.04285714285714286,,R111-854
+2019—2025,chi,Methods used,Multiple labels,Sampling survey or monitoring,219,350,335,0.6257142857142857,0.6537313432835821,R111-855
+2019—2025,chi,Methods used,Multiple labels,Laboratory measurement,177,350,335,0.5057142857142857,0.5283582089552239,R111-856
+2019—2025,chi,Methods used,Multiple labels,Isotope tracing,0,350,335,0.0,0.0,R111-857
+2019—2025,chi,Methods used,Multiple labels,Speciation or sequential extraction,12,350,335,0.03428571428571429,0.03582089552238806,R111-858
+2019—2025,chi,Methods used,Multiple labels,Remote sensing or spectroscopy,2,350,335,0.005714285714285714,0.005970149253731343,R111-859
+2019—2025,chi,Methods used,Multiple labels,GIS mapping or overlay,40,350,335,0.11428571428571428,0.11940298507462686,R111-860
+2019—2025,chi,Methods used,Multiple labels,Descriptive statistics or simple correlation,163,350,335,0.4657142857142857,0.48656716417910445,R111-861
+2019—2025,chi,Methods used,Multiple labels,Index-based assessment,173,350,335,0.4942857142857143,0.5164179104477612,R111-862
+2019—2025,chi,Methods used,Multiple labels,Human dose or health risk assessment,147,350,335,0.42,0.4388059701492537,R111-863
+2019—2025,chi,Methods used,Multiple labels,Human biomonitoring,15,350,335,0.04285714285714286,0.04477611940298507,R111-864
+2019—2025,chi,Methods used,Multiple labels,Epidemiological survey or registry linkage,30,350,335,0.08571428571428572,0.08955223880597014,R111-865
+2019—2025,chi,Methods used,Multiple labels,Intervention or action assessment,25,350,335,0.07142857142857142,0.07462686567164178,R111-866
+2019—2025,chi,Methods used,Multiple labels,Process experiment or mechanistic analysis,6,350,335,0.017142857142857144,0.01791044776119403,R111-867
+2019—2025,chi,Methods used,Multiple labels,Other applied methods,33,350,335,0.09428571428571429,0.09850746268656717,R111-868
+2019—2025,chi,Methods used,Multiple labels,Kriging,20,350,335,0.05714285714285714,0.05970149253731343,R111-869
+2019—2025,chi,Methods used,Multiple labels,Inverse distance weighting,11,350,335,0.03142857142857143,0.03283582089552239,R111-870
+2019—2025,chi,Methods used,Multiple labels,Other geostatistics or spatial interpolation,28,350,335,0.08,0.08358208955223881,R111-871
+2019—2025,chi,Methods used,Multiple labels,Principal component analysis,34,350,335,0.09714285714285714,0.10149253731343283,R111-872
+2019—2025,chi,Methods used,Multiple labels,Factor analysis,7,350,335,0.02,0.020895522388059702,R111-873
+2019—2025,chi,Methods used,Multiple labels,Cluster analysis,8,350,335,0.022857142857142857,0.023880597014925373,R111-874
+2019—2025,chi,Methods used,Multiple labels,Positive matrix factorization (PMF),39,350,335,0.11142857142857143,0.11641791044776119,R111-875
+2019—2025,chi,Methods used,Multiple labels,APCS and associated regression,9,350,335,0.025714285714285714,0.026865671641791045,R111-876
+2019—2025,chi,Methods used,Multiple labels,Other receptor models,0,350,335,0.0,0.0,R111-877
+2019—2025,chi,Methods used,Multiple labels,Other multivariate statistics,21,350,335,0.06,0.0626865671641791,R111-878
+2019—2025,chi,Methods used,Multiple labels,Compositional data analysis,1,350,335,0.002857142857142857,0.0029850746268656717,R111-879
+2019—2025,chi,Methods used,Multiple labels,Fractals or multifractals,2,350,335,0.005714285714285714,0.005970149253731343,R111-880
+2019—2025,chi,Methods used,Multiple labels,Geodetector,13,350,335,0.037142857142857144,0.03880597014925373,R111-881
+2019—2025,chi,Methods used,Multiple labels,Spatial statistics or spatial association models,14,350,335,0.04,0.041791044776119404,R111-882
+2019—2025,chi,Methods used,Multiple labels,Regression,17,350,335,0.04857142857142857,0.050746268656716415,R111-883
+2019—2025,chi,Methods used,Multiple labels,Bayesian methods,1,350,335,0.002857142857142857,0.0029850746268656717,R111-884
+2019—2025,chi,Methods used,Multiple labels,Monte Carlo simulation,18,350,335,0.05142857142857143,0.05373134328358209,R111-885
+2019—2025,chi,Methods used,Multiple labels,Other quantitative simulation or process modeling,10,350,335,0.02857142857142857,0.029850746268656716,R111-886
+2019—2025,chi,Methods used,Multiple labels,Other classical quantitative methods,39,350,335,0.11142857142857143,0.11641791044776119,R111-887
+2019—2025,chi,Methods used,Multiple labels,Random forests and variants,4,350,335,0.011428571428571429,0.011940298507462687,R111-888
+2019—2025,chi,Methods used,Multiple labels,Gradient boosting and other boosting,1,350,335,0.002857142857142857,0.0029850746268656717,R111-889
+2019—2025,chi,Methods used,Multiple labels,Support vector machines,2,350,335,0.005714285714285714,0.005970149253731343,R111-890
+2019—2025,chi,Methods used,Multiple labels,Shallow or unspecified neural networks,4,350,335,0.011428571428571429,0.011940298507462687,R111-891
+2019—2025,chi,Methods used,Multiple labels,Deep learning,0,350,335,0.0,0.0,R111-892
+2019—2025,chi,Methods used,Multiple labels,Decision trees,0,350,335,0.0,0.0,R111-893
+2019—2025,chi,Methods used,Multiple labels,Other ensembles,0,350,335,0.0,0.0,R111-894
+2019—2025,chi,Methods used,Multiple labels,Other or unspecified machine learning,0,350,335,0.0,0.0,R111-895
+2019—2025,chi,Methods used,Multiple labels,Unidentified,15,350,335,0.04285714285714286,,R111-896
+2019—2025,chi,Application domain,Multiple labels,Regional geochemical surveys and baseline mapping,244,350,335,0.6971428571428572,0.7283582089552239,R111-897
+2019—2025,chi,Application domain,Multiple labels,"Element sources, transport and bioavailability",181,350,335,0.5171428571428571,0.5402985074626866,R111-898
+2019—2025,chi,Application domain,Multiple labels,Environmental pollution and ecological risk assessment,215,350,335,0.6142857142857143,0.6417910447761194,R111-899
+2019—2025,chi,Application domain,Multiple labels,Hydrogeochemistry and drinking-water safety,66,350,335,0.18857142857142858,0.19701492537313434,R111-900
+2019—2025,chi,Application domain,Multiple labels,Agricultural geochemistry and food chain safety,100,350,335,0.2857142857142857,0.29850746268656714,R111-901
+2019—2025,chi,Application domain,Multiple labels,Human exposure and environmental health effects,183,350,335,0.5228571428571429,0.5462686567164179,R111-902
+2019—2025,chi,Application domain,Multiple labels,Elemental nutrition and endemic disease control,44,350,335,0.12571428571428572,0.13134328358208955,R111-903
+2019—2025,chi,Application domain,Multiple labels,Geology for wellness and health resource assessment,0,350,335,0.0,0.0,R111-904
+2019—2025,chi,Application domain,Multiple labels,Geochemical mapping method development and transfer across fields,32,350,335,0.09142857142857143,0.0955223880597015,R111-905
+2019—2025,chi,Application domain,Multiple labels,Other empirical objectives,1,350,335,0.002857142857142857,0.0029850746268656717,R111-906
+2019—2025,chi,Application domain,Multiple labels,Insufficient information,15,350,335,0.04285714285714286,,R111-907
+2019—2025,chi,Health evidence,Multiple labels,Concentration-based risk estimates,147,350,183,0.42,0.8032786885245902,R111-908
+2019—2025,chi,Health evidence,Multiple labels,Measured human exposure,16,350,183,0.045714285714285714,0.08743169398907104,R111-909
+2019—2025,chi,Health evidence,Multiple labels,Health outcomes,30,350,183,0.08571428571428572,0.16393442622950818,R111-910
+2019—2025,chi,Health evidence,Multiple labels,Implemented risk mitigation,24,350,183,0.06857142857142857,0.13114754098360656,R111-911
+2019—2025,chi,Health evidence,Multiple labels,Unidentified,167,350,183,0.47714285714285715,,R111-912

@@ -1,0 +1,36 @@
+﻿Study family ID,Survey or cohort,Work count,Focal paper count,Record count,Paper ID,Citation,Dependence notes,Source record
+F01,CGB2008-14,1,1,2,D01,Wang et al. (2016),One report in this table. Independence from other samples has not been assumed.,R281-1
+F02,"Naples metropolitan and provincial topsoil survey, 2001",1,1,2,D02,Cicchella et al. (2005),One report in this table. Independence from other samples has not been assumed.,R281-2
+F03,"Minimally disturbed Sicilian topsoils, with some element data from Varrica et al. (2024)",1,1,2,D03,Lo Medico et al. (2025),One report in this table. Independence from other samples has not been assumed.,R281-3
+F04,Distribution tests on eight regional geochemical datasets,1,1,2,D04,Reimann and Filzmoser (2000),One report in this table. Independence from other samples has not been assumed.,R281-4
+F05,"Silvermines soil lead survey, 1999",1,1,2,D05,McGrath et al. (2004),One report in this table. Independence from other samples has not been assumed.,R281-5
+F06,"Heshun NTD, 1999–2005",1,1,1,D06,Wang J. F. et al. (2010),One report in this table. Independence from other samples has not been assumed.,R281-6
+F07,Tellus South West topsoil mapping,1,1,2,D07,Kirkwood et al. (2016),One report in this table. Independence from other samples has not been assumed.,R281-7
+F08,UK G-BASE stream sediment CaO and terrain data integration,1,1,2,D08,Kirkwood et al. (2022),One report in this table. Independence from other samples has not been assumed.,R281-8
+F09,"Arsenic model for 3,600 water samples in Jorhat and Golaghat, Assam, India",1,1,2,D09,Nath et al. (2022),One report in this table. Independence from other samples has not been assumed.,R281-9
+F10,Cross-survey validation of European LUCAS 2009/2012 soil elements against GEMAS,1,1,2,D10,Fendrich et al. (2024),One report in this table. Independence from other samples has not been assumed.,R281-10
+F11,Two-depth regional sampling of agricultural soils in Piedmont,1,1,2,D11,Facchinelli et al. (2001),One report in this table. Independence from other samples has not been assumed.,R281-11
+F12,Kowloon Peninsula topsoil survey in 48 grid cells,1,1,3,D12,Li et al. (2004),One report in this table. Independence from other samples has not been assumed.,R281-12
+F13,"Northampton G-BASE survey, measured arsenic bioaccessibility in 50 of 281 urban topsoils",1,1,2,D13,Cave et al. (2013),One report in this table. Independence from other samples has not been assumed.,R281-13
+F14,"46 paired field soil and brown rice samples from 148.4 ha of protected farmland in northwestern Hubei, 2016",1,1,2,D14,Huang et al. (2021),One report in this table. Independence from other samples has not been assumed.,R281-14
+F15,"Four villages with improved water supplies in Chaonan, Shantou, and the comparison village of Shangnan",1,1,2,D15,Chen S et al. (2013),One report in this table. Independence from other samples has not been assumed.,R281-15
+F16,"Kashin–Beck disease surveillance in Baxoi and Lhorong, Qamdo, 2014",1,1,3,D16,Wang J et al. (2021),One report in this table. Independence from other samples has not been assumed.,R281-16
+F17,"Staple foods and urine samples along both banks of the Yarlung Tsangpo, 2020–2021",1,1,2,D17,Jia et al. (2023),One report in this table. Independence from other samples has not been assumed.,R281-17
+F18,"EECHO study of environmental exposures and child health in Syracuse, USA",1,1,2,D18,Hill et al. (2025),One report in this table. Independence from other samples has not been assumed.,R281-18
+F19,Related surveys of internal and external environments in villages historically affected by severe Kashin–Beck disease in six Chinese provinces,1,1,2,D19,Zhang S et al. (2026),One report in this table. Independence from other samples has not been assumed.,R281-19
+F20,"Child dental examinations and village drinking water in 934 historically high-fluoride villages in Qingdao, 2019",1,1,1,D20,Dou et al. (2026),One report in this table. Independence from other samples has not been assumed.,R281-20
+F21,Araihazar well network and HEALS,5,4,8,"D21, D22, D25, D26, D33","van Geen et al. (2003), Opar et al. (2007), Chen Y et al. (2007), Wu et al. (2025), Huhmann et al. (2019)","Repeated observations in the regional well network and cohort. Wells, households, individuals and person-years are reported separately and must not be added.",R281-21
+F22,BF-1498-2017 village well arsenic survey in Burkina Faso,1,1,1,D23,Bretzler et al. (2017),One report in this table. Independence from other samples has not been assumed.,R281-22
+F23,F-NJ-PWTA-2016,1,1,2,D24,Flanagan et al. (2020),One report in this table. Independence from other samples has not been assumed.,R281-23
+F24,Composite C-horizon soils and trenching at Hongyahuo,1,1,2,D27,Chen Y N et al. (2025),One report in this table. Independence from other samples has not been assumed.,R281-24
+F25,"Spanish IGME topsoils and mortality registry, 1999–2008",2,2,4,"D28, D32","López-Abente et al. (2018a), López-Abente et al. (2018b)",Galicia and mainland Spain registers partially overlap. Spatial units and responses differ.,R281-25
+F26,"Zhengzhou road dust, May–June 2019",1,1,2,D29,Faisal et al. (2021),One report in this table. Independence from other samples has not been assumed.,R281-26
+F27,"Pei County topsoils and Landsat, 2014",1,1,2,D30,Tan et al. (2023),One report in this table. Independence from other samples has not been assumed.,R281-27
+F28,Survey of children in Chinese areas with elevated water iodine,1,1,1,D31,Shen et al. (2011),One report in this table. Independence from other samples has not been assumed.,R281-28
+F29,Cluster trial of well switching in 20 villages in Singair,1,1,2,D34,George et al. (2012),One report in this table. Independence from other samples has not been assumed.,R281-29
+F30,Global well-water arsenic,1,1,1,D35,Podgorski and Berg (2020),One report in this table. Independence from other samples has not been assumed.,R281-30
+F31,Global well and spring fluoride,1,1,1,D36,Podgorski and Berg (2022),One report in this table. Independence from other samples has not been assumed.,R281-31
+F32,Paired measurements of thermal spring exposure in Eger,1,0,1,D37,Kavasi et al. (2011),One report in this table. Independence from other samples has not been assumed.,R281-32
+F33,Cereal nutrition surveys in Ethiopia and Malawi,1,1,1,D38,Gashu et al. (2021),One report in this table. Independence from other samples has not been assumed.,R281-33
+F34,Shallow multilayer alluvial aquifer system in the Jianghan Plain,1,0,1,D39,Yang et al. (2020),One report in this table. Independence from other samples has not been assumed.,R281-34
+F35,Shaoxing multipurpose regional geochemical survey,1,0,1,D40,Wu et al. (2020),One report in this table. Independence from other samples has not been assumed.,R281-35

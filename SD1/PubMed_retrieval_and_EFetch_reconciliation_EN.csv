@@ -1,0 +1,4 @@
+﻿Query group,Hits summed across queries,Unique PMIDs retrieved,XML occurrences,Unique PMIDs in XML,Duplicate XML occurrences,Missing records,Extra records,PMIDs missing records,Out-of-count PMIDs,Source record
+Main search,7106,6844,6844,6844,0,0,0,[],[],R003-1
+2026 boundary search,897,851,851,851,0,0,0,[],[],R003-2
+Arsenic intervention search,580,253,631,253,378,0,0,[],[],R003-3

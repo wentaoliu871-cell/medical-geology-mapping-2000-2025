@@ -1,0 +1,16 @@
+﻿Validation,Fold,Test blocks,Training cells,Test cells,Observed high cells,TN,FP,FN,TP,AUC,Accuracy,Sensitivity,Specificity,Original setting
+Random fivefold,1,0,1913,479,237,208,34,34,203,0.930702,0.858038,0.85654,0.859504,Five random holdouts
+Random fivefold,2,0,1913,479,237,202,40,37,200,0.89849,0.839248,0.843882,0.834711,Five random holdouts
+Random fivefold,3,0,1914,478,237,200,41,37,200,0.880307,0.83682,0.843882,0.829876,Five random holdouts
+Random fivefold,4,0,1914,478,237,196,45,32,205,0.908836,0.838912,0.864979,0.813278,Five random holdouts
+Random fivefold,5,0,1914,478,237,200,41,45,192,0.899872,0.820084,0.810127,0.829876,Five random holdouts
+10 km spatial blocks,1,9,1895,497,225,172,100,31,194,0.827892,0.736419,0.862222,0.632353,10 km grouped holdout
+10 km spatial blocks,2,9,1931,461,238,207,16,55,183,0.909306,0.845987,0.768908,0.928251,10 km grouped holdout
+10 km spatial blocks,3,8,1914,478,248,181,49,34,214,0.866892,0.82636,0.862903,0.786957,10 km grouped holdout
+10 km spatial blocks,4,8,1916,476,231,187,58,20,211,0.892923,0.836134,0.91342,0.763265,10 km grouped holdout
+10 km spatial blocks,5,6,1912,480,243,202,35,103,140,0.824113,0.7125,0.576132,0.852321,10 km grouped holdout
+20 km spatial blocks,1,4,1852,540,159,336,45,59,100,0.809546,0.807407,0.628931,0.88189,20 km grouped holdout
+20 km spatial blocks,2,4,1857,535,156,304,75,57,99,0.783117,0.753271,0.634615,0.802111,20 km grouped holdout
+20 km spatial blocks,3,2,1935,457,304,38,115,7,297,0.832828,0.733042,0.976974,0.248366,20 km grouped holdout
+20 km spatial blocks,4,2,1918,474,332,114,28,148,184,0.759779,0.628692,0.554217,0.802817,20 km grouped holdout
+20 km spatial blocks,5,4,2006,386,234,118,34,74,160,0.812837,0.720207,0.683761,0.776316,20 km grouped holdout

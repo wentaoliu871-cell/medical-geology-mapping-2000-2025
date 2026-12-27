@@ -1,0 +1,20 @@
+﻿Plot ID,Topic,Connected component,ORCID,Author,Number of works,Displayed x,Displayed y,Order within topic from left,Source record
+M01,Metals,1,https://orcid.org/0000-0001-7552-5627,"Kormoker, Tapos",4,133,206,2,R134-1
+M02,Metals,1,https://orcid.org/0000-0002-5693-3892,"Khan, Rahat",4,103,206,1,R134-2
+M03,Metals,1,https://orcid.org/0000-0002-2088-9180,"Tusher, Tanmoy Roy",3,163,206,3,R134-3
+M04,Metals,2,https://orcid.org/0000-0001-5676-5342,"Bux, Raja Karim",3,194,206,4,R134-4
+M05,Metals,2,https://orcid.org/0000-0002-0199-839X,"Shah, Zia-ul-Hassan",3,236,206,5,R134-5
+M06,Metals,3,https://orcid.org/0000-0001-9401-0266,"Bech, Jaume",6,276,206,6,R134-6
+M07,Metals,3,https://orcid.org/0000-0002-8616-0771,"Tume, Pedro",4,318,206,7,R134-7
+M08,Metals,4,https://orcid.org/0000-0002-1541-9037,"Sahakyan, Lilit",4,358,206,8,R134-8
+M09,Metals,4,https://orcid.org/0000-0002-2611-3586,"Tepanosyan, Gevorg",4,400,206,9,R134-9
+M10,Metals,5,https://orcid.org/0000-0002-2978-844X,"Gautam, Sneha",4,440,206,10,R134-10
+M11,Metals,5,https://orcid.org/0000-0003-2249-8631,"Bisht, Lalita",3,482,206,11,R134-11
+M12,Metals,6,https://orcid.org/0000-0002-6182-8317,"Adimalla, Narsimha",6,522,206,12,R134-12
+M13,Metals,6,https://orcid.org/0000-0002-9354-4060,"Qian, Hui",3,564,206,13,R134-13
+W01,Groundwater,1,https://orcid.org/0000-0001-7563-2836,"Ale, Srinivasulu",3,760.5,206,1,R134-14
+W02,Groundwater,1,https://orcid.org/0000-0002-0380-6128,"Chaudhuri, Sriroop",3,815.5,206,2,R134-15
+W03,Groundwater,2,https://orcid.org/0000-0002-6414-8384,"Xiao, Yong",10,875.5,206,3,R134-16
+W04,Groundwater,2,https://orcid.org/0000-0001-9833-2908,"Zhang, Yunhui",6,930.5,206,4,R134-17
+W05,Groundwater,3,https://orcid.org/0000-0002-4992-1789,"Gyanendra, Yumnam",5,990.5,206,5,R134-18
+W06,Groundwater,3,https://orcid.org/0000-0002-6043-7795,"Alam, Wazir",3,1045.5,206,6,R134-19

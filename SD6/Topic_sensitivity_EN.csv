@@ -1,0 +1,5 @@
+﻿Language,Setting,Eligible works,Term stability,Adjusted Rand index of assignments,Source record
+English,Full sample with a different seed,12033,0.9608786715639335,0.7426062311422401,R113-1
+English,First work in each registered family,12028,0.9847585391182383,0.8349646501939009,R113-2
+Chinese,Full sample with a different seed,898,0.8431980809807973,0.49924051385669893,R113-3
+Chinese,First work in each registered family,898,0.9999863860678916,0.9910386697230313,R113-4

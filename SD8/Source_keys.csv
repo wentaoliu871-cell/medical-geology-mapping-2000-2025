@@ -1,0 +1,315 @@
+﻿Source ID,Source group,Original source type,Format
+R001,Overview,Original guide,md
+R002,Search strategies and retrieval,CNKI R4 additional search reconciliation,csv
+R003,Search strategies and retrieval,PubMed retrieval and EFetch reconciliation,csv
+R004,Search strategies and retrieval,Queries and dates by database,csv
+R005,Search strategies and retrieval,Queries and hits,csv
+R006,Institutional collaboration and research domains,Configuration or structured records,json
+R007,Institutional collaboration and research domains,Source table,csv
+R008,Institutional collaboration and research domains,Source table,csv
+R009,Institutional collaboration and research domains,Source table,csv
+R010,Institutional collaboration and research domains,Python source,py
+R011,Institutional collaboration and research domains,Source table,csv
+R012,Institutional collaboration and research domains,Source table,csv
+R013,Institutional collaboration and research domains,R source,R
+R014,Institutional collaboration and research domains,R source,R
+R015,Institutional collaboration and research domains,R source,R
+R016,Institutional collaboration and research domains,R source,R
+R017,Institutional collaboration and research domains,R source,R
+R018,Institutional collaboration and research domains,R source,R
+R019,Institutional collaboration and research domains,R source,R
+R020,Institutional collaboration and research domains,Source table,csv
+R021,Institutional collaboration and research domains,Source table,csv
+R022,Institutional collaboration and research domains,Source table,csv
+R023,Institutional collaboration and research domains,Source table,csv
+R024,Institutional collaboration and research domains,Source table,csv
+R025,Institutional collaboration and research domains,Source table,csv
+R026,Institutional collaboration and research domains,Source table,csv
+R027,Institutional collaboration and research domains,Source table,csv
+R028,Institutional collaboration and research domains,Source table,csv
+R029,Institutional collaboration and research domains,Source table,csv
+R030,Institutional collaboration and research domains,Source table,csv
+R031,Institutional collaboration and research domains,Source table,csv
+R032,Institutional collaboration and research domains,Source table,csv
+R033,Institutional collaboration and research domains,Source table,csv
+R034,Institutional collaboration and research domains,Source table,csv
+R035,Institutional collaboration and research domains,Source table,csv
+R036,Institutional collaboration and research domains,Source table,csv
+R037,Institutional collaboration and research domains,Source table,csv
+R038,Institutional collaboration and research domains,Source table,csv
+R039,Institutional collaboration and research domains,Source table,csv
+R040,Institutional collaboration and research domains,Source table,csv
+R041,Institutional collaboration and research domains,Source table,csv
+R042,Institutional collaboration and research domains,R source,R
+R043,Institutional collaboration and research domains,Original labeled figure or guide,pdf
+R044,Institutional collaboration and research domains,Source table,csv
+R045,Institutional collaboration and research domains,Source table,csv
+R046,Institutional collaboration and research domains,Source table,csv
+R047,Institutional collaboration and research domains,Source table,csv
+R048,Institutional collaboration and research domains,Source table,csv
+R049,Institutional collaboration and research domains,Source table,csv
+R050,Institutional collaboration and research domains,Source table,csv
+R051,Institutional collaboration and research domains,Source table,csv
+R052,Institutional collaboration and research domains,Source table,csv
+R053,Institutional collaboration and research domains,Source table,csv
+R054,Institutional collaboration and research domains,Source table,csv
+R055,Institutional collaboration and research domains,Source table,csv
+R056,Institutional collaboration and research domains,Source table,csv
+R057,Institutional collaboration and research domains,Source table,csv
+R058,Institutional collaboration and research domains,Source table,csv
+R059,Institutional collaboration and research domains,Python source,py
+R060,Institutional collaboration and research domains,Source table,csv
+R061,Institutional collaboration and research domains,Source table,csv
+R062,Institutional collaboration and research domains,Original guide,md
+R063,Institutional collaboration and research domains,Source table,csv
+R064,Institutional collaboration and research domains,Configuration or structured records,json
+R065,Institutional collaboration and research domains,Source table,csv
+R066,Institutional collaboration and research domains,Source table,csv
+R067,Institutional collaboration and research domains,Source table,csv
+R068,Institutional collaboration and research domains,Python source,py
+R069,Institutional collaboration and research domains,Original offline viewer,html
+R070,Bibliographic eligibility and field checks,Field and identity exclusions (253),csv
+R071,Bibliographic eligibility and field checks,Expressions of concern,csv
+R072,Bibliographic eligibility and field checks,Publication type decisions,csv
+R073,Bibliographic eligibility and field checks,Duplicate records,csv
+R074,Initial scoring and supporting rules,Binary retention decisions (17),csv
+R075,Initial scoring and supporting rules,Scoring anchors,csv
+R076,Initial scoring and supporting rules,Attribution of complete initial totals,csv
+R077,Initial scoring and supporting rules,"Scoring records (18,082)",csv
+R078,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R079,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R080,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R081,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R082,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R083,Initial scoring and supporting rules,Configuration or structured records,json
+R084,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R085,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R086,Initial scoring and supporting rules,"Original instructions, settings or code",txt
+R087,Initial scoring and supporting rules,Source table,csv
+R088,Initial scoring and supporting rules,Original guide,md
+R089,Final thematic eligibility,"Thematic decisions (13,937)",csv
+R090,Final thematic eligibility,Transition counts by stage,csv
+R091,Final thematic eligibility,"Disposition of all 26,069 works",csv
+R092,Final thematic eligibility,Original guide,md
+R093,Source crosswalks and included works,Work identities and canonical values,csv
+R094,Source crosswalks and included works,Source-to-work crosswalk,csv
+R095,Source crosswalks and included works,"Included corpus (12,965)",csv
+R096,Source crosswalks and included works,Missing fields for included works,csv
+R097,"Study classification, bibliometrics and reanalyses",Annual method counts,csv
+R098,"Study classification, bibliometrics and reanalyses",Scale by period,csv
+R099,"Study classification, bibliometrics and reanalyses",Annual domains and denominators,csv
+R100,"Study classification, bibliometrics and reanalyses",Geodetector direct evidence by year,csv
+R101,"Study classification, bibliometrics and reanalyses",Geodetector direct evidence by work,csv
+R102,"Study classification, bibliometrics and reanalyses",Strict WoS reference denominators,csv
+R103,"Study classification, bibliometrics and reanalyses",Configuration or structured records,json
+R104,"Study classification, bibliometrics and reanalyses",Same-day WoS citation conflicts,csv
+R105,"Study classification, bibliometrics and reanalyses",Configuration or structured records,json
+R106,"Study classification, bibliometrics and reanalyses",China affiliation shares in WoS subset,csv
+R107,"Study classification, bibliometrics and reanalyses",WoS subset collaboration metrics,csv
+R108,"Study classification, bibliometrics and reanalyses",WoS subset annual methods,csv
+R109,"Study classification, bibliometrics and reanalyses",WoS subset work-level inputs,csv
+R110,"Study classification, bibliometrics and reanalyses",Seven database intersections,csv
+R111,"Study classification, bibliometrics and reanalyses",Period classifications and denominators,csv
+R112,"Study classification, bibliometrics and reanalyses",Publication counts by period,csv
+R113,"Study classification, bibliometrics and reanalyses",Topic sensitivity,csv
+R114,"Study classification, bibliometrics and reanalyses",Topic count diagnostics,csv
+R115,"Study classification, bibliometrics and reanalyses",Topic size,csv
+R116,"Study classification, bibliometrics and reanalyses",Term probability and lift,csv
+R117,"Study classification, bibliometrics and reanalyses",Furthest health endpoint,csv
+R118,"Study classification, bibliometrics and reanalyses",Annual overlapping and exclusive health counts,csv
+R119,"Study classification, bibliometrics and reanalyses",Exclusive health categories,csv
+R120,"Study classification, bibliometrics and reanalyses",Multiple health labels and furthest stage,csv
+R121,"Study classification, bibliometrics and reanalyses",Year and classification by database and exclusion,csv
+R122,"Study classification, bibliometrics and reanalyses",Classification and annual means by period,csv
+R123,"Study classification, bibliometrics and reanalyses",Methods and health evidence by period,csv
+R124,"Study classification, bibliometrics and reanalyses",Classification codebook,csv
+R125,"Study classification, bibliometrics and reanalyses",Configuration or structured records,json
+R126,"Study classification, bibliometrics and reanalyses",Python source,py
+R127,"Study classification, bibliometrics and reanalyses",Original guide,md
+R128,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R129,"Study classification, bibliometrics and reanalyses",Label-specific source sentences and positions,csv
+R130,"Study classification, bibliometrics and reanalyses",Preferred citation list reconciliation,csv
+R131,"Study classification, bibliometrics and reanalyses",Configuration or structured records,json
+R132,"Study classification, bibliometrics and reanalyses",Collaboration denominators,csv
+R133,"Study classification, bibliometrics and reanalyses",Work-level classifications and evidence,csv
+R134,"Study classification, bibliometrics and reanalyses",Fig. 16 author nodes,csv
+R135,"Study classification, bibliometrics and reanalyses",Fig. 18 topics and coordinates,csv
+R136,"Study classification, bibliometrics and reanalyses",Fig. 18 bibliography key,csv
+R137,"Study classification, bibliometrics and reanalyses",Fig. 19 journal IDs,csv
+R138,"Study classification, bibliometrics and reanalyses",Fig. 20 topics and coordinates,csv
+R139,"Study classification, bibliometrics and reanalyses",Fig. 20 bibliography key,csv
+R140,"Study classification, bibliometrics and reanalyses",Distinct multilabel coverage,csv
+R141,"Study classification, bibliometrics and reanalyses",Within-work label co-occurrence,csv
+R142,"Study classification, bibliometrics and reanalyses",Label combinations,csv
+R143,"Study classification, bibliometrics and reanalyses",Annual counts of methods used,csv
+R144,"Study classification, bibliometrics and reanalyses",Annual publication and database sensitivity,csv
+R145,"Study classification, bibliometrics and reanalyses",Annual output software check,csv
+R146,"Study classification, bibliometrics and reanalyses",Configuration or structured records,json
+R147,"Study classification, bibliometrics and reanalyses",Sensitivity to boundaries and unknowns,csv
+R148,"Study classification, bibliometrics and reanalyses",Model statistics by seed,csv
+R149,"Study classification, bibliometrics and reanalyses",English topic 1 citation ranks,csv
+R150,"Study classification, bibliometrics and reanalyses",English topic 2 citation ranks,csv
+R151,"Study classification, bibliometrics and reanalyses",R source,R
+R152,"Study classification, bibliometrics and reanalyses",R source,R
+R153,"Study classification, bibliometrics and reanalyses",Python source,py
+R154,"Study classification, bibliometrics and reanalyses",Python source,py
+R155,"Study classification, bibliometrics and reanalyses",Source table,csv
+R156,"Study classification, bibliometrics and reanalyses",Source file,gz
+R157,"Study classification, bibliometrics and reanalyses",Source table,csv
+R158,"Study classification, bibliometrics and reanalyses",Source table,csv
+R159,"Study classification, bibliometrics and reanalyses",Source table,csv
+R160,"Study classification, bibliometrics and reanalyses",Source table,csv
+R161,"Study classification, bibliometrics and reanalyses",Annual publication and database sensitivity,csv
+R162,"Study classification, bibliometrics and reanalyses",Source file,gz
+R163,"Study classification, bibliometrics and reanalyses",Source table,csv
+R164,"Study classification, bibliometrics and reanalyses",Python source,py
+R165,"Study classification, bibliometrics and reanalyses",Python source,py
+R166,"Study classification, bibliometrics and reanalyses",Python source,py
+R167,"Study classification, bibliometrics and reanalyses",Original guide,md
+R168,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R169,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R170,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R171,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R172,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R173,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R174,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R175,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R176,"Study classification, bibliometrics and reanalyses",R source,R
+R177,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R178,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R179,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R180,"Study classification, bibliometrics and reanalyses",Source table,csv
+R181,"Study classification, bibliometrics and reanalyses",Source table,csv
+R182,"Study classification, bibliometrics and reanalyses","Original instructions, settings or code",txt
+R183,"Study classification, bibliometrics and reanalyses",Source table,csv
+R184,"Study classification, bibliometrics and reanalyses",Source table,csv
+R185,"Study classification, bibliometrics and reanalyses",Source table,csv
+R186,"Study classification, bibliometrics and reanalyses",Source table,csv
+R187,"Study classification, bibliometrics and reanalyses",Source table,csv
+R188,"Study classification, bibliometrics and reanalyses",Seven database intersections,csv
+R189,"Study classification, bibliometrics and reanalyses",Source table,csv
+R190,"Study classification, bibliometrics and reanalyses",Annual method counts,csv
+R191,"Study classification, bibliometrics and reanalyses",Methods and health evidence by period,csv
+R192,"Study classification, bibliometrics and reanalyses",Annual counts of methods used,csv
+R193,"Study classification, bibliometrics and reanalyses",Scale by period,csv
+R194,"Study classification, bibliometrics and reanalyses",Annual domains and denominators,csv
+R195,"Study classification, bibliometrics and reanalyses",Annual overlapping and exclusive health counts,csv
+R196,"Study classification, bibliometrics and reanalyses",Exclusive health categories,csv
+R197,"Study classification, bibliometrics and reanalyses",Multiple health labels and furthest stage,csv
+R198,"Study classification, bibliometrics and reanalyses",Year and classification by database and exclusion,csv
+R199,"Study classification, bibliometrics and reanalyses",Source table,csv
+R200,"Study classification, bibliometrics and reanalyses",Source table,csv
+R201,"Study classification, bibliometrics and reanalyses",Source table,csv
+R202,"Study classification, bibliometrics and reanalyses",Source table,csv
+R203,"Study classification, bibliometrics and reanalyses",Source table,csv
+R204,"Study classification, bibliometrics and reanalyses",Source table,csv
+R205,"Study classification, bibliometrics and reanalyses",Source table,csv
+R206,"Study classification, bibliometrics and reanalyses",Source table,csv
+R207,"Study classification, bibliometrics and reanalyses",Source table,csv
+R208,"Study classification, bibliometrics and reanalyses",Source table,csv
+R209,"Study classification, bibliometrics and reanalyses",Source table,csv
+R210,"Study classification, bibliometrics and reanalyses",Python source,py
+R211,"Study classification, bibliometrics and reanalyses",Source table,csv
+R212,"Study classification, bibliometrics and reanalyses",Source table,csv
+R213,"Study classification, bibliometrics and reanalyses",Source table,csv
+R214,"Study classification, bibliometrics and reanalyses",Source table,csv
+R215,"Study classification, bibliometrics and reanalyses",Source table,csv
+R216,"Study classification, bibliometrics and reanalyses",Source table,csv
+R217,"Study classification, bibliometrics and reanalyses",Source table,csv
+R218,"Study classification, bibliometrics and reanalyses",Source table,csv
+R219,"Study classification, bibliometrics and reanalyses",Source table,csv
+R220,"Study classification, bibliometrics and reanalyses",Source table,csv
+R221,"Study classification, bibliometrics and reanalyses",Source table,csv
+R222,"Study classification, bibliometrics and reanalyses",Source table,csv
+R223,"Study classification, bibliometrics and reanalyses",Source table,csv
+R224,"Study classification, bibliometrics and reanalyses",Source table,csv
+R225,"Study classification, bibliometrics and reanalyses",Source table,csv
+R226,"Study classification, bibliometrics and reanalyses",Source table,csv
+R227,"Study classification, bibliometrics and reanalyses",Source table,csv
+R228,"Study classification, bibliometrics and reanalyses",Source table,csv
+R229,"Study classification, bibliometrics and reanalyses",Source table,csv
+R230,"Study classification, bibliometrics and reanalyses",Source table,csv
+R231,"Study classification, bibliometrics and reanalyses",Source table,csv
+R232,"Study classification, bibliometrics and reanalyses",Source table,csv
+R233,"Study classification, bibliometrics and reanalyses",Source table,csv
+R234,"Study classification, bibliometrics and reanalyses",Source table,csv
+R235,"Study classification, bibliometrics and reanalyses",Source table,csv
+R236,"Study classification, bibliometrics and reanalyses",English topic 1 citation ranks,csv
+R237,"Study classification, bibliometrics and reanalyses",English topic 2 citation ranks,csv
+R238,"Study classification, bibliometrics and reanalyses",Source table,csv
+R239,"Study classification, bibliometrics and reanalyses",Source table,csv
+R240,"Study classification, bibliometrics and reanalyses",Source table,csv
+R241,"Study classification, bibliometrics and reanalyses",Source table,csv
+R242,"Study classification, bibliometrics and reanalyses",Source table,csv
+R243,"Study classification, bibliometrics and reanalyses",Source table,csv
+R244,"Study classification, bibliometrics and reanalyses",Source table,csv
+R245,"Study classification, bibliometrics and reanalyses",Source table,csv
+R246,"Study classification, bibliometrics and reanalyses",Source table,csv
+R247,"Study classification, bibliometrics and reanalyses",Source table,csv
+R248,"Study classification, bibliometrics and reanalyses",Source table,csv
+R249,"Study classification, bibliometrics and reanalyses",Source table,csv
+R250,"Study classification, bibliometrics and reanalyses",Source table,csv
+R251,"Study classification, bibliometrics and reanalyses",Source table,csv
+R252,"Study classification, bibliometrics and reanalyses",Source table,csv
+R253,"Study classification, bibliometrics and reanalyses",Source table,csv
+R254,"Study classification, bibliometrics and reanalyses",Source table,csv
+R255,"Study classification, bibliometrics and reanalyses",Source table,csv
+R256,"Study classification, bibliometrics and reanalyses",Source table,csv
+R257,"Study classification, bibliometrics and reanalyses",Source table,csv
+R258,"Study classification, bibliometrics and reanalyses",Source table,csv
+R259,"Study classification, bibliometrics and reanalyses",Python source,py
+R260,"Study classification, bibliometrics and reanalyses",Source table,csv
+R261,"Study classification, bibliometrics and reanalyses",Source table,csv
+R262,"Study classification, bibliometrics and reanalyses",Original guide,md
+R263,"Study classification, bibliometrics and reanalyses",Source table,csv
+R264,"Study classification, bibliometrics and reanalyses",Source table,csv
+R265,"Study classification, bibliometrics and reanalyses",Source table,csv
+R266,"Study classification, bibliometrics and reanalyses",Source table,csv
+R267,"Study classification, bibliometrics and reanalyses",Original guide,md
+R268,"Study classification, bibliometrics and reanalyses",Source table,csv
+R269,"Study classification, bibliometrics and reanalyses",Source table,csv
+R270,"Study classification, bibliometrics and reanalyses",Source table,csv
+R271,"Study classification, bibliometrics and reanalyses",Work-level topic posteriors,csv
+R272,"Study classification, bibliometrics and reanalyses",Python source,py
+R273,"Study classification, bibliometrics and reanalyses",Python source,py
+R274,"Study classification, bibliometrics and reanalyses",Configuration or structured records,json
+R275,"Study classification, bibliometrics and reanalyses",Source table,csv
+R276,"Study classification, bibliometrics and reanalyses",Source table,csv
+R277,"Study classification, bibliometrics and reanalyses",Original guide,md
+R278,Case evidence and study families,Fig. 16 and focal studies,csv
+R279,Case evidence and study families,Publication year crosswalk,csv
+R280,Case evidence and study families,Case synthesis,csv
+R281,Case evidence and study families,Study families,csv
+R282,Case evidence and study families,Claim–evidence matrix,csv
+R283,Case evidence and study families,Original guide,md
+R284,Case evidence and study families,Focal study list,csv
+R285,"Figure data, parameters and index","Original instructions, settings or code",txt
+R286,"Figure data, parameters and index",Original labeled figure or guide,pdf
+R287,"Figure data, parameters and index",Original labeled figure or guide,pdf
+R288,"Figure data, parameters and index",Original labeled figure or guide,pdf
+R289,"Figure data, parameters and index",Original guide,md
+R290,"Figure data, parameters and index",Source table,csv
+R291,"Figure data, parameters and index",Source table,csv
+R292,Institution identification and coverage,Source table,csv
+R293,Institution identification and coverage,Python source,py
+R294,Institution identification and coverage,Python source,py
+R295,Institution identification and coverage,Source table,csv
+R296,Institution identification and coverage,Python source,py
+R297,Institution identification and coverage,Source table,csv
+R298,Institution identification and coverage,Python source,py
+R299,Institution identification and coverage,Python source,py
+R300,Institution identification and coverage,Python source,py
+R301,Institution identification and coverage,Python source,py
+R302,Institution identification and coverage,Source table,csv
+R303,Institution identification and coverage,Source table,csv
+R304,Institution identification and coverage,Source table,csv
+R305,Institution identification and coverage,Source table,csv
+R306,Institution identification and coverage,Source table,csv
+R307,Institution identification and coverage,Source table,csv
+R308,Institution identification and coverage,Source table,csv
+R309,Institution identification and coverage,Original guide,md
+R310,Institution identification and coverage,Source table,csv
+R311,Institution identification and coverage,Configuration or structured records,json
+R312,Institution identification and coverage,Source table,csv
+R313,Institution identification and coverage,Source table,csv
+R314,Institution identification and coverage,Source table,csv

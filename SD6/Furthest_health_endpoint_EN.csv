@@ -1,0 +1,21 @@
+﻿Period,Health endpoint,Number of works,Corpus denominator,Denominator with identified endpoint,Works independently matching category,Source record
+All,Concentration-based risk estimates,2865,12965,3658,2945,R117-1
+All,Measured human exposure,118,12965,3658,363,R117-2
+All,Health outcomes,457,12965,3658,585,R117-3
+All,Implemented risk mitigation,218,12965,3658,218,R117-4
+All,Unknown or insufficient title and abstract,9307,12965,3658,9307,R117-5
+2000—2009,Concentration-based risk estimates,38,1230,224,48,R117-6
+2000—2009,Measured human exposure,16,1230,224,100,R117-7
+2000—2009,Health outcomes,112,1230,224,154,R117-8
+2000—2009,Implemented risk mitigation,58,1230,224,58,R117-9
+2000—2009,Unknown or insufficient title and abstract,1006,1230,224,1006,R117-10
+2010—2018,Concentration-based risk estimates,408,3847,724,430,R117-11
+2010—2018,Measured human exposure,44,3847,724,146,R117-12
+2010—2018,Health outcomes,174,3847,724,230,R117-13
+2010—2018,Implemented risk mitigation,98,3847,724,98,R117-14
+2010—2018,Unknown or insufficient title and abstract,3123,3847,724,3123,R117-15
+2019—2025,Concentration-based risk estimates,2419,7888,2710,2467,R117-16
+2019—2025,Measured human exposure,58,7888,2710,117,R117-17
+2019—2025,Health outcomes,171,7888,2710,201,R117-18
+2019—2025,Implemented risk mitigation,62,7888,2710,62,R117-19
+2019—2025,Unknown or insufficient title and abstract,5178,7888,2710,5178,R117-20

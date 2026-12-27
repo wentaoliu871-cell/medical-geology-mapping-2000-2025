@@ -1,0 +1,3 @@
+﻿Query route,Hits on results page,Records retained,Distinct raw rows,Unexplained difference in hits,Source SHA-256,Retention evidence,Source record
+B,1145,1144,1144,1,64f70eeb4fe8da60d814a89a42ef7061de0b67817468b1a2fb9c7718ca28818a,Retained by title key,R002-1
+C,1910,1861,1861,49,002c76b9faca3cdc1afeffaa6006881476e6e43162a7c8e1f8d8db0bff1445be,Retained by title key,R002-2

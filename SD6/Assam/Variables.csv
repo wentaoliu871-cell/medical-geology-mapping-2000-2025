@@ -1,0 +1,22 @@
+﻿Variable,Role,Missing values
+As_class,Original response,0
+ts_soc,Predictor,0
+ts_silt,Predictor,0
+ts_ph,Predictor,0
+ts_clay,Predictor,0
+ts_cec,Predictor,0
+ss_soc,Predictor,0
+ss_silt,Predictor,0
+ss_ph,Predictor,0
+ss_clay,Predictor,0
+ss_cec,Predictor,0
+fluvisols,Predictor,0
+et0_yr,Predictor,0
+ai_et0,Predictor,0
+elevation,Predictor,0
+slope,Predictor,0
+precip,Predictor,0
+temp,Predictor,0
+distance_to_river,Predictor,0
+latitude,Perturbed coordinates for spatial grouping only,0
+longitude,Perturbed coordinates for spatial grouping only,0

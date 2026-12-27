@@ -1,0 +1,100 @@
+﻿Slot,ID,Region,Plot label,Institution
+1,00f54p054,US,Stanford,Stanford University
+2,01sf06y89,AU,Macquarie,Macquarie University
+3,035a68863,US,USGS,United States Geological Survey
+4,03rk9sq81,IR,Malayer,Malayer University
+5,03rp50x72,ZA,Wits,University of the Witwatersrand
+6,03wm7z656,CA,GSC,Geological Survey of Canada
+7,04gcegc37,CN,CUG (Wuhan),China University of Geosciences (Wuhan)
+8,04gsp2c11,AU,James Cook,James Cook University
+9,04q6c7p66,CN,CUG (Beijing),China University of Geosciences (Beijing)
+10,04wffgt70,BR,Unicamp,Universidade Estadual de Campinas (UNICAMP)
+11,05290cv24,IT,Naples Federico II,University of Naples Federico II
+12,05fq50484,CA,York Univ.,York University
+13,008ms5s18,US,Lamar,Lamar University
+14,02der9h97,US,UConn,University of Connecticut
+15,02z0nsb22,CN,IMHE,Institute of Mountain Hazards and Environment
+16,03m50n726,BD,Patuakhali STU,Patuakhali Science and Technology University
+17,049d6bh38,CN,Inst. Geochem.,Institute of Geochemistry
+18,04h9pn542,KR,Seoul Natl.,Seoul National University
+19,052kwzs30,SA,King Khalid,King Khalid University
+20,05nj8ma95,CN,Soil Science,Institute of Soil Science
+21,05qbk4x57,CN,UCAS,University of Chinese Academy of Sciences
+22,00jxshx33,EG,South Valley,South Valley University
+23,00xa0xn82,TR,Trakya,Trakya University
+24,016jp5b92,EG,Tanta,Tanta University
+25,01k8vtd75,EG,Mansoura,Mansoura University
+26,02f81g417,SA,King Saud,King Saud University
+27,02t2qwf81,PK,Peshawar,University of Peshawar
+28,053g6we49,EG,Zagazig,Zagazig University
+29,00d3pnh21,RO,IFIN-HH,Horia Hulubei National Institute for R and D in Physics and Nuclear Engineering
+30,02wk2vx54,MK,UKIM,Ss. Cyril and Methodius University in Skopje
+31,044yd9t77,RU,JINR,Joint Institute for Nuclear Research
+32,05aw7p057,SI,GeoZS,Geological Survey of Slovenia
+33,00hhr3x36,BD,Begum Rokeya,Begum Rokeya University
+34,03rfycd69,IN,Aliah,Aliah University
+35,052t4a858,BD,Daffodil Intl.,Daffodil International University
+36,05cyd8v32,IN,Burdwan,University of Burdwan
+37,0264fdx42,US,San Diego State,San Diego State University
+38,02qbc3192,CN,ZAAS,ZheJiang Academy of Agricultural Sciences
+39,033vjfk17,CN,Wuhan Univ.,Wuhan University
+40,05ckt8b96,CN,MARA,Ministry of Agriculture and Rural Affairs
+41,00613ak93,DE,Wuppertal,University of Wuppertal
+42,00aft1q37,KR,Sejong,Sejong University
+43,04t1cdb72,CN,IGSNRR,Institute of Geographic Sciences and Natural Resources Research
+44,00cb23x68,GH,KNUST,Kwame Nkrumah University of Science and Technology
+45,01aj84f44,DK,Aarhus,Aarhus University
+46,02e16g702,JP,Hokkaido,Hokkaido University
+47,00frr1n84,NG,Covenant,Covenant University
+48,05cncd958,GB,Cranfield,Cranfield University
+49,05h9q1g27,US,Texas State,Texas State University
+50,01qhf1r47,IN,Anna Univ.,"Anna University, Chennai"
+51,01tgyzw49,SG,NUS,National University of Singapore
+52,03v8ter60,ZA,Zululand,University of Zululand
+53,01thb7525,CN,IAE,Institute of Applied Ecology
+54,056m91h77,CN,Shaanxi UT,Shaanxi University of Technology
+55,05vmz5070,PL,Szczecin,University of Szczecin
+56,021018s57,ES,Barcelona,Universitat de Barcelona
+57,022yres73,CL,Atacama,Universidad de Atacama
+58,03y6k2j68,CL,UCSC,Universidad Católica de la Santísima Concepción
+59,02e2tgs60,US,Lamont-Doherty,Lamont-Doherty Earth Observatory
+60,02jx3x895,GB,UCL,University College London
+61,05wv2vq37,BD,Dhaka,University of Dhaka
+62,0030zas98,HK,PolyU,Hong Kong Polytechnic University
+63,05ar8rn06,CN,Guangzhou,Guangzhou University
+64,00br9cf93,GH,UMaT,University of Mines and Technology
+65,03ejnre35,TR,Nigde OHU,Niğde Ömer Halisdemir Üniversitesi
+66,00js3aw79,CN,Jilin,Jilin University
+67,01qckj285,ES,A Coruna,Universidade da Coruña
+68,00n3w3b69,GB,Strathclyde,University of Strathclyde
+69,019vfke14,NG,ATBU,Abubakar Tafawa Balewa University
+70,00q2w1j53,IN,ISI,Indian Statistical Institute
+71,01tmqtf75,GB,Salford,University of Salford
+72,012p63287,NL,Groningen,University of Groningen
+73,01za8fg18,NG,Lagos State,Lagos State University
+74,012tb2g32,CN,Tianjin,Tianjin University
+75,025h79t26,LK,Peradeniya,University of Peradeniya
+76,018ze3r73,NG,COOU,Chukwuemeka Odumegwu Ojukwu University
+77,052nhnq73,GH,UDS,University for Development Studies
+78,01aff2v68,CA,Waterloo,University of Waterloo
+79,05jhnwe22,AU,Edith Cowan,Edith Cowan University
+80,01papkj44,IR,Tabriz,University of Tabriz
+81,01pxwe438,CA,McGill,McGill University
+82,01sn1yx84,NG,Nigeria,University of Nigeria
+83,04z6c2n17,ZA,Johannesburg,University of Johannesburg
+84,02ma4wv74,SA,King Abdulaziz,King Abdulaziz University
+85,04dzf3m45,EG,DRC,Desert Research Center
+86,02v51f717,CN,Peking,Peking University
+87,03v76x132,US,Yale,Yale University
+88,036dwbr90,NO,NGU,Geological Survey of Norway
+89,04ge02x20,AU,Geoscience Australia,Geoscience Australia
+90,03a1kwz48,DE,Tubingen,University of Tübingen
+91,0415vcw02,CZ,CZU Prague,Czech University of Life Sciences Prague
+92,03bea9k73,IE,Galway,Ollscoil na Gaillimhe – University of Galway
+93,04a7gbp98,GB,BGS,British Geological Survey
+94,03q8dnn23,HK,CityUHK,City University of Hong Kong
+95,04c4dkn09,CN,USTC,University of Science and Technology of China
+96,03sbzv212,MX,IPICYT,Institute for Scientific and Technological Research
+97,04mghma93,GB,Heriot-Watt,Heriot-Watt University
+98,04nmbd607,CO,Cordoba,Universidad de Córdoba
+99,056yktd04,ES,IDAEA,Institute of Environmental Assessment and Water Research

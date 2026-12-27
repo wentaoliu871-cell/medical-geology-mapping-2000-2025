@@ -1,0 +1,105 @@
+﻿Year,Category,All,Independent match,Furthest stage,Distinct works with health evidence,Source record
+2000,Concentration-based risk estimates,57,1,1,16,R118-1
+2000,Measured human exposure,57,9,1,16,R118-2
+2000,Health outcomes,57,14,11,16,R118-3
+2000,Implemented risk mitigation,57,3,3,16,R118-4
+2001,Concentration-based risk estimates,56,1,1,11,R118-5
+2001,Measured human exposure,56,7,1,11,R118-6
+2001,Health outcomes,56,8,6,11,R118-7
+2001,Implemented risk mitigation,56,3,3,11,R118-8
+2002,Concentration-based risk estimates,72,2,1,8,R118-9
+2002,Measured human exposure,72,3,2,8,R118-10
+2002,Health outcomes,72,5,4,8,R118-11
+2002,Implemented risk mitigation,72,1,1,8,R118-12
+2003,Concentration-based risk estimates,76,3,2,18,R118-13
+2003,Measured human exposure,76,10,1,18,R118-14
+2003,Health outcomes,76,15,9,18,R118-15
+2003,Implemented risk mitigation,76,6,6,18,R118-16
+2004,Concentration-based risk estimates,104,4,4,27,R118-17
+2004,Measured human exposure,104,13,4,27,R118-18
+2004,Health outcomes,104,17,9,27,R118-19
+2004,Implemented risk mitigation,104,10,10,27,R118-20
+2005,Concentration-based risk estimates,132,4,4,20,R118-21
+2005,Measured human exposure,132,9,3,20,R118-22
+2005,Health outcomes,132,12,8,20,R118-23
+2005,Implemented risk mitigation,132,5,5,20,R118-24
+2006,Concentration-based risk estimates,151,5,3,26,R118-25
+2006,Measured human exposure,151,13,1,26,R118-26
+2006,Health outcomes,151,20,14,26,R118-27
+2006,Implemented risk mitigation,151,8,8,26,R118-28
+2007,Concentration-based risk estimates,168,4,3,29,R118-29
+2007,Measured human exposure,168,15,1,29,R118-30
+2007,Health outcomes,168,20,16,29,R118-31
+2007,Implemented risk mitigation,168,9,9,29,R118-32
+2008,Concentration-based risk estimates,210,10,8,35,R118-33
+2008,Measured human exposure,210,13,1,35,R118-34
+2008,Health outcomes,210,23,16,35,R118-35
+2008,Implemented risk mitigation,210,10,10,35,R118-36
+2009,Concentration-based risk estimates,204,14,11,34,R118-37
+2009,Measured human exposure,204,8,1,34,R118-38
+2009,Health outcomes,204,20,19,34,R118-39
+2009,Implemented risk mitigation,204,3,3,34,R118-40
+2010,Concentration-based risk estimates,243,16,15,59,R118-41
+2010,Measured human exposure,243,18,6,59,R118-42
+2010,Health outcomes,243,34,31,59,R118-43
+2010,Implemented risk mitigation,243,7,7,59,R118-44
+2011,Concentration-based risk estimates,291,14,14,49,R118-45
+2011,Measured human exposure,291,23,4,49,R118-46
+2011,Health outcomes,291,27,20,49,R118-47
+2011,Implemented risk mitigation,291,11,11,49,R118-48
+2012,Concentration-based risk estimates,319,22,20,55,R118-49
+2012,Measured human exposure,319,16,4,55,R118-50
+2012,Health outcomes,319,23,15,55,R118-51
+2012,Implemented risk mitigation,319,16,16,55,R118-52
+2013,Concentration-based risk estimates,347,22,20,53,R118-53
+2013,Measured human exposure,347,12,1,53,R118-54
+2013,Health outcomes,347,29,20,53,R118-55
+2013,Implemented risk mitigation,347,12,12,53,R118-56
+2014,Concentration-based risk estimates,415,32,30,70,R118-57
+2014,Measured human exposure,415,19,6,70,R118-58
+2014,Health outcomes,415,27,21,70,R118-59
+2014,Implemented risk mitigation,415,13,13,70,R118-60
+2015,Concentration-based risk estimates,458,47,45,67,R118-61
+2015,Measured human exposure,458,12,2,67,R118-62
+2015,Health outcomes,458,19,16,67,R118-63
+2015,Implemented risk mitigation,458,4,4,67,R118-64
+2016,Concentration-based risk estimates,535,68,65,94,R118-65
+2016,Measured human exposure,535,15,5,94,R118-66
+2016,Health outcomes,535,20,12,94,R118-67
+2016,Implemented risk mitigation,535,12,12,94,R118-68
+2017,Concentration-based risk estimates,540,80,75,117,R118-69
+2017,Measured human exposure,540,17,7,117,R118-70
+2017,Health outcomes,540,29,25,117,R118-71
+2017,Implemented risk mitigation,540,10,10,117,R118-72
+2018,Concentration-based risk estimates,699,129,124,160,R118-73
+2018,Measured human exposure,699,14,9,160,R118-74
+2018,Health outcomes,699,22,14,160,R118-75
+2018,Implemented risk mitigation,699,13,13,160,R118-76
+2019,Concentration-based risk estimates,760,200,197,236,R118-77
+2019,Measured human exposure,760,17,7,236,R118-78
+2019,Health outcomes,760,27,26,236,R118-79
+2019,Implemented risk mitigation,760,6,6,236,R118-80
+2020,Concentration-based risk estimates,949,237,234,269,R118-81
+2020,Measured human exposure,949,11,6,269,R118-82
+2020,Health outcomes,949,22,20,269,R118-83
+2020,Implemented risk mitigation,949,9,9,269,R118-84
+2021,Concentration-based risk estimates,1161,323,316,367,R118-85
+2021,Measured human exposure,1161,28,13,367,R118-86
+2021,Health outcomes,1161,36,26,367,R118-87
+2021,Implemented risk mitigation,1161,12,12,367,R118-88
+2022,Concentration-based risk estimates,1243,412,403,441,R118-89
+2022,Measured human exposure,1243,6,3,441,R118-90
+2022,Health outcomes,1243,30,27,441,R118-91
+2022,Implemented risk mitigation,1243,8,8,441,R118-92
+2023,Concentration-based risk estimates,1162,359,350,393,R118-93
+2023,Measured human exposure,1162,20,11,393,R118-94
+2023,Health outcomes,1162,29,25,393,R118-95
+2023,Implemented risk mitigation,1162,7,7,393,R118-96
+2024,Concentration-based risk estimates,1165,422,417,457,R118-97
+2024,Measured human exposure,1165,13,7,457,R118-98
+2024,Health outcomes,1165,24,22,457,R118-99
+2024,Implemented risk mitigation,1165,11,11,457,R118-100
+2025,Concentration-based risk estimates,1448,514,502,547,R118-101
+2025,Measured human exposure,1448,22,11,547,R118-102
+2025,Health outcomes,1448,33,25,547,R118-103
+2025,Implemented risk mitigation,1448,9,9,547,R118-104

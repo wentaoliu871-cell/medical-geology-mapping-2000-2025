@@ -1,0 +1,5 @@
+﻿Type,work_id,k,i,j,W_pij,Sum of allocated weights per institution
+Multiple institutions,W-002a62ec2bdddba33db2016f,3,00jaxam28,00y7mag53,0.5,1.0
+Multiple institutions,W-002a62ec2bdddba33db2016f,3,00jaxam28,04gcegc37,0.5,1.0
+Multiple institutions,W-002a62ec2bdddba33db2016f,3,00y7mag53,04gcegc37,0.5,1.0
+Two institutions,W-003bd71adba7a2ab243815b3,2,021018s57,03mb6wj31,1.0,1.0

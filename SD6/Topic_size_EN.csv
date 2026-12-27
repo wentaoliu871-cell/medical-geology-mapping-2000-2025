@@ -1,0 +1,10 @@
+﻿Language,Topic ID,Works with dominant topic,Usable works,Dominant with posterior >= 0.75,Mean topic posterior,High-probability terms,Selected seed,Source record
+English,E1,2664,12033,500,0.2091210984541414,pb | zn | cu | cr | cd | ni | heavy_metal | metal | pollution | soil | mn | contamination,17,R115-1
+English,E2,2132,12033,798,0.16032467302630415,groundwater | water | quality | aquifer | na | fluoride | irrigation | groundwater_quality | nitrate | drinking_water | drinking | major,17,R115-2
+English,E3,2112,12033,826,0.18406528906098707,soil | geochemical | spatial | rock | mapping | geological | scale | regional | mineral | maps | anomalies | survey,17,R115-3
+English,E4,1974,12033,447,0.1644381959928425,sediment | river | water | hg | metal | lake | organic | mercury | spatial | species | surface | coastal,17,R115-4
+English,E5,1959,12033,406,0.16826912860919824,soil | heavy_metal | pollution | risk | cd | agricultural | china | environmental | hg | activities | industrial | contamination,17,R115-5
+English,E6,1192,12033,380,0.11378161485652592,arsenic | health | water | exposure | risk | drinking_water | fluoride | child | iodine | lead | se | population,17,R115-6
+Chinese,C1,406,898,351,0.4380798400463824,cadmium | lead | arsenic | copper | zinc | chromium | risk | heavy metals | mercury | soil | nickel | pollution,17,R115-7
+Chinese,C2,265,898,210,0.302317235489087,soil | geochemistry | selenium | assessment | anomaly | environment | quality | geology | topsoil | indicator | cropland | land quality,17,R115-8
+Chinese,C3,227,898,196,0.25960292446453065,endemic area | improved water supply | children | water fluoride | dental fluorosis | endemic fluorosis | project | fluorine | iodine | detection rate | arsenic | phosphorus,17,R115-9

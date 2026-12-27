@@ -1,0 +1,91 @@
+﻿ID,Cluster,Theme summary,Citing works,x coordinate,y coordinate,Filled circle radius,Fill color,Source identifier,Source record
+R01,Other clusters,Hydrochemistry,486,872.48,1039.63,15.542,#93A8B7,doi:10.1126/science.170.3962.1088,R135-1
+R02,Other clusters,Hydrochemistry,460,830.17,1053.28,15.121,#93A8B7,doi:10.1029/tr025i006p00914,R135-2
+R03,Other clusters,Geochemical background,180,293.98,835.06,9.459,#93A8B7,doi:10.1016/j.scitotenv.2004.11.023,R135-3
+R04,Other clusters,Geochemical background,180,279.39,808.37,9.459,#93A8B7,doi:10.1016/j.scitotenv.2005.01.047,R135-4
+R05,Other clusters,Water quality index,169,600.95,1058.51,9.165,#93A8B7,doi:10.1080/10934529609376357,R135-5
+R06,Other clusters,Geochemical background,145,266.99,781.88,8.489,#93A8B7,doi:10.1007/s002549900084,R135-6
+R07,Other clusters,Water quality index,139,573.15,1051.42,8.312,#93A8B7,doi:10.1023/b:gejo.0000007250.92458.de,R135-7
+R08,Other clusters,Groundwater fluoride,135,761.61,1066.63,8.191,#93A8B7,doi:10.1080/10643380600678112,R135-8
+R09,Other clusters,Groundwater fluoride,108,661.91,1068.05,7.327,#93A8B7,doi:10.1016/j.apgeochem.2004.07.002,R135-9
+R10,Other clusters,Groundwater fluoride,100,735.7,1069.01,7.05,#93A8B7,doi:10.1007/s00254-002-0672-2,R135-10
+R11,Other clusters,Groundwater fluoride,100,711.07,1069.96,7.05,#93A8B7,doi:10.1111/j.1745-6584.1975.tb03086.x,R135-11
+R12,Other clusters,Groundwater fluoride,95,686.63,1069.65,6.871,#93A8B7,doi:10.1007/s002540050221,R135-12
+R13,Cluster 1,Risk indices,1354,706.5,116.0,25.942,#2464A6,doi:10.1016/0043-1354(80)90143-8,R135-13
+R14,Cluster 1,Risk indices,729,645.05,119.78,19.035,#2464A6,bib:historical:muller-g:1969:p108,R135-14
+R15,Cluster 1,Risk indices,402,598.32,128.08,14.135,#2464A6,doi:10.1007/bf02414780,R135-15
+R16,Cluster 1,Risk indices,280,759.34,119.1,11.797,#2464A6,doi:10.1130/0016-7606(1961)72[175:doteis]2.0.co,R135-16
+R17,Cluster 1,Risk indices,224,793.47,124.28,10.551,#2464A6,doi:10.1016/0016-7037(95)00038-2,R135-17
+R18,Cluster 1,Risk indices,223,477.44,173.78,10.528,#2464A6,doi:10.1016/j.atmosenv.2005.03.026,R135-18
+R19,Cluster 1,Risk indices,203,852.73,139.45,10.045,#2464A6,doi:10.1007/s002440010075,R135-19
+R20,Cluster 1,Risk indices,203,562.88,137.66,10.045,#2464A6,doi:10.1007/s002540050473,R135-20
+R21,Cluster 1,Risk indices,189,506.04,159.47,9.692,#2464A6,doi:10.1016/j.scitotenv.2005.02.026,R135-21
+R22,Cluster 1,Risk indices,166,533.92,147.74,9.083,#2464A6,doi:10.1016/s0160-4120(03)00157-0,R135-22
+R23,Cluster 1,Risk indices,164,931.58,173.25,9.028,#2464A6,doi:10.1016/j.ecolind.2014.08.016,R135-23
+R24,Cluster 1,Risk indices,162,956.94,187.96,8.973,#2464A6,doi:10.1016/j.jhazmat.2011.08.051,R135-24
+R25,Cluster 1,Risk indices,160,981.24,204.13,8.918,#2464A6,doi:10.1007/s10661-007-9678-2,R135-25
+R26,Cluster 1,Risk indices,156,450.77,189.4,8.805,#2464A6,doi:10.1016/j.scitotenv.2009.10.075,R135-26
+R27,Cluster 1,Risk indices,155,905.57,160.22,8.777,#2464A6,doi:10.1016/j.envpol.2011.06.011,R135-27
+R28,Cluster 1,Risk indices,155,823.64,130.99,8.777,#2464A6,doi:10.1029/95rg00262,R135-28
+R29,Cluster 1,Risk indices,150,1004.19,221.5,8.634,#2464A6,doi:10.1007/s10653-018-0106-z,R135-29
+R30,Cluster 1,Risk indices,138,427.34,205.14,8.282,#2464A6,doi:10.1016/j.ecoenv.2014.11.005,R135-30
+R31,Cluster 1,Risk indices,136,405.42,221.81,8.222,#2464A6,doi:10.1016/j.jhazmat.2009.09.001,R135-31
+R32,Cluster 1,Risk indices,123,880.17,149.33,7.819,#2464A6,doi:10.1007/bf02472006,R135-32
+R33,Cluster 2,Sources and transport of groundwater arsenic,406,1132.47,804.66,14.205,#DB9732,doi:10.1016/s0883-2927(02)00018-5,R135-33
+R34,Cluster 2,Sources and transport of groundwater arsenic,136,936.38,1010.12,8.222,#DB9732,bib:smith ah:2000:bulletin of the world health organization:78:1093,R135-34
+R35,Cluster 2,Sources and transport of groundwater arsenic,127,1002.5,965.85,7.945,#DB9732,doi:10.1126/science.1172974,R135-35
+R36,Cluster 2,Sources and transport of groundwater arsenic,121,981.28,981.84,7.755,#DB9732,doi:10.1126/science.1076978,R135-36
+R37,Cluster 2,Sources and transport of groundwater arsenic,119,1102.66,856.43,7.691,#DB9732,doi:10.1016/s0883-2927(99)00086-4,R135-37
+R38,Cluster 2,Sources and transport of groundwater arsenic,119,959.46,996.46,7.691,#DB9732,doi:10.1038/26387,R135-38
+R39,Cluster 2,Sources and transport of groundwater arsenic,114,1116.42,834.38,7.527,#DB9732,doi:10.1016/j.apgeochem.2004.02.001,R135-39
+R40,Cluster 2,Sources and transport of groundwater arsenic,109,1087.84,877.54,7.36,#DB9732,doi:10.1016/j.apgeochem.2003.09.006,R135-40
+R41,Cluster 2,Sources and transport of groundwater arsenic,104,1056.83,915.09,7.19,#DB9732,doi:10.1029/2000wr900270,R135-41
+R42,Cluster 2,Sources and transport of groundwater arsenic,99,1022.14,949.3,7.015,#DB9732,doi:10.1021/es010027y,R135-42
+R43,Cluster 2,Sources and transport of groundwater arsenic,92,1039.85,932.71,6.762,#DB9732,doi:10.1038/nature02638,R135-43
+R44,Cluster 2,Sources and transport of groundwater arsenic,87,1072.75,896.79,6.576,#DB9732,doi:10.1080/07900629749944,R135-44
+R45,Cluster 3,Geochemical anomaly detection,176,346.08,907.17,9.353,#8077B8,doi:10.1016/0375-6742(94)90013-2,R135-45
+R46,Cluster 3,Geochemical anomaly detection,142,365.85,928.42,8.401,#8077B8,doi:10.1016/j.oregeorev.2006.10.002,R135-46
+R47,Cluster 3,Geochemical anomaly detection,123,515.48,1030.73,7.819,#8077B8,bib:xie xj:1997:journal of geochemical exploration:60:99,R135-47
+R48,Cluster 3,Geochemical anomaly detection,121,491.53,1019.57,7.755,#8077B8,doi:10.1023/a:1023818214614,R135-48
+R49,Cluster 3,Geochemical anomaly detection,99,328.65,886.07,7.015,#8077B8,doi:10.1023/a:1010109829861,R135-49
+R50,Cluster 3,Geochemical anomaly detection,82,400.39,960.07,6.384,#8077B8,doi:10.1016/j.gexplo.2008.08.003,R135-50
+R51,Cluster 3,Geochemical anomaly detection,72,470.16,1008.18,5.982,#8077B8,doi:10.1016/s0375-6742(99)00028-x,R135-51
+R52,Cluster 3,Geochemical anomaly detection,66,417.86,973.89,5.727,#8077B8,doi:10.1016/j.gexplo.2011.06.012,R135-52
+R53,Cluster 3,Geochemical anomaly detection,65,383.62,945.48,5.684,#8077B8,doi:10.1016/j.gexplo.2012.07.007,R135-53
+R54,Cluster 3,Geochemical anomaly detection,61,435.08,986.29,5.506,#8077B8,doi:10.1016/s0375-6742(02)00276-5,R135-54
+R55,Cluster 3,Geochemical anomaly detection,51,452.14,997.46,5.035,#8077B8,doi:10.1016/j.apgeochem.2013.02.009,R135-55
+R56,Cluster 4,Soil metal source apportionment,294,288.44,360.61,12.088,#E77750,doi:10.1016/j.chemosphere.2016.11.088,R135-56
+R57,Cluster 4,Soil metal source apportionment,271,272.04,392.81,11.606,#E77750,doi:10.1016/j.envpol.2017.03.057,R135-57
+R58,Cluster 4,Soil metal source apportionment,236,306.71,330.52,10.83,#E77750,doi:10.1016/j.chemosphere.2017.10.151,R135-58
+R59,Cluster 4,Soil metal source apportionment,195,325.52,303.99,9.845,#E77750,doi:10.1016/j.scitotenv.2018.11.244,R135-59
+R60,Cluster 4,Soil metal source apportionment,156,236.89,501.31,8.805,#E77750,doi:10.1016/j.envpol.2018.02.070,R135-60
+R61,Cluster 4,Soil metal source apportionment,156,228.06,585.57,8.805,#E77750,doi:10.1016/j.jhazmat.2021.125629,R135-61
+R62,Cluster 4,Soil metal source apportionment,155,233.87,667.6,8.777,#E77750,doi:10.1016/j.scitotenv.2017.08.123,R135-62
+R63,Cluster 4,Soil metal source apportionment,152,232.23,529.65,8.692,#E77750,doi:10.1016/j.scitotenv.2019.134466,R135-63
+R64,Cluster 4,Soil metal source apportionment,149,246.07,723.06,8.606,#E77750,doi:10.1002/env.3170050203,R135-64
+R65,Cluster 4,Soil metal source apportionment,147,239.17,695.61,8.548,#E77750,doi:10.1016/j.envpol.2017.07.021,R135-65
+R66,Cluster 4,Soil metal source apportionment,145,243.2,473.54,8.489,#E77750,doi:10.1016/j.ecoenv.2018.10.092,R135-66
+R67,Cluster 4,Soil metal source apportionment,144,230.26,639.42,8.46,#E77750,doi:10.1016/j.jenvman.2009.01.011,R135-67
+R68,Cluster 4,Soil metal source apportionment,139,259.73,421.92,8.312,#E77750,doi:10.1016/j.catena.2018.12.014,R135-68
+R69,Cluster 4,Soil metal source apportionment,135,229.32,557.48,8.191,#E77750,doi:10.1016/j.envint.2019.01.024,R135-69
+R70,Cluster 4,Soil metal source apportionment,121,250.77,447.4,7.755,#E77750,doi:10.1016/j.envpol.2018.09.147,R135-70
+R71,Cluster 4,Soil metal source apportionment,116,343.55,281.73,7.593,#E77750,doi:10.1016/j.chemosphere.2015.09.081,R135-71
+R72,Cluster 4,Soil metal source apportionment,110,228.41,612.73,7.394,#E77750,doi:10.1016/j.jhazmat.2015.07.041,R135-72
+R73,Cluster 4,Soil metal source apportionment,108,360.8,262.77,7.327,#E77750,doi:10.1016/j.envpol.2018.08.038,R135-73
+R74,Cluster 7,Soil metal contamination and risk,458,1176.62,521.56,15.088,#0C9C90,doi:10.1016/j.scitotenv.2013.08.090,R135-74
+R75,Cluster 7,Soil metal contamination and risk,397,1181.12,563.96,14.047,#0C9C90,doi:10.1016/j.scitotenv.2015.01.025,R135-75
+R76,Cluster 7,Soil metal contamination and risk,307,1107.7,337.34,12.353,#0C9C90,doi:10.1016/j.microc.2009.09.014,R135-76
+R77,Cluster 7,Soil metal contamination and risk,278,1126.13,369.0,11.755,#0C9C90,doi:10.1016/s0269-7491(00)00243-8,R135-77
+R78,Cluster 7,Soil metal contamination and risk,259,1169.11,482.88,11.346,#0C9C90,doi:10.1016/j.scitotenv.2018.06.068,R135-78
+R79,Cluster 7,Soil metal contamination and risk,240,1181.92,601.61,10.922,#0C9C90,doi:10.1016/j.ecoenv.2015.06.019,R135-79
+R80,Cluster 7,Soil metal contamination and risk,195,1088.27,309.03,9.845,#0C9C90,doi:10.1016/s0048-9697(02)00273-5,R135-80
+R81,Cluster 7,Soil metal contamination and risk,175,1140.61,398.65,9.326,#0C9C90,doi:10.1016/j.chemosphere.2006.03.016,R135-81
+R82,Cluster 7,Soil metal contamination and risk,175,1152.0,426.51,9.326,#0C9C90,doi:10.1016/j.scitotenv.2012.03.003,R135-82
+R83,Cluster 7,Soil metal contamination and risk,160,1180.31,633.09,8.918,#0C9C90,doi:10.1016/j.jhazmat.2009.09.074,R135-83
+R84,Cluster 7,Soil metal contamination and risk,157,1050.45,264.07,8.834,#0C9C90,doi:10.1016/j.scitotenv.2005.03.024,R135-84
+R85,Cluster 7,Soil metal contamination and risk,153,1177.01,661.78,8.72,#0C9C90,doi:10.1016/j.scitotenv.2013.08.094,R135-85
+R86,Cluster 7,Soil metal contamination and risk,153,1069.66,285.51,8.72,#0C9C90,doi:10.1016/s0883-2927(01)00045-2,R135-86
+R87,Cluster 7,Soil metal contamination and risk,142,1172.11,689.62,8.401,#0C9C90,doi:10.1016/j.jenvman.2017.10.072,R135-87
+R88,Cluster 7,Soil metal contamination and risk,136,1158.47,740.97,8.222,#0C9C90,doi:10.1016/j.ecoenv.2012.08.032,R135-88
+R89,Cluster 7,Soil metal contamination and risk,122,1161.08,453.28,7.787,#0C9C90,doi:10.1016/j.chemosphere.2013.02.063,R135-89
+R90,Cluster 7,Soil metal contamination and risk,110,1165.98,715.59,7.394,#0C9C90,doi:10.1016/j.gexplo.2014.08.009,R135-90

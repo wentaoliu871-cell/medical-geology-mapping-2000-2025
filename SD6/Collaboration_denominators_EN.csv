@@ -1,0 +1,25 @@
+﻿Scope,Dimension,Work denominator,At least one entity,At least two entities,Source record
+CNKI,Provincial units in mainland China,683,339,15,R132-1
+CNKI,Authors with stable identifiers,683,0,0,R132-2
+CNKI,Countries or regions including Chinese administrative clues,683,339,0,R132-3
+CNKI,Countries or regions stated in addresses,683,0,0,R132-4
+Chinese CNKI records,Provincial units in mainland China,682,339,15,R132-5
+Chinese CNKI records,Authors with stable identifiers,682,0,0,R132-6
+Chinese CNKI records,Countries or regions including Chinese administrative clues,682,339,0,R132-7
+Chinese CNKI records,Countries or regions stated in addresses,682,0,0,R132-8
+PubMed,Provincial units in mainland China,5612,1131,167,R132-9
+PubMed,Authors with stable identifiers,5612,1051,348,R132-10
+PubMed,Countries or regions including Chinese administrative clues,5612,5385,1238,R132-11
+PubMed,Countries or regions stated in addresses,5612,5385,1238,R132-12
+WoS,Provincial units in mainland China,9598,2175,516,R132-13
+WoS,Authors with stable identifiers,9598,6431,3992,R132-14
+WoS,Countries or regions including Chinese administrative clues,9598,9546,2898,R132-15
+WoS,Countries or regions stated in addresses,9598,9546,2898,R132-16
+All three databases,Provincial units in mainland China,12965,3037,609,R132-17
+All three databases,Authors with stable identifiers,12965,6964,4244,R132-18
+All three databases,Countries or regions including Chinese administrative clues,12965,12459,3425,R132-19
+All three databases,Countries or regions stated in addresses,12965,12140,3425,R132-20
+Chinese records across the databases,Provincial units in mainland China,932,438,22,R132-21
+Chinese records across the databases,Authors with stable identifiers,932,1,1,R132-22
+Chinese records across the databases,Countries or regions including Chinese administrative clues,932,561,1,R132-23
+Chinese records across the databases,Countries or regions stated in addresses,932,242,1,R132-24

@@ -1,0 +1,63 @@
+﻿Group,Term
+Classical quantitative methods,cluster analysis
+Classical quantitative methods,compositional data analysis
+Classical quantitative methods,factor analysis
+Classical quantitative methods,fractal analysis
+Classical quantitative methods,geostatistics
+Classical quantitative methods,indicator kriging
+Classical quantitative methods,inverse distance weighting
+Classical quantitative methods,kriging
+Classical quantitative methods,multifractal
+Classical quantitative methods,multivariate analysis
+Classical quantitative methods,multivariate statistics
+Classical quantitative methods,ordinary kriging
+Classical quantitative methods,positive matrix factorization
+Classical quantitative methods,principal component analysis
+Classical quantitative methods,receptor model
+Classical quantitative methods,spatial interpolation
+AI methods,artificial neural network
+AI methods,convolutional neural network
+AI methods,deep learning
+AI methods,ensemble learning
+AI methods,gradient boosting
+AI methods,machine learning
+AI methods,neural network
+AI methods,random forest
+AI methods,support vector machine
+AI methods,xgboost
+Spatial health associations,disease mapping
+Spatial health associations,ecological correlation
+Spatial health associations,ecological study
+Spatial health associations,geodetector
+Spatial health associations,geographically weighted regression
+Spatial health associations,moran i
+Spatial health associations,moran’s i
+Spatial health associations,spatial autocorrelation
+Spatial health associations,spatial correlation
+Spatial health associations,spatial distribution of disease
+Spatial health associations,spatial epidemiology
+Spatial health associations,spatial heterogeneity
+Spatial health associations,spatial regression
+Uncertainty,bayesian
+Uncertainty,monte carlo
+Uncertainty,monte carlo simulation
+Uncertainty,prediction uncertainty
+Uncertainty,probabilistic risk assessment
+Uncertainty,sensitivity analysis
+Uncertainty,uncertainty
+Uncertainty,uncertainty analysis
+Uncertainty,uncertainty quantification
+Exposure assessment,arsenic exposure
+Exposure assessment,bioaccessibility
+Exposure assessment,biomonitoring
+Exposure assessment,carcinogenic risk
+Exposure assessment,dietary exposure
+Exposure assessment,dietary intake
+Exposure assessment,exposure
+Exposure assessment,exposure assessment
+Exposure assessment,hazard index
+Exposure assessment,hazard quotient
+Exposure assessment,health risk
+Exposure assessment,health risk assessment
+Exposure assessment,human exposure
+Exposure assessment,oral exposure

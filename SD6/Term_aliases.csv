@@ -1,0 +1,63 @@
+﻿Type,Original term,Canonical term
+ALIAS,ground water,groundwater
+ALIAS,heavy metal,heavy metals
+ALIAS,"metals, heavy",heavy metals
+ALIAS,trace elements,trace elements
+ALIAS,trace element,trace elements
+ALIAS,pahs,polycyclic aromatic hydrocarbons
+ALIAS,pah,polycyclic aromatic hydrocarbons
+ALIAS,random forests,random forest
+ALIAS,random forest model,random forest
+ALIAS,random forests (rf),random forest
+ALIAS,potentially toxic element,potentially toxic elements
+ALIAS,pte,potentially toxic elements
+ALIAS,ptes,potentially toxic elements
+ALIAS,geo-detector,geodetector
+ALIAS,geographical detector,geodetector
+ALIAS,geo detector,geodetector
+ALIAS,soil contaminations,soil contamination
+ALIAS,soil pollution,soil contamination
+ALIAS,geo-accumulation index,geoaccumulation index
+ALIAS,trace metal,trace metals
+ALIAS,agricultural soils,agricultural soil
+ALIAS,urban soils,urban soil
+ALIAS,road dusts,road dust
+ALIAS,health risks,health risk
+ALIAS,stream sediments,stream sediment
+ALIAS,sediments,sediment
+ALIAS,risk assessments,risk assessment
+ALIAS,human health risk assessment,health risk assessment
+ALIAS,human health risk,health risk
+ALIAS,fluorides,fluoride
+ALIAS,drinking-water,drinking water
+ALIAS,geochemical baselines,geochemical baseline
+ALIAS,geochemical background values,geochemical background
+ALIAS,soil geochemical baseline,geochemical baseline
+ALIAS,positive matrix factorisation,positive matrix factorization
+ALIAS,positive matrix factorization (pmf),positive matrix factorization
+ALIAS,principal component analysis (pca),principal component analysis
+ALIAS,spatial auto-correlation,spatial autocorrelation
+ALIAS,spatial auto correlation,spatial autocorrelation
+ALIAS,spatial modeling,spatial modelling
+ALIAS,artificial neural networks,artificial neural network
+ALIAS,xgboost (extreme gradient boosting),xgboost
+ALIAS,extreme gradient boosting,xgboost
+ALIAS,nitrates,nitrate
+ALIAS,geographical information system,gis
+ALIAS,geographic information system,gis
+ALIAS,geographic information systems,gis
+SHORT,rf,random forest
+SHORT,pca,principal component analysis
+SHORT,pmf,positive matrix factorization
+SHORT,idw,inverse distance weighting
+SHORT,gwr,geographically weighted regression
+SHORT,coda,compositional data analysis
+SHORT,ann,artificial neural network
+SHORT,svm,support vector machine
+SHORT,hq,hazard quotient
+SHORT,hi,hazard index
+SHORT,as,arsenic
+SHORT,cd,cadmium
+SHORT,pb,lead
+SHORT,hg,mercury
+SHORT,se,selenium

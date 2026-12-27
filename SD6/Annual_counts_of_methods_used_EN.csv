@@ -1,0 +1,1093 @@
+﻿Year,Method used,Number of works,Denominator,Source record
+2000,Sampling survey or monitoring,35,57,R143-1
+2000,Laboratory measurement,32,57,R143-2
+2000,Isotope tracing,1,57,R143-3
+2000,Speciation or sequential extraction,6,57,R143-4
+2000,Remote sensing or spectroscopy,3,57,R143-5
+2000,GIS mapping or overlay,6,57,R143-6
+2000,Descriptive statistics or simple correlation,21,57,R143-7
+2000,Index-based assessment,6,57,R143-8
+2000,Human dose or health risk assessment,1,57,R143-9
+2000,Human biomonitoring,9,57,R143-10
+2000,Epidemiological survey or registry linkage,12,57,R143-11
+2000,Intervention or action assessment,3,57,R143-12
+2000,Process experiment or mechanistic analysis,1,57,R143-13
+2000,Other applied methods,12,57,R143-14
+2000,Kriging,0,57,R143-15
+2000,Inverse distance weighting,0,57,R143-16
+2000,Other geostatistics or spatial interpolation,2,57,R143-17
+2000,Principal component analysis,0,57,R143-18
+2000,Factor analysis,2,57,R143-19
+2000,Cluster analysis,3,57,R143-20
+2000,Positive matrix factorization (PMF),0,57,R143-21
+2000,APCS and associated regression,0,57,R143-22
+2000,Other receptor models,0,57,R143-23
+2000,Other multivariate statistics,3,57,R143-24
+2000,Compositional data analysis,0,57,R143-25
+2000,Fractals or multifractals,0,57,R143-26
+2000,Geodetector,0,57,R143-27
+2000,Spatial statistics or spatial association models,1,57,R143-28
+2000,Regression,0,57,R143-29
+2000,Bayesian methods,0,57,R143-30
+2000,Monte Carlo simulation,0,57,R143-31
+2000,Other quantitative simulation or process modeling,1,57,R143-32
+2000,Other classical quantitative methods,3,57,R143-33
+2000,Random forests and variants,0,57,R143-34
+2000,Gradient boosting and other boosting,0,57,R143-35
+2000,Support vector machines,0,57,R143-36
+2000,Shallow or unspecified neural networks,0,57,R143-37
+2000,Deep learning,0,57,R143-38
+2000,Decision trees,0,57,R143-39
+2000,Other ensembles,0,57,R143-40
+2000,Other or unspecified machine learning,0,57,R143-41
+2000,Unidentified,5,57,R143-42
+2001,Sampling survey or monitoring,37,56,R143-43
+2001,Laboratory measurement,31,56,R143-44
+2001,Isotope tracing,4,56,R143-45
+2001,Speciation or sequential extraction,7,56,R143-46
+2001,Remote sensing or spectroscopy,2,56,R143-47
+2001,GIS mapping or overlay,3,56,R143-48
+2001,Descriptive statistics or simple correlation,23,56,R143-49
+2001,Index-based assessment,2,56,R143-50
+2001,Human dose or health risk assessment,2,56,R143-51
+2001,Human biomonitoring,7,56,R143-52
+2001,Epidemiological survey or registry linkage,8,56,R143-53
+2001,Intervention or action assessment,4,56,R143-54
+2001,Process experiment or mechanistic analysis,4,56,R143-55
+2001,Other applied methods,11,56,R143-56
+2001,Kriging,4,56,R143-57
+2001,Inverse distance weighting,0,56,R143-58
+2001,Other geostatistics or spatial interpolation,2,56,R143-59
+2001,Principal component analysis,5,56,R143-60
+2001,Factor analysis,2,56,R143-61
+2001,Cluster analysis,4,56,R143-62
+2001,Positive matrix factorization (PMF),0,56,R143-63
+2001,APCS and associated regression,0,56,R143-64
+2001,Other receptor models,0,56,R143-65
+2001,Other multivariate statistics,2,56,R143-66
+2001,Compositional data analysis,0,56,R143-67
+2001,Fractals or multifractals,1,56,R143-68
+2001,Geodetector,0,56,R143-69
+2001,Spatial statistics or spatial association models,0,56,R143-70
+2001,Regression,3,56,R143-71
+2001,Bayesian methods,0,56,R143-72
+2001,Monte Carlo simulation,0,56,R143-73
+2001,Other quantitative simulation or process modeling,5,56,R143-74
+2001,Other classical quantitative methods,5,56,R143-75
+2001,Random forests and variants,0,56,R143-76
+2001,Gradient boosting and other boosting,0,56,R143-77
+2001,Support vector machines,0,56,R143-78
+2001,Shallow or unspecified neural networks,1,56,R143-79
+2001,Deep learning,0,56,R143-80
+2001,Decision trees,0,56,R143-81
+2001,Other ensembles,0,56,R143-82
+2001,Other or unspecified machine learning,0,56,R143-83
+2001,Unidentified,2,56,R143-84
+2002,Sampling survey or monitoring,50,72,R143-85
+2002,Laboratory measurement,37,72,R143-86
+2002,Isotope tracing,5,72,R143-87
+2002,Speciation or sequential extraction,5,72,R143-88
+2002,Remote sensing or spectroscopy,1,72,R143-89
+2002,GIS mapping or overlay,9,72,R143-90
+2002,Descriptive statistics or simple correlation,30,72,R143-91
+2002,Index-based assessment,6,72,R143-92
+2002,Human dose or health risk assessment,2,72,R143-93
+2002,Human biomonitoring,3,72,R143-94
+2002,Epidemiological survey or registry linkage,6,72,R143-95
+2002,Intervention or action assessment,4,72,R143-96
+2002,Process experiment or mechanistic analysis,5,72,R143-97
+2002,Other applied methods,15,72,R143-98
+2002,Kriging,5,72,R143-99
+2002,Inverse distance weighting,0,72,R143-100
+2002,Other geostatistics or spatial interpolation,1,72,R143-101
+2002,Principal component analysis,2,72,R143-102
+2002,Factor analysis,3,72,R143-103
+2002,Cluster analysis,3,72,R143-104
+2002,Positive matrix factorization (PMF),0,72,R143-105
+2002,APCS and associated regression,0,72,R143-106
+2002,Other receptor models,0,72,R143-107
+2002,Other multivariate statistics,3,72,R143-108
+2002,Compositional data analysis,0,72,R143-109
+2002,Fractals or multifractals,0,72,R143-110
+2002,Geodetector,0,72,R143-111
+2002,Spatial statistics or spatial association models,2,72,R143-112
+2002,Regression,4,72,R143-113
+2002,Bayesian methods,0,72,R143-114
+2002,Monte Carlo simulation,1,72,R143-115
+2002,Other quantitative simulation or process modeling,6,72,R143-116
+2002,Other classical quantitative methods,5,72,R143-117
+2002,Random forests and variants,0,72,R143-118
+2002,Gradient boosting and other boosting,0,72,R143-119
+2002,Support vector machines,0,72,R143-120
+2002,Shallow or unspecified neural networks,0,72,R143-121
+2002,Deep learning,0,72,R143-122
+2002,Decision trees,0,72,R143-123
+2002,Other ensembles,0,72,R143-124
+2002,Other or unspecified machine learning,0,72,R143-125
+2002,Unidentified,3,72,R143-126
+2003,Sampling survey or monitoring,48,76,R143-127
+2003,Laboratory measurement,44,76,R143-128
+2003,Isotope tracing,5,76,R143-129
+2003,Speciation or sequential extraction,6,76,R143-130
+2003,Remote sensing or spectroscopy,2,76,R143-131
+2003,GIS mapping or overlay,9,76,R143-132
+2003,Descriptive statistics or simple correlation,27,76,R143-133
+2003,Index-based assessment,7,76,R143-134
+2003,Human dose or health risk assessment,3,76,R143-135
+2003,Human biomonitoring,10,76,R143-136
+2003,Epidemiological survey or registry linkage,15,76,R143-137
+2003,Intervention or action assessment,8,76,R143-138
+2003,Process experiment or mechanistic analysis,3,76,R143-139
+2003,Other applied methods,14,76,R143-140
+2003,Kriging,3,76,R143-141
+2003,Inverse distance weighting,1,76,R143-142
+2003,Other geostatistics or spatial interpolation,2,76,R143-143
+2003,Principal component analysis,1,76,R143-144
+2003,Factor analysis,2,76,R143-145
+2003,Cluster analysis,0,76,R143-146
+2003,Positive matrix factorization (PMF),0,76,R143-147
+2003,APCS and associated regression,0,76,R143-148
+2003,Other receptor models,0,76,R143-149
+2003,Other multivariate statistics,1,76,R143-150
+2003,Compositional data analysis,0,76,R143-151
+2003,Fractals or multifractals,1,76,R143-152
+2003,Geodetector,0,76,R143-153
+2003,Spatial statistics or spatial association models,0,76,R143-154
+2003,Regression,3,76,R143-155
+2003,Bayesian methods,1,76,R143-156
+2003,Monte Carlo simulation,0,76,R143-157
+2003,Other quantitative simulation or process modeling,6,76,R143-158
+2003,Other classical quantitative methods,5,76,R143-159
+2003,Random forests and variants,0,76,R143-160
+2003,Gradient boosting and other boosting,0,76,R143-161
+2003,Support vector machines,0,76,R143-162
+2003,Shallow or unspecified neural networks,0,76,R143-163
+2003,Deep learning,0,76,R143-164
+2003,Decision trees,0,76,R143-165
+2003,Other ensembles,0,76,R143-166
+2003,Other or unspecified machine learning,0,76,R143-167
+2003,Unidentified,3,76,R143-168
+2004,Sampling survey or monitoring,59,104,R143-169
+2004,Laboratory measurement,50,104,R143-170
+2004,Isotope tracing,2,104,R143-171
+2004,Speciation or sequential extraction,6,104,R143-172
+2004,Remote sensing or spectroscopy,5,104,R143-173
+2004,GIS mapping or overlay,14,104,R143-174
+2004,Descriptive statistics or simple correlation,39,104,R143-175
+2004,Index-based assessment,5,104,R143-176
+2004,Human dose or health risk assessment,4,104,R143-177
+2004,Human biomonitoring,13,104,R143-178
+2004,Epidemiological survey or registry linkage,18,104,R143-179
+2004,Intervention or action assessment,10,104,R143-180
+2004,Process experiment or mechanistic analysis,5,104,R143-181
+2004,Other applied methods,20,104,R143-182
+2004,Kriging,10,104,R143-183
+2004,Inverse distance weighting,1,104,R143-184
+2004,Other geostatistics or spatial interpolation,5,104,R143-185
+2004,Principal component analysis,5,104,R143-186
+2004,Factor analysis,0,104,R143-187
+2004,Cluster analysis,3,104,R143-188
+2004,Positive matrix factorization (PMF),0,104,R143-189
+2004,APCS and associated regression,0,104,R143-190
+2004,Other receptor models,0,104,R143-191
+2004,Other multivariate statistics,5,104,R143-192
+2004,Compositional data analysis,0,104,R143-193
+2004,Fractals or multifractals,1,104,R143-194
+2004,Geodetector,0,104,R143-195
+2004,Spatial statistics or spatial association models,3,104,R143-196
+2004,Regression,4,104,R143-197
+2004,Bayesian methods,3,104,R143-198
+2004,Monte Carlo simulation,0,104,R143-199
+2004,Other quantitative simulation or process modeling,9,104,R143-200
+2004,Other classical quantitative methods,8,104,R143-201
+2004,Random forests and variants,0,104,R143-202
+2004,Gradient boosting and other boosting,0,104,R143-203
+2004,Support vector machines,0,104,R143-204
+2004,Shallow or unspecified neural networks,0,104,R143-205
+2004,Deep learning,0,104,R143-206
+2004,Decision trees,0,104,R143-207
+2004,Other ensembles,0,104,R143-208
+2004,Other or unspecified machine learning,0,104,R143-209
+2004,Unidentified,4,104,R143-210
+2005,Sampling survey or monitoring,92,132,R143-211
+2005,Laboratory measurement,70,132,R143-212
+2005,Isotope tracing,5,132,R143-213
+2005,Speciation or sequential extraction,15,132,R143-214
+2005,Remote sensing or spectroscopy,2,132,R143-215
+2005,GIS mapping or overlay,12,132,R143-216
+2005,Descriptive statistics or simple correlation,45,132,R143-217
+2005,Index-based assessment,11,132,R143-218
+2005,Human dose or health risk assessment,4,132,R143-219
+2005,Human biomonitoring,9,132,R143-220
+2005,Epidemiological survey or registry linkage,14,132,R143-221
+2005,Intervention or action assessment,6,132,R143-222
+2005,Process experiment or mechanistic analysis,12,132,R143-223
+2005,Other applied methods,24,132,R143-224
+2005,Kriging,8,132,R143-225
+2005,Inverse distance weighting,1,132,R143-226
+2005,Other geostatistics or spatial interpolation,1,132,R143-227
+2005,Principal component analysis,3,132,R143-228
+2005,Factor analysis,7,132,R143-229
+2005,Cluster analysis,3,132,R143-230
+2005,Positive matrix factorization (PMF),0,132,R143-231
+2005,APCS and associated regression,0,132,R143-232
+2005,Other receptor models,0,132,R143-233
+2005,Other multivariate statistics,6,132,R143-234
+2005,Compositional data analysis,0,132,R143-235
+2005,Fractals or multifractals,1,132,R143-236
+2005,Geodetector,0,132,R143-237
+2005,Spatial statistics or spatial association models,2,132,R143-238
+2005,Regression,1,132,R143-239
+2005,Bayesian methods,2,132,R143-240
+2005,Monte Carlo simulation,1,132,R143-241
+2005,Other quantitative simulation or process modeling,11,132,R143-242
+2005,Other classical quantitative methods,18,132,R143-243
+2005,Random forests and variants,0,132,R143-244
+2005,Gradient boosting and other boosting,0,132,R143-245
+2005,Support vector machines,0,132,R143-246
+2005,Shallow or unspecified neural networks,0,132,R143-247
+2005,Deep learning,0,132,R143-248
+2005,Decision trees,1,132,R143-249
+2005,Other ensembles,0,132,R143-250
+2005,Other or unspecified machine learning,0,132,R143-251
+2005,Unidentified,10,132,R143-252
+2006,Sampling survey or monitoring,97,151,R143-253
+2006,Laboratory measurement,85,151,R143-254
+2006,Isotope tracing,12,151,R143-255
+2006,Speciation or sequential extraction,15,151,R143-256
+2006,Remote sensing or spectroscopy,9,151,R143-257
+2006,GIS mapping or overlay,32,151,R143-258
+2006,Descriptive statistics or simple correlation,59,151,R143-259
+2006,Index-based assessment,15,151,R143-260
+2006,Human dose or health risk assessment,5,151,R143-261
+2006,Human biomonitoring,13,151,R143-262
+2006,Epidemiological survey or registry linkage,23,151,R143-263
+2006,Intervention or action assessment,10,151,R143-264
+2006,Process experiment or mechanistic analysis,9,151,R143-265
+2006,Other applied methods,25,151,R143-266
+2006,Kriging,10,151,R143-267
+2006,Inverse distance weighting,1,151,R143-268
+2006,Other geostatistics or spatial interpolation,8,151,R143-269
+2006,Principal component analysis,8,151,R143-270
+2006,Factor analysis,5,151,R143-271
+2006,Cluster analysis,8,151,R143-272
+2006,Positive matrix factorization (PMF),0,151,R143-273
+2006,APCS and associated regression,0,151,R143-274
+2006,Other receptor models,0,151,R143-275
+2006,Other multivariate statistics,5,151,R143-276
+2006,Compositional data analysis,0,151,R143-277
+2006,Fractals or multifractals,3,151,R143-278
+2006,Geodetector,0,151,R143-279
+2006,Spatial statistics or spatial association models,4,151,R143-280
+2006,Regression,6,151,R143-281
+2006,Bayesian methods,1,151,R143-282
+2006,Monte Carlo simulation,1,151,R143-283
+2006,Other quantitative simulation or process modeling,8,151,R143-284
+2006,Other classical quantitative methods,15,151,R143-285
+2006,Random forests and variants,0,151,R143-286
+2006,Gradient boosting and other boosting,0,151,R143-287
+2006,Support vector machines,0,151,R143-288
+2006,Shallow or unspecified neural networks,1,151,R143-289
+2006,Deep learning,0,151,R143-290
+2006,Decision trees,2,151,R143-291
+2006,Other ensembles,0,151,R143-292
+2006,Other or unspecified machine learning,0,151,R143-293
+2006,Unidentified,6,151,R143-294
+2007,Sampling survey or monitoring,103,168,R143-295
+2007,Laboratory measurement,94,168,R143-296
+2007,Isotope tracing,7,168,R143-297
+2007,Speciation or sequential extraction,14,168,R143-298
+2007,Remote sensing or spectroscopy,5,168,R143-299
+2007,GIS mapping or overlay,23,168,R143-300
+2007,Descriptive statistics or simple correlation,60,168,R143-301
+2007,Index-based assessment,16,168,R143-302
+2007,Human dose or health risk assessment,4,168,R143-303
+2007,Human biomonitoring,15,168,R143-304
+2007,Epidemiological survey or registry linkage,21,168,R143-305
+2007,Intervention or action assessment,11,168,R143-306
+2007,Process experiment or mechanistic analysis,5,168,R143-307
+2007,Other applied methods,20,168,R143-308
+2007,Kriging,10,168,R143-309
+2007,Inverse distance weighting,3,168,R143-310
+2007,Other geostatistics or spatial interpolation,9,168,R143-311
+2007,Principal component analysis,9,168,R143-312
+2007,Factor analysis,4,168,R143-313
+2007,Cluster analysis,6,168,R143-314
+2007,Positive matrix factorization (PMF),1,168,R143-315
+2007,APCS and associated regression,0,168,R143-316
+2007,Other receptor models,0,168,R143-317
+2007,Other multivariate statistics,8,168,R143-318
+2007,Compositional data analysis,0,168,R143-319
+2007,Fractals or multifractals,4,168,R143-320
+2007,Geodetector,0,168,R143-321
+2007,Spatial statistics or spatial association models,5,168,R143-322
+2007,Regression,6,168,R143-323
+2007,Bayesian methods,1,168,R143-324
+2007,Monte Carlo simulation,3,168,R143-325
+2007,Other quantitative simulation or process modeling,12,168,R143-326
+2007,Other classical quantitative methods,17,168,R143-327
+2007,Random forests and variants,0,168,R143-328
+2007,Gradient boosting and other boosting,0,168,R143-329
+2007,Support vector machines,0,168,R143-330
+2007,Shallow or unspecified neural networks,0,168,R143-331
+2007,Deep learning,0,168,R143-332
+2007,Decision trees,1,168,R143-333
+2007,Other ensembles,0,168,R143-334
+2007,Other or unspecified machine learning,0,168,R143-335
+2007,Unidentified,10,168,R143-336
+2008,Sampling survey or monitoring,127,210,R143-337
+2008,Laboratory measurement,107,210,R143-338
+2008,Isotope tracing,9,210,R143-339
+2008,Speciation or sequential extraction,25,210,R143-340
+2008,Remote sensing or spectroscopy,7,210,R143-341
+2008,GIS mapping or overlay,35,210,R143-342
+2008,Descriptive statistics or simple correlation,78,210,R143-343
+2008,Index-based assessment,22,210,R143-344
+2008,Human dose or health risk assessment,10,210,R143-345
+2008,Human biomonitoring,13,210,R143-346
+2008,Epidemiological survey or registry linkage,24,210,R143-347
+2008,Intervention or action assessment,13,210,R143-348
+2008,Process experiment or mechanistic analysis,7,210,R143-349
+2008,Other applied methods,32,210,R143-350
+2008,Kriging,11,210,R143-351
+2008,Inverse distance weighting,3,210,R143-352
+2008,Other geostatistics or spatial interpolation,10,210,R143-353
+2008,Principal component analysis,8,210,R143-354
+2008,Factor analysis,5,210,R143-355
+2008,Cluster analysis,5,210,R143-356
+2008,Positive matrix factorization (PMF),2,210,R143-357
+2008,APCS and associated regression,0,210,R143-358
+2008,Other receptor models,0,210,R143-359
+2008,Other multivariate statistics,8,210,R143-360
+2008,Compositional data analysis,0,210,R143-361
+2008,Fractals or multifractals,1,210,R143-362
+2008,Geodetector,0,210,R143-363
+2008,Spatial statistics or spatial association models,1,210,R143-364
+2008,Regression,15,210,R143-365
+2008,Bayesian methods,0,210,R143-366
+2008,Monte Carlo simulation,3,210,R143-367
+2008,Other quantitative simulation or process modeling,17,210,R143-368
+2008,Other classical quantitative methods,12,210,R143-369
+2008,Random forests and variants,0,210,R143-370
+2008,Gradient boosting and other boosting,0,210,R143-371
+2008,Support vector machines,0,210,R143-372
+2008,Shallow or unspecified neural networks,4,210,R143-373
+2008,Deep learning,0,210,R143-374
+2008,Decision trees,1,210,R143-375
+2008,Other ensembles,0,210,R143-376
+2008,Other or unspecified machine learning,0,210,R143-377
+2008,Unidentified,15,210,R143-378
+2009,Sampling survey or monitoring,128,204,R143-379
+2009,Laboratory measurement,110,204,R143-380
+2009,Isotope tracing,10,204,R143-381
+2009,Speciation or sequential extraction,19,204,R143-382
+2009,Remote sensing or spectroscopy,10,204,R143-383
+2009,GIS mapping or overlay,30,204,R143-384
+2009,Descriptive statistics or simple correlation,75,204,R143-385
+2009,Index-based assessment,21,204,R143-386
+2009,Human dose or health risk assessment,15,204,R143-387
+2009,Human biomonitoring,8,204,R143-388
+2009,Epidemiological survey or registry linkage,23,204,R143-389
+2009,Intervention or action assessment,8,204,R143-390
+2009,Process experiment or mechanistic analysis,6,204,R143-391
+2009,Other applied methods,35,204,R143-392
+2009,Kriging,15,204,R143-393
+2009,Inverse distance weighting,3,204,R143-394
+2009,Other geostatistics or spatial interpolation,13,204,R143-395
+2009,Principal component analysis,15,204,R143-396
+2009,Factor analysis,5,204,R143-397
+2009,Cluster analysis,8,204,R143-398
+2009,Positive matrix factorization (PMF),0,204,R143-399
+2009,APCS and associated regression,0,204,R143-400
+2009,Other receptor models,0,204,R143-401
+2009,Other multivariate statistics,9,204,R143-402
+2009,Compositional data analysis,0,204,R143-403
+2009,Fractals or multifractals,2,204,R143-404
+2009,Geodetector,0,204,R143-405
+2009,Spatial statistics or spatial association models,7,204,R143-406
+2009,Regression,13,204,R143-407
+2009,Bayesian methods,0,204,R143-408
+2009,Monte Carlo simulation,1,204,R143-409
+2009,Other quantitative simulation or process modeling,15,204,R143-410
+2009,Other classical quantitative methods,19,204,R143-411
+2009,Random forests and variants,0,204,R143-412
+2009,Gradient boosting and other boosting,0,204,R143-413
+2009,Support vector machines,0,204,R143-414
+2009,Shallow or unspecified neural networks,0,204,R143-415
+2009,Deep learning,0,204,R143-416
+2009,Decision trees,0,204,R143-417
+2009,Other ensembles,0,204,R143-418
+2009,Other or unspecified machine learning,0,204,R143-419
+2009,Unidentified,7,204,R143-420
+2010,Sampling survey or monitoring,130,243,R143-421
+2010,Laboratory measurement,134,243,R143-422
+2010,Isotope tracing,16,243,R143-423
+2010,Speciation or sequential extraction,26,243,R143-424
+2010,Remote sensing or spectroscopy,3,243,R143-425
+2010,GIS mapping or overlay,40,243,R143-426
+2010,Descriptive statistics or simple correlation,91,243,R143-427
+2010,Index-based assessment,34,243,R143-428
+2010,Human dose or health risk assessment,17,243,R143-429
+2010,Human biomonitoring,18,243,R143-430
+2010,Epidemiological survey or registry linkage,34,243,R143-431
+2010,Intervention or action assessment,9,243,R143-432
+2010,Process experiment or mechanistic analysis,11,243,R143-433
+2010,Other applied methods,27,243,R143-434
+2010,Kriging,13,243,R143-435
+2010,Inverse distance weighting,2,243,R143-436
+2010,Other geostatistics or spatial interpolation,9,243,R143-437
+2010,Principal component analysis,16,243,R143-438
+2010,Factor analysis,9,243,R143-439
+2010,Cluster analysis,9,243,R143-440
+2010,Positive matrix factorization (PMF),0,243,R143-441
+2010,APCS and associated regression,1,243,R143-442
+2010,Other receptor models,0,243,R143-443
+2010,Other multivariate statistics,8,243,R143-444
+2010,Compositional data analysis,0,243,R143-445
+2010,Fractals or multifractals,4,243,R143-446
+2010,Geodetector,1,243,R143-447
+2010,Spatial statistics or spatial association models,13,243,R143-448
+2010,Regression,7,243,R143-449
+2010,Bayesian methods,0,243,R143-450
+2010,Monte Carlo simulation,1,243,R143-451
+2010,Other quantitative simulation or process modeling,15,243,R143-452
+2010,Other classical quantitative methods,15,243,R143-453
+2010,Random forests and variants,0,243,R143-454
+2010,Gradient boosting and other boosting,0,243,R143-455
+2010,Support vector machines,0,243,R143-456
+2010,Shallow or unspecified neural networks,1,243,R143-457
+2010,Deep learning,0,243,R143-458
+2010,Decision trees,0,243,R143-459
+2010,Other ensembles,0,243,R143-460
+2010,Other or unspecified machine learning,1,243,R143-461
+2010,Unidentified,21,243,R143-462
+2011,Sampling survey or monitoring,187,291,R143-463
+2011,Laboratory measurement,157,291,R143-464
+2011,Isotope tracing,17,291,R143-465
+2011,Speciation or sequential extraction,31,291,R143-466
+2011,Remote sensing or spectroscopy,4,291,R143-467
+2011,GIS mapping or overlay,41,291,R143-468
+2011,Descriptive statistics or simple correlation,109,291,R143-469
+2011,Index-based assessment,55,291,R143-470
+2011,Human dose or health risk assessment,14,291,R143-471
+2011,Human biomonitoring,23,291,R143-472
+2011,Epidemiological survey or registry linkage,26,291,R143-473
+2011,Intervention or action assessment,14,291,R143-474
+2011,Process experiment or mechanistic analysis,20,291,R143-475
+2011,Other applied methods,48,291,R143-476
+2011,Kriging,13,291,R143-477
+2011,Inverse distance weighting,2,291,R143-478
+2011,Other geostatistics or spatial interpolation,10,291,R143-479
+2011,Principal component analysis,20,291,R143-480
+2011,Factor analysis,9,291,R143-481
+2011,Cluster analysis,14,291,R143-482
+2011,Positive matrix factorization (PMF),0,291,R143-483
+2011,APCS and associated regression,0,291,R143-484
+2011,Other receptor models,0,291,R143-485
+2011,Other multivariate statistics,10,291,R143-486
+2011,Compositional data analysis,2,291,R143-487
+2011,Fractals or multifractals,2,291,R143-488
+2011,Geodetector,0,291,R143-489
+2011,Spatial statistics or spatial association models,4,291,R143-490
+2011,Regression,18,291,R143-491
+2011,Bayesian methods,4,291,R143-492
+2011,Monte Carlo simulation,2,291,R143-493
+2011,Other quantitative simulation or process modeling,19,291,R143-494
+2011,Other classical quantitative methods,21,291,R143-495
+2011,Random forests and variants,0,291,R143-496
+2011,Gradient boosting and other boosting,0,291,R143-497
+2011,Support vector machines,0,291,R143-498
+2011,Shallow or unspecified neural networks,1,291,R143-499
+2011,Deep learning,0,291,R143-500
+2011,Decision trees,1,291,R143-501
+2011,Other ensembles,0,291,R143-502
+2011,Other or unspecified machine learning,0,291,R143-503
+2011,Unidentified,10,291,R143-504
+2012,Sampling survey or monitoring,196,319,R143-505
+2012,Laboratory measurement,174,319,R143-506
+2012,Isotope tracing,19,319,R143-507
+2012,Speciation or sequential extraction,37,319,R143-508
+2012,Remote sensing or spectroscopy,20,319,R143-509
+2012,GIS mapping or overlay,44,319,R143-510
+2012,Descriptive statistics or simple correlation,132,319,R143-511
+2012,Index-based assessment,62,319,R143-512
+2012,Human dose or health risk assessment,23,319,R143-513
+2012,Human biomonitoring,16,319,R143-514
+2012,Epidemiological survey or registry linkage,23,319,R143-515
+2012,Intervention or action assessment,20,319,R143-516
+2012,Process experiment or mechanistic analysis,13,319,R143-517
+2012,Other applied methods,52,319,R143-518
+2012,Kriging,15,319,R143-519
+2012,Inverse distance weighting,3,319,R143-520
+2012,Other geostatistics or spatial interpolation,11,319,R143-521
+2012,Principal component analysis,22,319,R143-522
+2012,Factor analysis,14,319,R143-523
+2012,Cluster analysis,12,319,R143-524
+2012,Positive matrix factorization (PMF),0,319,R143-525
+2012,APCS and associated regression,0,319,R143-526
+2012,Other receptor models,2,319,R143-527
+2012,Other multivariate statistics,13,319,R143-528
+2012,Compositional data analysis,0,319,R143-529
+2012,Fractals or multifractals,9,319,R143-530
+2012,Geodetector,0,319,R143-531
+2012,Spatial statistics or spatial association models,4,319,R143-532
+2012,Regression,11,319,R143-533
+2012,Bayesian methods,3,319,R143-534
+2012,Monte Carlo simulation,3,319,R143-535
+2012,Other quantitative simulation or process modeling,24,319,R143-536
+2012,Other classical quantitative methods,23,319,R143-537
+2012,Random forests and variants,0,319,R143-538
+2012,Gradient boosting and other boosting,0,319,R143-539
+2012,Support vector machines,0,319,R143-540
+2012,Shallow or unspecified neural networks,0,319,R143-541
+2012,Deep learning,0,319,R143-542
+2012,Decision trees,1,319,R143-543
+2012,Other ensembles,0,319,R143-544
+2012,Other or unspecified machine learning,0,319,R143-545
+2012,Unidentified,16,319,R143-546
+2013,Sampling survey or monitoring,204,347,R143-547
+2013,Laboratory measurement,185,347,R143-548
+2013,Isotope tracing,19,347,R143-549
+2013,Speciation or sequential extraction,38,347,R143-550
+2013,Remote sensing or spectroscopy,18,347,R143-551
+2013,GIS mapping or overlay,53,347,R143-552
+2013,Descriptive statistics or simple correlation,127,347,R143-553
+2013,Index-based assessment,78,347,R143-554
+2013,Human dose or health risk assessment,23,347,R143-555
+2013,Human biomonitoring,12,347,R143-556
+2013,Epidemiological survey or registry linkage,28,347,R143-557
+2013,Intervention or action assessment,15,347,R143-558
+2013,Process experiment or mechanistic analysis,21,347,R143-559
+2013,Other applied methods,47,347,R143-560
+2013,Kriging,14,347,R143-561
+2013,Inverse distance weighting,3,347,R143-562
+2013,Other geostatistics or spatial interpolation,22,347,R143-563
+2013,Principal component analysis,26,347,R143-564
+2013,Factor analysis,12,347,R143-565
+2013,Cluster analysis,17,347,R143-566
+2013,Positive matrix factorization (PMF),0,347,R143-567
+2013,APCS and associated regression,0,347,R143-568
+2013,Other receptor models,0,347,R143-569
+2013,Other multivariate statistics,17,347,R143-570
+2013,Compositional data analysis,4,347,R143-571
+2013,Fractals or multifractals,12,347,R143-572
+2013,Geodetector,0,347,R143-573
+2013,Spatial statistics or spatial association models,15,347,R143-574
+2013,Regression,28,347,R143-575
+2013,Bayesian methods,2,347,R143-576
+2013,Monte Carlo simulation,2,347,R143-577
+2013,Other quantitative simulation or process modeling,20,347,R143-578
+2013,Other classical quantitative methods,21,347,R143-579
+2013,Random forests and variants,0,347,R143-580
+2013,Gradient boosting and other boosting,0,347,R143-581
+2013,Support vector machines,0,347,R143-582
+2013,Shallow or unspecified neural networks,3,347,R143-583
+2013,Deep learning,0,347,R143-584
+2013,Decision trees,3,347,R143-585
+2013,Other ensembles,0,347,R143-586
+2013,Other or unspecified machine learning,0,347,R143-587
+2013,Unidentified,19,347,R143-588
+2014,Sampling survey or monitoring,257,415,R143-589
+2014,Laboratory measurement,224,415,R143-590
+2014,Isotope tracing,29,415,R143-591
+2014,Speciation or sequential extraction,45,415,R143-592
+2014,Remote sensing or spectroscopy,11,415,R143-593
+2014,GIS mapping or overlay,77,415,R143-594
+2014,Descriptive statistics or simple correlation,158,415,R143-595
+2014,Index-based assessment,105,415,R143-596
+2014,Human dose or health risk assessment,33,415,R143-597
+2014,Human biomonitoring,19,415,R143-598
+2014,Epidemiological survey or registry linkage,27,415,R143-599
+2014,Intervention or action assessment,12,415,R143-600
+2014,Process experiment or mechanistic analysis,22,415,R143-601
+2014,Other applied methods,76,415,R143-602
+2014,Kriging,21,415,R143-603
+2014,Inverse distance weighting,3,415,R143-604
+2014,Other geostatistics or spatial interpolation,28,415,R143-605
+2014,Principal component analysis,40,415,R143-606
+2014,Factor analysis,17,415,R143-607
+2014,Cluster analysis,20,415,R143-608
+2014,Positive matrix factorization (PMF),3,415,R143-609
+2014,APCS and associated regression,0,415,R143-610
+2014,Other receptor models,2,415,R143-611
+2014,Other multivariate statistics,21,415,R143-612
+2014,Compositional data analysis,4,415,R143-613
+2014,Fractals or multifractals,6,415,R143-614
+2014,Geodetector,0,415,R143-615
+2014,Spatial statistics or spatial association models,11,415,R143-616
+2014,Regression,24,415,R143-617
+2014,Bayesian methods,2,415,R143-618
+2014,Monte Carlo simulation,1,415,R143-619
+2014,Other quantitative simulation or process modeling,31,415,R143-620
+2014,Other classical quantitative methods,22,415,R143-621
+2014,Random forests and variants,1,415,R143-622
+2014,Gradient boosting and other boosting,0,415,R143-623
+2014,Support vector machines,0,415,R143-624
+2014,Shallow or unspecified neural networks,6,415,R143-625
+2014,Deep learning,0,415,R143-626
+2014,Decision trees,2,415,R143-627
+2014,Other ensembles,0,415,R143-628
+2014,Other or unspecified machine learning,1,415,R143-629
+2014,Unidentified,8,415,R143-630
+2015,Sampling survey or monitoring,281,458,R143-631
+2015,Laboratory measurement,259,458,R143-632
+2015,Isotope tracing,35,458,R143-633
+2015,Speciation or sequential extraction,57,458,R143-634
+2015,Remote sensing or spectroscopy,21,458,R143-635
+2015,GIS mapping or overlay,78,458,R143-636
+2015,Descriptive statistics or simple correlation,167,458,R143-637
+2015,Index-based assessment,135,458,R143-638
+2015,Human dose or health risk assessment,47,458,R143-639
+2015,Human biomonitoring,12,458,R143-640
+2015,Epidemiological survey or registry linkage,21,458,R143-641
+2015,Intervention or action assessment,9,458,R143-642
+2015,Process experiment or mechanistic analysis,29,458,R143-643
+2015,Other applied methods,71,458,R143-644
+2015,Kriging,18,458,R143-645
+2015,Inverse distance weighting,7,458,R143-646
+2015,Other geostatistics or spatial interpolation,25,458,R143-647
+2015,Principal component analysis,56,458,R143-648
+2015,Factor analysis,17,458,R143-649
+2015,Cluster analysis,32,458,R143-650
+2015,Positive matrix factorization (PMF),0,458,R143-651
+2015,APCS and associated regression,1,458,R143-652
+2015,Other receptor models,3,458,R143-653
+2015,Other multivariate statistics,27,458,R143-654
+2015,Compositional data analysis,5,458,R143-655
+2015,Fractals or multifractals,7,458,R143-656
+2015,Geodetector,0,458,R143-657
+2015,Spatial statistics or spatial association models,9,458,R143-658
+2015,Regression,35,458,R143-659
+2015,Bayesian methods,2,458,R143-660
+2015,Monte Carlo simulation,0,458,R143-661
+2015,Other quantitative simulation or process modeling,21,458,R143-662
+2015,Other classical quantitative methods,24,458,R143-663
+2015,Random forests and variants,3,458,R143-664
+2015,Gradient boosting and other boosting,0,458,R143-665
+2015,Support vector machines,1,458,R143-666
+2015,Shallow or unspecified neural networks,3,458,R143-667
+2015,Deep learning,0,458,R143-668
+2015,Decision trees,3,458,R143-669
+2015,Other ensembles,0,458,R143-670
+2015,Other or unspecified machine learning,0,458,R143-671
+2015,Unidentified,7,458,R143-672
+2016,Sampling survey or monitoring,345,535,R143-673
+2016,Laboratory measurement,285,535,R143-674
+2016,Isotope tracing,38,535,R143-675
+2016,Speciation or sequential extraction,52,535,R143-676
+2016,Remote sensing or spectroscopy,28,535,R143-677
+2016,GIS mapping or overlay,80,535,R143-678
+2016,Descriptive statistics or simple correlation,198,535,R143-679
+2016,Index-based assessment,176,535,R143-680
+2016,Human dose or health risk assessment,71,535,R143-681
+2016,Human biomonitoring,15,535,R143-682
+2016,Epidemiological survey or registry linkage,22,535,R143-683
+2016,Intervention or action assessment,14,535,R143-684
+2016,Process experiment or mechanistic analysis,21,535,R143-685
+2016,Other applied methods,77,535,R143-686
+2016,Kriging,31,535,R143-687
+2016,Inverse distance weighting,9,535,R143-688
+2016,Other geostatistics or spatial interpolation,30,535,R143-689
+2016,Principal component analysis,64,535,R143-690
+2016,Factor analysis,23,535,R143-691
+2016,Cluster analysis,29,535,R143-692
+2016,Positive matrix factorization (PMF),4,535,R143-693
+2016,APCS and associated regression,2,535,R143-694
+2016,Other receptor models,2,535,R143-695
+2016,Other multivariate statistics,32,535,R143-696
+2016,Compositional data analysis,7,535,R143-697
+2016,Fractals or multifractals,7,535,R143-698
+2016,Geodetector,0,535,R143-699
+2016,Spatial statistics or spatial association models,16,535,R143-700
+2016,Regression,27,535,R143-701
+2016,Bayesian methods,3,535,R143-702
+2016,Monte Carlo simulation,5,535,R143-703
+2016,Other quantitative simulation or process modeling,39,535,R143-704
+2016,Other classical quantitative methods,47,535,R143-705
+2016,Random forests and variants,2,535,R143-706
+2016,Gradient boosting and other boosting,0,535,R143-707
+2016,Support vector machines,0,535,R143-708
+2016,Shallow or unspecified neural networks,1,535,R143-709
+2016,Deep learning,0,535,R143-710
+2016,Decision trees,3,535,R143-711
+2016,Other ensembles,0,535,R143-712
+2016,Other or unspecified machine learning,0,535,R143-713
+2016,Unidentified,20,535,R143-714
+2017,Sampling survey or monitoring,332,540,R143-715
+2017,Laboratory measurement,298,540,R143-716
+2017,Isotope tracing,37,540,R143-717
+2017,Speciation or sequential extraction,67,540,R143-718
+2017,Remote sensing or spectroscopy,10,540,R143-719
+2017,GIS mapping or overlay,82,540,R143-720
+2017,Descriptive statistics or simple correlation,166,540,R143-721
+2017,Index-based assessment,180,540,R143-722
+2017,Human dose or health risk assessment,81,540,R143-723
+2017,Human biomonitoring,17,540,R143-724
+2017,Epidemiological survey or registry linkage,28,540,R143-725
+2017,Intervention or action assessment,11,540,R143-726
+2017,Process experiment or mechanistic analysis,24,540,R143-727
+2017,Other applied methods,76,540,R143-728
+2017,Kriging,28,540,R143-729
+2017,Inverse distance weighting,8,540,R143-730
+2017,Other geostatistics or spatial interpolation,27,540,R143-731
+2017,Principal component analysis,63,540,R143-732
+2017,Factor analysis,31,540,R143-733
+2017,Cluster analysis,37,540,R143-734
+2017,Positive matrix factorization (PMF),5,540,R143-735
+2017,APCS and associated regression,0,540,R143-736
+2017,Other receptor models,1,540,R143-737
+2017,Other multivariate statistics,34,540,R143-738
+2017,Compositional data analysis,12,540,R143-739
+2017,Fractals or multifractals,8,540,R143-740
+2017,Geodetector,1,540,R143-741
+2017,Spatial statistics or spatial association models,20,540,R143-742
+2017,Regression,31,540,R143-743
+2017,Bayesian methods,6,540,R143-744
+2017,Monte Carlo simulation,3,540,R143-745
+2017,Other quantitative simulation or process modeling,40,540,R143-746
+2017,Other classical quantitative methods,48,540,R143-747
+2017,Random forests and variants,3,540,R143-748
+2017,Gradient boosting and other boosting,1,540,R143-749
+2017,Support vector machines,0,540,R143-750
+2017,Shallow or unspecified neural networks,3,540,R143-751
+2017,Deep learning,0,540,R143-752
+2017,Decision trees,3,540,R143-753
+2017,Other ensembles,0,540,R143-754
+2017,Other or unspecified machine learning,1,540,R143-755
+2017,Unidentified,24,540,R143-756
+2018,Sampling survey or monitoring,450,699,R143-757
+2018,Laboratory measurement,352,699,R143-758
+2018,Isotope tracing,62,699,R143-759
+2018,Speciation or sequential extraction,66,699,R143-760
+2018,Remote sensing or spectroscopy,33,699,R143-761
+2018,GIS mapping or overlay,107,699,R143-762
+2018,Descriptive statistics or simple correlation,247,699,R143-763
+2018,Index-based assessment,263,699,R143-764
+2018,Human dose or health risk assessment,129,699,R143-765
+2018,Human biomonitoring,13,699,R143-766
+2018,Epidemiological survey or registry linkage,23,699,R143-767
+2018,Intervention or action assessment,19,699,R143-768
+2018,Process experiment or mechanistic analysis,32,699,R143-769
+2018,Other applied methods,102,699,R143-770
+2018,Kriging,30,699,R143-771
+2018,Inverse distance weighting,8,699,R143-772
+2018,Other geostatistics or spatial interpolation,55,699,R143-773
+2018,Principal component analysis,94,699,R143-774
+2018,Factor analysis,28,699,R143-775
+2018,Cluster analysis,56,699,R143-776
+2018,Positive matrix factorization (PMF),19,699,R143-777
+2018,APCS and associated regression,4,699,R143-778
+2018,Other receptor models,5,699,R143-779
+2018,Other multivariate statistics,40,699,R143-780
+2018,Compositional data analysis,10,699,R143-781
+2018,Fractals or multifractals,7,699,R143-782
+2018,Geodetector,3,699,R143-783
+2018,Spatial statistics or spatial association models,31,699,R143-784
+2018,Regression,38,699,R143-785
+2018,Bayesian methods,8,699,R143-786
+2018,Monte Carlo simulation,5,699,R143-787
+2018,Other quantitative simulation or process modeling,52,699,R143-788
+2018,Other classical quantitative methods,53,699,R143-789
+2018,Random forests and variants,9,699,R143-790
+2018,Gradient boosting and other boosting,2,699,R143-791
+2018,Support vector machines,2,699,R143-792
+2018,Shallow or unspecified neural networks,5,699,R143-793
+2018,Deep learning,0,699,R143-794
+2018,Decision trees,0,699,R143-795
+2018,Other ensembles,0,699,R143-796
+2018,Other or unspecified machine learning,3,699,R143-797
+2018,Unidentified,21,699,R143-798
+2019,Sampling survey or monitoring,468,760,R143-799
+2019,Laboratory measurement,378,760,R143-800
+2019,Isotope tracing,43,760,R143-801
+2019,Speciation or sequential extraction,73,760,R143-802
+2019,Remote sensing or spectroscopy,24,760,R143-803
+2019,GIS mapping or overlay,120,760,R143-804
+2019,Descriptive statistics or simple correlation,273,760,R143-805
+2019,Index-based assessment,284,760,R143-806
+2019,Human dose or health risk assessment,206,760,R143-807
+2019,Human biomonitoring,17,760,R143-808
+2019,Epidemiological survey or registry linkage,30,760,R143-809
+2019,Intervention or action assessment,18,760,R143-810
+2019,Process experiment or mechanistic analysis,29,760,R143-811
+2019,Other applied methods,97,760,R143-812
+2019,Kriging,41,760,R143-813
+2019,Inverse distance weighting,15,760,R143-814
+2019,Other geostatistics or spatial interpolation,55,760,R143-815
+2019,Principal component analysis,100,760,R143-816
+2019,Factor analysis,27,760,R143-817
+2019,Cluster analysis,49,760,R143-818
+2019,Positive matrix factorization (PMF),24,760,R143-819
+2019,APCS and associated regression,8,760,R143-820
+2019,Other receptor models,9,760,R143-821
+2019,Other multivariate statistics,41,760,R143-822
+2019,Compositional data analysis,11,760,R143-823
+2019,Fractals or multifractals,18,760,R143-824
+2019,Geodetector,4,760,R143-825
+2019,Spatial statistics or spatial association models,27,760,R143-826
+2019,Regression,49,760,R143-827
+2019,Bayesian methods,5,760,R143-828
+2019,Monte Carlo simulation,11,760,R143-829
+2019,Other quantitative simulation or process modeling,43,760,R143-830
+2019,Other classical quantitative methods,68,760,R143-831
+2019,Random forests and variants,8,760,R143-832
+2019,Gradient boosting and other boosting,2,760,R143-833
+2019,Support vector machines,3,760,R143-834
+2019,Shallow or unspecified neural networks,5,760,R143-835
+2019,Deep learning,1,760,R143-836
+2019,Decision trees,1,760,R143-837
+2019,Other ensembles,0,760,R143-838
+2019,Other or unspecified machine learning,2,760,R143-839
+2019,Unidentified,24,760,R143-840
+2020,Sampling survey or monitoring,586,949,R143-841
+2020,Laboratory measurement,465,949,R143-842
+2020,Isotope tracing,65,949,R143-843
+2020,Speciation or sequential extraction,82,949,R143-844
+2020,Remote sensing or spectroscopy,34,949,R143-845
+2020,GIS mapping or overlay,130,949,R143-846
+2020,Descriptive statistics or simple correlation,339,949,R143-847
+2020,Index-based assessment,387,949,R143-848
+2020,Human dose or health risk assessment,239,949,R143-849
+2020,Human biomonitoring,10,949,R143-850
+2020,Epidemiological survey or registry linkage,19,949,R143-851
+2020,Intervention or action assessment,19,949,R143-852
+2020,Process experiment or mechanistic analysis,49,949,R143-853
+2020,Other applied methods,126,949,R143-854
+2020,Kriging,44,949,R143-855
+2020,Inverse distance weighting,18,949,R143-856
+2020,Other geostatistics or spatial interpolation,52,949,R143-857
+2020,Principal component analysis,126,949,R143-858
+2020,Factor analysis,28,949,R143-859
+2020,Cluster analysis,87,949,R143-860
+2020,Positive matrix factorization (PMF),34,949,R143-861
+2020,APCS and associated regression,9,949,R143-862
+2020,Other receptor models,15,949,R143-863
+2020,Other multivariate statistics,70,949,R143-864
+2020,Compositional data analysis,14,949,R143-865
+2020,Fractals or multifractals,6,949,R143-866
+2020,Geodetector,6,949,R143-867
+2020,Spatial statistics or spatial association models,27,949,R143-868
+2020,Regression,45,949,R143-869
+2020,Bayesian methods,4,949,R143-870
+2020,Monte Carlo simulation,10,949,R143-871
+2020,Other quantitative simulation or process modeling,73,949,R143-872
+2020,Other classical quantitative methods,67,949,R143-873
+2020,Random forests and variants,15,949,R143-874
+2020,Gradient boosting and other boosting,4,949,R143-875
+2020,Support vector machines,4,949,R143-876
+2020,Shallow or unspecified neural networks,11,949,R143-877
+2020,Deep learning,2,949,R143-878
+2020,Decision trees,6,949,R143-879
+2020,Other ensembles,1,949,R143-880
+2020,Other or unspecified machine learning,6,949,R143-881
+2020,Unidentified,37,949,R143-882
+2021,Sampling survey or monitoring,714,1161,R143-883
+2021,Laboratory measurement,571,1161,R143-884
+2021,Isotope tracing,62,1161,R143-885
+2021,Speciation or sequential extraction,72,1161,R143-886
+2021,Remote sensing or spectroscopy,45,1161,R143-887
+2021,GIS mapping or overlay,171,1161,R143-888
+2021,Descriptive statistics or simple correlation,382,1161,R143-889
+2021,Index-based assessment,479,1161,R143-890
+2021,Human dose or health risk assessment,327,1161,R143-891
+2021,Human biomonitoring,27,1161,R143-892
+2021,Epidemiological survey or registry linkage,37,1161,R143-893
+2021,Intervention or action assessment,20,1161,R143-894
+2021,Process experiment or mechanistic analysis,49,1161,R143-895
+2021,Other applied methods,162,1161,R143-896
+2021,Kriging,42,1161,R143-897
+2021,Inverse distance weighting,20,1161,R143-898
+2021,Other geostatistics or spatial interpolation,64,1161,R143-899
+2021,Principal component analysis,158,1161,R143-900
+2021,Factor analysis,39,1161,R143-901
+2021,Cluster analysis,90,1161,R143-902
+2021,Positive matrix factorization (PMF),65,1161,R143-903
+2021,APCS and associated regression,10,1161,R143-904
+2021,Other receptor models,12,1161,R143-905
+2021,Other multivariate statistics,73,1161,R143-906
+2021,Compositional data analysis,17,1161,R143-907
+2021,Fractals or multifractals,10,1161,R143-908
+2021,Geodetector,12,1161,R143-909
+2021,Spatial statistics or spatial association models,36,1161,R143-910
+2021,Regression,63,1161,R143-911
+2021,Bayesian methods,3,1161,R143-912
+2021,Monte Carlo simulation,26,1161,R143-913
+2021,Other quantitative simulation or process modeling,82,1161,R143-914
+2021,Other classical quantitative methods,99,1161,R143-915
+2021,Random forests and variants,21,1161,R143-916
+2021,Gradient boosting and other boosting,4,1161,R143-917
+2021,Support vector machines,8,1161,R143-918
+2021,Shallow or unspecified neural networks,24,1161,R143-919
+2021,Deep learning,4,1161,R143-920
+2021,Decision trees,7,1161,R143-921
+2021,Other ensembles,0,1161,R143-922
+2021,Other or unspecified machine learning,12,1161,R143-923
+2021,Unidentified,43,1161,R143-924
+2022,Sampling survey or monitoring,735,1243,R143-925
+2022,Laboratory measurement,579,1243,R143-926
+2022,Isotope tracing,67,1243,R143-927
+2022,Speciation or sequential extraction,75,1243,R143-928
+2022,Remote sensing or spectroscopy,49,1243,R143-929
+2022,GIS mapping or overlay,162,1243,R143-930
+2022,Descriptive statistics or simple correlation,431,1243,R143-931
+2022,Index-based assessment,578,1243,R143-932
+2022,Human dose or health risk assessment,418,1243,R143-933
+2022,Human biomonitoring,6,1243,R143-934
+2022,Epidemiological survey or registry linkage,30,1243,R143-935
+2022,Intervention or action assessment,14,1243,R143-936
+2022,Process experiment or mechanistic analysis,33,1243,R143-937
+2022,Other applied methods,174,1243,R143-938
+2022,Kriging,50,1243,R143-939
+2022,Inverse distance weighting,35,1243,R143-940
+2022,Other geostatistics or spatial interpolation,66,1243,R143-941
+2022,Principal component analysis,206,1243,R143-942
+2022,Factor analysis,40,1243,R143-943
+2022,Cluster analysis,93,1243,R143-944
+2022,Positive matrix factorization (PMF),114,1243,R143-945
+2022,APCS and associated regression,17,1243,R143-946
+2022,Other receptor models,9,1243,R143-947
+2022,Other multivariate statistics,77,1243,R143-948
+2022,Compositional data analysis,12,1243,R143-949
+2022,Fractals or multifractals,11,1243,R143-950
+2022,Geodetector,25,1243,R143-951
+2022,Spatial statistics or spatial association models,40,1243,R143-952
+2022,Regression,77,1243,R143-953
+2022,Bayesian methods,8,1243,R143-954
+2022,Monte Carlo simulation,33,1243,R143-955
+2022,Other quantitative simulation or process modeling,97,1243,R143-956
+2022,Other classical quantitative methods,98,1243,R143-957
+2022,Random forests and variants,39,1243,R143-958
+2022,Gradient boosting and other boosting,15,1243,R143-959
+2022,Support vector machines,12,1243,R143-960
+2022,Shallow or unspecified neural networks,32,1243,R143-961
+2022,Deep learning,14,1243,R143-962
+2022,Decision trees,12,1243,R143-963
+2022,Other ensembles,4,1243,R143-964
+2022,Other or unspecified machine learning,19,1243,R143-965
+2022,Unidentified,41,1243,R143-966
+2023,Sampling survey or monitoring,699,1162,R143-967
+2023,Laboratory measurement,549,1162,R143-968
+2023,Isotope tracing,58,1162,R143-969
+2023,Speciation or sequential extraction,85,1162,R143-970
+2023,Remote sensing or spectroscopy,48,1162,R143-971
+2023,GIS mapping or overlay,191,1162,R143-972
+2023,Descriptive statistics or simple correlation,402,1162,R143-973
+2023,Index-based assessment,527,1162,R143-974
+2023,Human dose or health risk assessment,364,1162,R143-975
+2023,Human biomonitoring,20,1162,R143-976
+2023,Epidemiological survey or registry linkage,29,1162,R143-977
+2023,Intervention or action assessment,13,1162,R143-978
+2023,Process experiment or mechanistic analysis,48,1162,R143-979
+2023,Other applied methods,166,1162,R143-980
+2023,Kriging,44,1162,R143-981
+2023,Inverse distance weighting,29,1162,R143-982
+2023,Other geostatistics or spatial interpolation,66,1162,R143-983
+2023,Principal component analysis,177,1162,R143-984
+2023,Factor analysis,31,1162,R143-985
+2023,Cluster analysis,85,1162,R143-986
+2023,Positive matrix factorization (PMF),77,1162,R143-987
+2023,APCS and associated regression,20,1162,R143-988
+2023,Other receptor models,10,1162,R143-989
+2023,Other multivariate statistics,78,1162,R143-990
+2023,Compositional data analysis,17,1162,R143-991
+2023,Fractals or multifractals,13,1162,R143-992
+2023,Geodetector,20,1162,R143-993
+2023,Spatial statistics or spatial association models,37,1162,R143-994
+2023,Regression,73,1162,R143-995
+2023,Bayesian methods,6,1162,R143-996
+2023,Monte Carlo simulation,47,1162,R143-997
+2023,Other quantitative simulation or process modeling,88,1162,R143-998
+2023,Other classical quantitative methods,77,1162,R143-999
+2023,Random forests and variants,58,1162,R143-1000
+2023,Gradient boosting and other boosting,16,1162,R143-1001
+2023,Support vector machines,17,1162,R143-1002
+2023,Shallow or unspecified neural networks,32,1162,R143-1003
+2023,Deep learning,12,1162,R143-1004
+2023,Decision trees,10,1162,R143-1005
+2023,Other ensembles,5,1162,R143-1006
+2023,Other or unspecified machine learning,20,1162,R143-1007
+2023,Unidentified,35,1162,R143-1008
+2024,Sampling survey or monitoring,645,1165,R143-1009
+2024,Laboratory measurement,551,1165,R143-1010
+2024,Isotope tracing,52,1165,R143-1011
+2024,Speciation or sequential extraction,77,1165,R143-1012
+2024,Remote sensing or spectroscopy,32,1165,R143-1013
+2024,GIS mapping or overlay,175,1165,R143-1014
+2024,Descriptive statistics or simple correlation,385,1165,R143-1015
+2024,Index-based assessment,543,1165,R143-1016
+2024,Human dose or health risk assessment,428,1165,R143-1017
+2024,Human biomonitoring,12,1165,R143-1018
+2024,Epidemiological survey or registry linkage,24,1165,R143-1019
+2024,Intervention or action assessment,17,1165,R143-1020
+2024,Process experiment or mechanistic analysis,37,1165,R143-1021
+2024,Other applied methods,172,1165,R143-1022
+2024,Kriging,26,1165,R143-1023
+2024,Inverse distance weighting,32,1165,R143-1024
+2024,Other geostatistics or spatial interpolation,56,1165,R143-1025
+2024,Principal component analysis,177,1165,R143-1026
+2024,Factor analysis,27,1165,R143-1027
+2024,Cluster analysis,96,1165,R143-1028
+2024,Positive matrix factorization (PMF),96,1165,R143-1029
+2024,APCS and associated regression,38,1165,R143-1030
+2024,Other receptor models,10,1165,R143-1031
+2024,Other multivariate statistics,81,1165,R143-1032
+2024,Compositional data analysis,10,1165,R143-1033
+2024,Fractals or multifractals,10,1165,R143-1034
+2024,Geodetector,20,1165,R143-1035
+2024,Spatial statistics or spatial association models,38,1165,R143-1036
+2024,Regression,64,1165,R143-1037
+2024,Bayesian methods,6,1165,R143-1038
+2024,Monte Carlo simulation,63,1165,R143-1039
+2024,Other quantitative simulation or process modeling,89,1165,R143-1040
+2024,Other classical quantitative methods,96,1165,R143-1041
+2024,Random forests and variants,52,1165,R143-1042
+2024,Gradient boosting and other boosting,20,1165,R143-1043
+2024,Support vector machines,14,1165,R143-1044
+2024,Shallow or unspecified neural networks,37,1165,R143-1045
+2024,Deep learning,11,1165,R143-1046
+2024,Decision trees,7,1165,R143-1047
+2024,Other ensembles,5,1165,R143-1048
+2024,Other or unspecified machine learning,27,1165,R143-1049
+2024,Unidentified,34,1165,R143-1050
+2025,Sampling survey or monitoring,837,1448,R143-1051
+2025,Laboratory measurement,693,1448,R143-1052
+2025,Isotope tracing,85,1448,R143-1053
+2025,Speciation or sequential extraction,84,1448,R143-1054
+2025,Remote sensing or spectroscopy,65,1448,R143-1055
+2025,GIS mapping or overlay,212,1448,R143-1056
+2025,Descriptive statistics or simple correlation,470,1448,R143-1057
+2025,Index-based assessment,699,1448,R143-1058
+2025,Human dose or health risk assessment,522,1448,R143-1059
+2025,Human biomonitoring,22,1448,R143-1060
+2025,Epidemiological survey or registry linkage,34,1448,R143-1061
+2025,Intervention or action assessment,22,1448,R143-1062
+2025,Process experiment or mechanistic analysis,56,1448,R143-1063
+2025,Other applied methods,212,1448,R143-1064
+2025,Kriging,44,1448,R143-1065
+2025,Inverse distance weighting,32,1448,R143-1066
+2025,Other geostatistics or spatial interpolation,49,1448,R143-1067
+2025,Principal component analysis,246,1448,R143-1068
+2025,Factor analysis,36,1448,R143-1069
+2025,Cluster analysis,113,1448,R143-1070
+2025,Positive matrix factorization (PMF),143,1448,R143-1071
+2025,APCS and associated regression,37,1448,R143-1072
+2025,Other receptor models,6,1448,R143-1073
+2025,Other multivariate statistics,120,1448,R143-1074
+2025,Compositional data analysis,23,1448,R143-1075
+2025,Fractals or multifractals,19,1448,R143-1076
+2025,Geodetector,20,1448,R143-1077
+2025,Spatial statistics or spatial association models,65,1448,R143-1078
+2025,Regression,84,1448,R143-1079
+2025,Bayesian methods,13,1448,R143-1080
+2025,Monte Carlo simulation,88,1448,R143-1081
+2025,Other quantitative simulation or process modeling,102,1448,R143-1082
+2025,Other classical quantitative methods,139,1448,R143-1083
+2025,Random forests and variants,72,1448,R143-1084
+2025,Gradient boosting and other boosting,32,1448,R143-1085
+2025,Support vector machines,15,1448,R143-1086
+2025,Shallow or unspecified neural networks,66,1448,R143-1087
+2025,Deep learning,27,1448,R143-1088
+2025,Decision trees,11,1448,R143-1089
+2025,Other ensembles,9,1448,R143-1090
+2025,Other or unspecified machine learning,39,1448,R143-1091
+2025,Unidentified,46,1448,R143-1092
